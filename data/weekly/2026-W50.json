@@ -1,0 +1,392 @@
+{
+ "week": "2026-W50",
+ "from": "2026-11-30",
+ "to": "2026-12-07",
+ "generated": "2026-12-07T07:19:37+08:00",
+ "snapshot_days": [
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06"
+ ],
+ "counts": {
+  "models": 40,
+  "measurements": 15,
+  "recipes": 5,
+  "snap_days": 7,
+  "tracked": 40
+ },
+ "new_models": [],
+ "weights_updated": [],
+ "license_changed": [],
+ "weights_moved": [],
+ "commits": [
+  {
+   "id": "smolvla",
+   "name": "SmolVLA",
+   "c90": 100,
+   "capped": true,
+   "pushed": "2026-12-06"
+  },
+  {
+   "id": "gr00t-n1.7",
+   "name": "Isaac GR00T N1.7",
+   "c90": 25,
+   "capped": false,
+   "pushed": "2026-11-17"
+  },
+  {
+   "id": "gr00t-n1.5-3b",
+   "name": "GR00T N1.5 3B",
+   "c90": 25,
+   "capped": false,
+   "pushed": "2026-11-17"
+  },
+  {
+   "id": "lingbot-vla-2.0",
+   "name": "LingBot-VLA 2.0",
+   "c90": 10,
+   "capped": false,
+   "pushed": "2026-11-11"
+  },
+  {
+   "id": "internvla-a1.5",
+   "name": "InternVLA-A1.5",
+   "c90": 10,
+   "capped": false,
+   "pushed": "2026-12-04"
+  },
+  {
+   "id": "genie-envisioner",
+   "name": "Genie Envisioner（GE-Act）",
+   "c90": 2,
+   "capped": false,
+   "pushed": "2026-09-10"
+  },
+  {
+   "id": "x-vla",
+   "name": "X-VLA",
+   "c90": 1,
+   "capped": false,
+   "pushed": "2026-10-20"
+  },
+  {
+   "id": "wall-oss",
+   "name": "WALL-OSS",
+   "c90": 1,
+   "capped": false,
+   "pushed": "2026-09-18"
+  },
+  {
+   "id": "internvla-m1",
+   "name": "InternVLA-M1",
+   "c90": 1,
+   "capped": false,
+   "pushed": "2026-10-09"
+  }
+ ],
+ "stars_gain": [
+  {
+   "id": "smolvla",
+   "name": "SmolVLA",
+   "delta": 90,
+   "stars": 29262
+  },
+  {
+   "id": "pi0",
+   "name": "π0 (pi-zero)",
+   "delta": 57,
+   "stars": 14866
+  },
+  {
+   "id": "pi0.5",
+   "name": "π0.5",
+   "delta": 57,
+   "stars": 14866
+  },
+  {
+   "id": "vjepa2-ac",
+   "name": "V-JEPA 2-AC",
+   "delta": 20,
+   "stars": 4958
+  },
+  {
+   "id": "gr00t-n1.5-3b",
+   "name": "GR00T N1.5 3B",
+   "delta": 17,
+   "stars": 8446
+  },
+  {
+   "id": "gr00t-n1.7",
+   "name": "Isaac GR00T N1.7",
+   "delta": 17,
+   "stars": 8446
+  },
+  {
+   "id": "openvla",
+   "name": "OpenVLA",
+   "delta": 16,
+   "stars": 7380
+  },
+  {
+   "id": "lingbot-vla-2.0",
+   "name": "LingBot-VLA 2.0",
+   "delta": 8,
+   "stars": 1155
+  },
+  {
+   "id": "internvla-a1.5",
+   "name": "InternVLA-A1.5",
+   "delta": 7,
+   "stars": 584
+  },
+  {
+   "id": "lingbot-vla-4b",
+   "name": "LingBot-VLA 4B",
+   "delta": 7,
+   "stars": 1908
+  }
+ ],
+ "downloads": [
+  {
+   "id": "smolvla",
+   "name": "SmolVLA",
+   "dl30": 86749,
+   "repo": "lerobot/smolvla_base"
+  },
+  {
+   "id": "openvla",
+   "name": "OpenVLA",
+   "dl30": 70360,
+   "repo": "openvla/openvla-7b"
+  },
+  {
+   "id": "gr00t-n1.7",
+   "name": "Isaac GR00T N1.7",
+   "dl30": 29134,
+   "repo": "nvidia/GR00T-N1.7-3B"
+  },
+  {
+   "id": "pi0.5",
+   "name": "π0.5",
+   "dl30": 22692,
+   "repo": "lerobot/pi05_base"
+  },
+  {
+   "id": "pi0",
+   "name": "π0 (pi-zero)",
+   "dl30": 9876,
+   "repo": "lerobot/pi0_base"
+  },
+  {
+   "id": "gr00t-n1.6-3b",
+   "name": "GR00T N1.6 3B",
+   "dl30": 7770,
+   "repo": "nvidia/GR00T-N1.6-3B"
+  },
+  {
+   "id": "x-vla",
+   "name": "X-VLA",
+   "dl30": 6645,
+   "repo": "2toINF/X-VLA-Pt"
+  },
+  {
+   "id": "gr00t-n1.5-3b",
+   "name": "GR00T N1.5 3B",
+   "dl30": 2374,
+   "repo": "nvidia/GR00T-N1.5-3B"
+  },
+  {
+   "id": "cogact",
+   "name": "CogACT",
+   "dl30": 1671,
+   "repo": "CogACT/CogACT-Base"
+  },
+  {
+   "id": "spatialvla",
+   "name": "SpatialVLA",
+   "dl30": 1151,
+   "repo": "IPEC-COMMUNITY/spatialvla-4b-224-pt"
+  }
+ ],
+ "stale": [
+  {
+   "id": "gr-1",
+   "name": "GR-1",
+   "days": 958,
+   "pushed": "2024-04-22",
+   "archived": false
+  },
+  {
+   "id": "octo",
+   "name": "Octo",
+   "days": 858,
+   "pushed": "2024-07-31",
+   "archived": false
+  },
+  {
+   "id": "hpt",
+   "name": "HPT（Heterogeneous Pre-trained Transformers）",
+   "days": 730,
+   "pushed": "2024-12-06",
+   "archived": false
+  },
+  {
+   "id": "lapa",
+   "name": "LAPA",
+   "days": 683,
+   "pushed": "2025-01-22",
+   "archived": false
+  },
+  {
+   "id": "minivla",
+   "name": "MiniVLA",
+   "days": 627,
+   "pushed": "2025-03-19",
+   "archived": false
+  },
+  {
+   "id": "openvla",
+   "name": "OpenVLA",
+   "days": 623,
+   "pushed": "2025-03-23",
+   "archived": false
+  },
+  {
+   "id": "dexvla",
+   "name": "DexVLA",
+   "days": 600,
+   "pushed": "2025-04-15",
+   "archived": false
+  },
+  {
+   "id": "spatialvla",
+   "name": "SpatialVLA",
+   "days": 531,
+   "pushed": "2025-06-23",
+   "archived": false
+  },
+  {
+   "id": "eo-1",
+   "name": "EO-1",
+   "days": 438,
+   "pushed": "2025-09-24",
+   "archived": false
+  },
+  {
+   "id": "cogact",
+   "name": "CogACT",
+   "days": 402,
+   "pushed": "2025-10-30",
+   "archived": false
+  },
+  {
+   "id": "univla",
+   "name": "UniVLA",
+   "days": 382,
+   "pushed": "2025-11-19",
+   "archived": false
+  },
+  {
+   "id": "nora",
+   "name": "NORA",
+   "days": 331,
+   "pushed": "2026-01-09",
+   "archived": false
+  },
+  {
+   "id": "rdt-1b",
+   "name": "RDT-1B",
+   "days": 319,
+   "pushed": "2026-01-21",
+   "archived": false
+  },
+  {
+   "id": "rynnvla-001",
+   "name": "RynnVLA-001",
+   "days": 317,
+   "pushed": "2026-01-23",
+   "archived": false
+  },
+  {
+   "id": "rdt2-vq",
+   "name": "RDT2-VQ",
+   "days": 302,
+   "pushed": "2026-02-07",
+   "archived": false
+  },
+  {
+   "id": "vla-0",
+   "name": "VLA-0",
+   "days": 288,
+   "pushed": "2026-02-21",
+   "archived": false
+  },
+  {
+   "id": "magma",
+   "name": "Magma-8B",
+   "days": 278,
+   "pushed": "2026-03-03",
+   "archived": false
+  },
+  {
+   "id": "llava-vla",
+   "name": "LLaVA-VLA",
+   "days": 269,
+   "pushed": "2026-03-12",
+   "archived": false
+  },
+  {
+   "id": "vla-adapter",
+   "name": "VLA-Adapter",
+   "days": 262,
+   "pushed": "2026-03-19",
+   "archived": false
+  },
+  {
+   "id": "robovlms",
+   "name": "RoboVLMs（KosMos P.H.）",
+   "days": 236,
+   "pushed": "2026-04-14",
+   "archived": false
+  },
+  {
+   "id": "being-h0",
+   "name": "Being-H0",
+   "days": 216,
+   "pushed": "2026-05-04",
+   "archived": false
+  },
+  {
+   "id": "molmoact",
+   "name": "MolmoAct",
+   "days": 209,
+   "pushed": "2026-05-11",
+   "archived": false
+  },
+  {
+   "id": "go-1",
+   "name": "GO-1 (Genie Operator-1)",
+   "days": 191,
+   "pushed": "2026-05-29",
+   "archived": false
+  },
+  {
+   "id": "spirit-v1.5",
+   "name": "Spirit v1.5",
+   "days": 191,
+   "pushed": "2026-05-29",
+   "archived": false
+  }
+ ],
+ "new_measurements": [],
+ "summary": {
+  "zh": "2026-11-30 至 2026-12-07：索引 40 个模型；本周新收录 0 个，权重在本周内更新的 0 个，许可证文本变化 0 个；实测新增 0 条（累计 15 条）；超过 180 天无推送的仓库 24 个。数据取自 7 天的每日快照。",
+  "en": "2026-11-30 to 2026-12-07: 40 models indexed; 0 newly indexed this week, 0 with weights modified this week, 0 licence-text changes; 0 new measurements (15 total); 24 repositories with no push for over 180 days. Based on 7 daily snapshots."
+ },
+ "x_en": "Open VLA weekly 2026-W50: 40 models tracked, 0 weights updated, 0 new latency measurements. Most commits in 90 d: SmolVLA (100+). Numbers only, sources on every row.",
+ "url": "https://robo.sinanlab.com/weekly/2026-W50"
+}
