@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-09T23:54:22+00:00",
+ "generated": "2026-12-10T23:30:00+00:00",
  "items": {
   "primebot-primesim": {
    "model_id": "primebot-primesim",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/qiyuan-robot/PrimeSim",
    "code_url": "https://github.com/PrimebotTech/PrimeSim",
    "github": {
     "ok": true,
     "repo": "PrimebotTech/PrimeSim",
-    "stars": 12,
+    "stars": 13,
     "forks": 0,
     "open_issues": 1,
     "pushed_at": "2026-11-25",
@@ -20,13 +20,13 @@
     "commits_90d": 5,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 14
+    "days_since_push": 15
    },
    "hf": {
     "ok": true,
     "repo": "qiyuan-robot/PrimeSim",
-    "downloads_30d": 4043,
-    "downloads_all": 4242,
+    "downloads_30d": 4041,
+    "downloads_all": 4244,
     "likes": 2,
     "last_modified": "2026-11-06",
     "gated": false
@@ -38,14 +38,14 @@
   },
   "matrix-game-4-0": {
    "model_id": "matrix-game-4-0",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/Skywork/Matrix-Game-4.0",
    "code_url": "https://github.com/SkyworkAI/Matrix-Game/tree/main/Matrix-Game-4",
    "github": {
     "ok": true,
     "repo": "SkyworkAI/Matrix-Game",
-    "stars": 3048,
+    "stars": 3050,
     "forks": 319,
     "open_issues": 47,
     "pushed_at": "2026-10-29",
@@ -55,13 +55,13 @@
     "commits_90d": 25,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 41
+    "days_since_push": 42
    },
    "hf": {
     "ok": true,
     "repo": "Skywork/Matrix-Game-4.0",
-    "downloads_30d": 802,
-    "downloads_all": 1890,
+    "downloads_30d": 794,
+    "downloads_all": 1909,
     "likes": 74,
     "last_modified": "2026-10-16",
     "gated": false
@@ -69,31 +69,31 @@
    "modelscope": {
     "ok": true,
     "path": "Skywork/Matrix-Game-4.0",
-    "downloads": 552,
+    "downloads": 558,
     "updated": "2026-10-16",
     "official_org": true
    }
   },
   "lingbot-world-v2-14b-causal-pretrain": {
    "model_id": "lingbot-world-v2-14b-causal-pretrain",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "CC BY-NC-SA 4.0",
    "weights_url": "https://huggingface.co/robbyant/lingbot-world-v2-14b-causal-pretrain",
    "code_url": "https://github.com/Robbyant/lingbot-world-v2",
    "github": {
     "ok": true,
     "repo": "Robbyant/lingbot-world-v2",
-    "stars": 1957,
-    "forks": 155,
+    "stars": 1961,
+    "forks": 156,
     "open_issues": 10,
     "pushed_at": "2026-09-10",
     "archived": false,
     "license": "NOASSERTION",
     "default_branch": "main",
-    "commits_90d": 6,
+    "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 90
+    "days_since_push": 91
    },
    "hf": {
     "ok": true,
@@ -107,31 +107,31 @@
    "modelscope": {
     "ok": true,
     "path": "Robbyant/lingbot-world-v2-14b-causal-pretrain",
-    "downloads": 168,
+    "downloads": 170,
     "updated": "2026-09-10",
     "official_org": true
    }
   },
   "lingbot-world-v2-14b-bid": {
    "model_id": "lingbot-world-v2-14b-bid",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "CC BY-NC-SA 4.0",
    "weights_url": "https://huggingface.co/robbyant/lingbot-world-v2-14b-bid",
    "code_url": "https://github.com/Robbyant/lingbot-world-v2",
    "github": {
     "ok": true,
     "repo": "Robbyant/lingbot-world-v2",
-    "stars": 1957,
-    "forks": 155,
+    "stars": 1961,
+    "forks": 156,
     "open_issues": 10,
     "pushed_at": "2026-09-10",
     "archived": false,
     "license": "NOASSERTION",
     "default_branch": "main",
-    "commits_90d": 6,
+    "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 90
+    "days_since_push": 91
    },
    "hf": {
     "ok": true,
@@ -145,31 +145,31 @@
    "modelscope": {
     "ok": true,
     "path": "Robbyant/lingbot-world-v2-14b-bid",
-    "downloads": 96,
+    "downloads": 97,
     "updated": "2026-09-10",
     "official_org": true
    }
   },
   "lingbot-world-v2-1-3b-causal-fast": {
    "model_id": "lingbot-world-v2-1-3b-causal-fast",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "CC BY-NC-SA 4.0",
    "weights_url": "https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast",
    "code_url": "https://github.com/Robbyant/lingbot-world-v2",
    "github": {
     "ok": true,
     "repo": "Robbyant/lingbot-world-v2",
-    "stars": 1957,
-    "forks": 155,
+    "stars": 1961,
+    "forks": 156,
     "open_issues": 10,
     "pushed_at": "2026-09-10",
     "archived": false,
     "license": "NOASSERTION",
     "default_branch": "main",
-    "commits_90d": 6,
+    "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 90
+    "days_since_push": 91
    },
    "hf": {
     "ok": true,
@@ -183,14 +183,14 @@
    "modelscope": {
     "ok": true,
     "path": "Robbyant/lingbot-world-v2-1.3b-causal-fast",
-    "downloads": 1006,
+    "downloads": 1014,
     "updated": "2026-09-10",
     "official_org": true
    }
   },
   "xiaomi-robotics-u0-sequence": {
    "model_id": "xiaomi-robotics-u0-sequence",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U0-Sequence",
    "code_url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U0",
@@ -204,16 +204,16 @@
     "archived": false,
     "license": "Apache-2.0",
     "default_branch": "main",
-    "commits_90d": 3,
+    "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 90
+    "days_since_push": 91
    },
    "hf": {
     "ok": true,
     "repo": "XiaomiRobotics/Xiaomi-Robotics-U0-Sequence",
     "downloads_30d": 70,
-    "downloads_all": 227,
+    "downloads_all": 228,
     "likes": 5,
     "last_modified": "2026-09-09",
     "gated": false
@@ -221,14 +221,14 @@
    "modelscope": {
     "ok": true,
     "path": "XiaomiRobotics/Xiaomi-Robotics-U0-Sequence",
-    "downloads": 83,
+    "downloads": 85,
     "updated": "2026-09-09",
     "official_org": true
    }
   },
   "xiaomi-robotics-u0-4b-sequence": {
    "model_id": "xiaomi-robotics-u0-4b-sequence",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U0-4B-Sequence",
    "code_url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U0",
@@ -242,16 +242,16 @@
     "archived": false,
     "license": "Apache-2.0",
     "default_branch": "main",
-    "commits_90d": 3,
+    "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 90
+    "days_since_push": 91
    },
    "hf": {
     "ok": true,
     "repo": "XiaomiRobotics/Xiaomi-Robotics-U0-4B-Sequence",
     "downloads_30d": 83,
-    "downloads_all": 257,
+    "downloads_all": 258,
     "likes": 6,
     "last_modified": "2026-09-09",
     "gated": false
@@ -259,14 +259,14 @@
    "modelscope": {
     "ok": true,
     "path": "XiaomiRobotics/Xiaomi-Robotics-U0-4B-Sequence",
-    "downloads": 103,
+    "downloads": 105,
     "updated": "2026-09-09",
     "official_org": true
    }
   },
   "xiaomi-robotics-u0-4b": {
    "model_id": "xiaomi-robotics-u0-4b",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U0-4B",
    "code_url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U0",
@@ -280,16 +280,16 @@
     "archived": false,
     "license": "Apache-2.0",
     "default_branch": "main",
-    "commits_90d": 3,
+    "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 90
+    "days_since_push": 91
    },
    "hf": {
     "ok": true,
     "repo": "XiaomiRobotics/Xiaomi-Robotics-U0-4B",
-    "downloads_30d": 77,
-    "downloads_all": 238,
+    "downloads_30d": 79,
+    "downloads_all": 241,
     "likes": 13,
     "last_modified": "2026-09-09",
     "gated": false
@@ -297,21 +297,21 @@
    "modelscope": {
     "ok": true,
     "path": "XiaomiRobotics/Xiaomi-Robotics-U0-4B",
-    "downloads": 129,
+    "downloads": 132,
     "updated": "2026-09-09",
     "official_org": true
    }
   },
   "echo-wm-flash": {
    "model_id": "echo-wm-flash",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "LTX-2 Community License",
    "weights_url": "https://huggingface.co/Echo-Team/Echo-WM",
    "code_url": "https://github.com/jd-opensource/JoyAI-Echo/tree/main/echo_wm",
    "github": {
     "ok": true,
     "repo": "jd-opensource/JoyAI-Echo",
-    "stars": 2071,
+    "stars": 2072,
     "forks": 177,
     "open_issues": 8,
     "pushed_at": "2026-11-04",
@@ -321,13 +321,13 @@
     "commits_90d": 1,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 35
+    "days_since_push": 36
    },
    "hf": {
     "ok": true,
     "repo": "Echo-Team/Echo-WM",
-    "downloads_30d": 41,
-    "downloads_all": 516,
+    "downloads_30d": 35,
+    "downloads_all": 517,
     "likes": 11,
     "last_modified": "2026-08-28",
     "gated": false
@@ -339,14 +339,14 @@
   },
   "echo-wm-base": {
    "model_id": "echo-wm-base",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "LTX-2 Community License",
    "weights_url": "https://huggingface.co/Echo-Team/Echo-WM",
    "code_url": "https://github.com/jd-opensource/JoyAI-Echo/tree/main/echo_wm",
    "github": {
     "ok": true,
     "repo": "jd-opensource/JoyAI-Echo",
-    "stars": 2071,
+    "stars": 2072,
     "forks": 177,
     "open_issues": 8,
     "pushed_at": "2026-11-04",
@@ -356,13 +356,13 @@
     "commits_90d": 1,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 35
+    "days_since_push": 36
    },
    "hf": {
     "ok": true,
     "repo": "Echo-Team/Echo-WM",
-    "downloads_30d": 41,
-    "downloads_all": 516,
+    "downloads_30d": 35,
+    "downloads_all": 517,
     "likes": 11,
     "last_modified": "2026-08-28",
     "gated": false
@@ -374,7 +374,7 @@
   },
   "ace-ntu-puffin-world-pro": {
    "model_id": "ace-ntu-puffin-world-pro",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "NTU S-Lab License 1.0",
    "weights_url": "https://huggingface.co/ACERobotics/Puffin-World",
    "code_url": "https://github.com/KangLiao929/Puffin",
@@ -391,7 +391,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 96
+    "days_since_push": 97
    },
    "hf": {
     "ok": true,
@@ -405,14 +405,14 @@
    "modelscope": {
     "ok": true,
     "path": "ACERobotics/Puffin-World",
-    "downloads": 32,
+    "downloads": 34,
     "updated": "2026-09-06",
     "official_org": true
    }
   },
   "ace-ntu-puffin-world-base": {
    "model_id": "ace-ntu-puffin-world-base",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "NTU S-Lab License 1.0",
    "weights_url": "https://huggingface.co/ACERobotics/Puffin-World",
    "code_url": "https://github.com/KangLiao929/Puffin",
@@ -429,7 +429,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 96
+    "days_since_push": 97
    },
    "hf": {
     "ok": true,
@@ -443,28 +443,28 @@
    "modelscope": {
     "ok": true,
     "path": "ACERobotics/Puffin-World",
-    "downloads": 32,
+    "downloads": 34,
     "updated": "2026-09-06",
     "official_org": true
    }
   },
   "cosmos3-edge": {
    "model_id": "cosmos3-edge",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "OpenMDW-1.1",
    "weights_url": "https://huggingface.co/nvidia/Cosmos3-Edge",
    "code_url": "https://github.com/NVIDIA/cosmos",
    "github": {
     "ok": true,
     "repo": "NVIDIA/cosmos",
-    "stars": 12580,
-    "forks": 985,
+    "stars": 12586,
+    "forks": 987,
     "open_issues": 28,
-    "pushed_at": "2026-12-09",
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "NOASSERTION",
     "default_branch": "main",
-    "commits_90d": 35,
+    "commits_90d": 34,
     "commits_90d_capped": false,
     "latest_release": {
      "tag": "Cosmos3",
@@ -475,23 +475,23 @@
    "hf": {
     "ok": true,
     "repo": "nvidia/Cosmos3-Edge",
-    "downloads_30d": 43714,
-    "downloads_all": 2623064,
-    "likes": 257,
+    "downloads_30d": 44661,
+    "downloads_all": 2624999,
+    "likes": 258,
     "last_modified": "2026-11-12",
     "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "nv-community/Cosmos3-Edge",
-    "downloads": 9019,
+    "downloads": 9073,
     "updated": "2026-11-13",
     "official_org": false
    }
   },
   "xiaomi-robotics-u0": {
    "model_id": "xiaomi-robotics-u0",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U0",
    "code_url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U0",
@@ -505,16 +505,16 @@
     "archived": false,
     "license": "Apache-2.0",
     "default_branch": "main",
-    "commits_90d": 3,
+    "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 90
+    "days_since_push": 91
    },
    "hf": {
     "ok": true,
     "repo": "XiaomiRobotics/Xiaomi-Robotics-U0",
     "downloads_30d": 98,
-    "downloads_all": 457,
+    "downloads_all": 460,
     "likes": 33,
     "last_modified": "2026-07-15",
     "gated": false
@@ -522,31 +522,31 @@
    "modelscope": {
     "ok": true,
     "path": "XiaomiRobotics/Xiaomi-Robotics-U0",
-    "downloads": 196,
+    "downloads": 199,
     "updated": "2026-07-15",
     "official_org": true
    }
   },
   "lingbot-world-v2-14b-causal-fast": {
    "model_id": "lingbot-world-v2-14b-causal-fast",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "CC BY-NC-SA 4.0",
    "weights_url": "https://huggingface.co/robbyant/lingbot-world-v2-14b-causal-fast",
    "code_url": "https://github.com/Robbyant/lingbot-world-v2",
    "github": {
     "ok": true,
     "repo": "Robbyant/lingbot-world-v2",
-    "stars": 1957,
-    "forks": 155,
+    "stars": 1961,
+    "forks": 156,
     "open_issues": 10,
     "pushed_at": "2026-09-10",
     "archived": false,
     "license": "NOASSERTION",
     "default_branch": "main",
-    "commits_90d": 6,
+    "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 90
+    "days_since_push": 91
    },
    "hf": {
     "ok": true,
@@ -560,23 +560,23 @@
    "modelscope": {
     "ok": true,
     "path": "Robbyant/lingbot-world-v2-14b-causal-fast",
-    "downloads": 910,
+    "downloads": 913,
     "updated": "2026-07-09",
     "official_org": true
    }
   },
   "ace-robotics-kairos-3-1-4b-robot-480p": {
    "model_id": "ace-robotics-kairos-3-1-4b-robot-480p",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/ACERobotics/Kairos3.1-4B-robot-480P",
    "code_url": "https://github.com/DAXIAORobotics/kairos",
    "github": {
     "ok": true,
     "repo": "DAXIAORobotics/kairos",
-    "stars": 3343,
-    "forks": 558,
-    "open_issues": 6,
+    "stars": 3345,
+    "forks": 559,
+    "open_issues": 7,
     "pushed_at": "2026-09-15",
     "archived": false,
     "license": "Apache-2.0",
@@ -584,28 +584,28 @@
     "commits_90d": 1,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 85
+    "days_since_push": 86
    },
    "hf": {
     "ok": true,
     "repo": "ACERobotics/Kairos3.1-4B-robot-480P",
-    "downloads_30d": 29,
+    "downloads_30d": 28,
     "downloads_all": 309,
-    "likes": 1,
+    "likes": 2,
     "last_modified": "2026-07-08",
     "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "ACERobotics/Kairos3.1-4B-robot-480P",
-    "downloads": 36,
+    "downloads": 37,
     "updated": "2026-08-18",
     "official_org": true
    }
   },
   "agibot-ge-sim-2-0-2b": {
    "model_id": "agibot-ge-sim-2-0-2b",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "CC BY-NC-SA 4.0",
    "weights_url": "https://huggingface.co/agibot-world/Genie-Envisioner-Sim-v2.0",
    "code_url": "https://github.com/AgibotTech/GE-Sim-V2",
@@ -622,7 +622,7 @@
     "commits_90d": 2,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 50
+    "days_since_push": 51
    },
    "hf": {
     "ok": true,
@@ -640,21 +640,21 @@
   },
   "cosmos3-super": {
    "model_id": "cosmos3-super",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "OpenMDW-1.1",
    "weights_url": "https://huggingface.co/nvidia/Cosmos3-Super",
    "code_url": "https://github.com/NVIDIA/cosmos",
    "github": {
     "ok": true,
     "repo": "NVIDIA/cosmos",
-    "stars": 12580,
-    "forks": 985,
+    "stars": 12586,
+    "forks": 987,
     "open_issues": 28,
-    "pushed_at": "2026-12-09",
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "NOASSERTION",
     "default_branch": "main",
-    "commits_90d": 35,
+    "commits_90d": 34,
     "commits_90d_capped": false,
     "latest_release": {
      "tag": "Cosmos3",
@@ -665,37 +665,37 @@
    "hf": {
     "ok": true,
     "repo": "nvidia/Cosmos3-Super",
-    "downloads_30d": 47225,
-    "downloads_all": 569688,
-    "likes": 294,
+    "downloads_30d": 46415,
+    "downloads_all": 571390,
+    "likes": 295,
     "last_modified": "2026-11-12",
     "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "nv-community/Cosmos3-Super",
-    "downloads": 10665,
+    "downloads": 10718,
     "updated": "2026-11-13",
     "official_org": false
    }
   },
   "cosmos3-nano": {
    "model_id": "cosmos3-nano",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "OpenMDW-1.1",
    "weights_url": "https://huggingface.co/nvidia/Cosmos3-Nano",
    "code_url": "https://github.com/NVIDIA/cosmos",
    "github": {
     "ok": true,
     "repo": "NVIDIA/cosmos",
-    "stars": 12580,
-    "forks": 985,
+    "stars": 12586,
+    "forks": 987,
     "open_issues": 28,
-    "pushed_at": "2026-12-09",
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "NOASSERTION",
     "default_branch": "main",
-    "commits_90d": 35,
+    "commits_90d": 34,
     "commits_90d_capped": false,
     "latest_release": {
      "tag": "Cosmos3",
@@ -706,8 +706,8 @@
    "hf": {
     "ok": true,
     "repo": "nvidia/Cosmos3-Nano",
-    "downloads_30d": 1323321,
-    "downloads_all": 3389270,
+    "downloads_30d": 1134389,
+    "downloads_all": 3390823,
     "likes": 430,
     "last_modified": "2026-11-12",
     "gated": false
@@ -715,21 +715,21 @@
    "modelscope": {
     "ok": true,
     "path": "nv-community/Cosmos3-Nano",
-    "downloads": 210414,
+    "downloads": 210496,
     "updated": "2026-11-13",
     "official_org": false
    }
   },
   "blm-lab-boundless-world-model": {
    "model_id": "blm-lab-boundless-world-model",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": null,
    "weights_url": "https://huggingface.co/BLM-Lab/Boundless-World-Model",
    "code_url": "https://github.com/boundless-large-model/boundless-world-model",
    "github": {
     "ok": true,
     "repo": "boundless-large-model/boundless-world-model",
-    "stars": 1838,
+    "stars": 1839,
     "forks": 74,
     "open_issues": 6,
     "pushed_at": "2026-09-09",
@@ -739,13 +739,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 91
+    "days_since_push": 92
    },
    "hf": {
     "ok": true,
     "repo": "BLM-Lab/Boundless-World-Model",
-    "downloads_30d": 58,
-    "downloads_all": 364,
+    "downloads_30d": 60,
+    "downloads_all": 368,
     "likes": 6,
     "last_modified": "2026-05-29",
     "gated": false
@@ -757,14 +757,14 @@
   },
   "hy-world-2-0": {
    "model_id": "hy-world-2-0",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Tencent HY-World 2.0 Community License",
    "weights_url": "https://huggingface.co/tencent/HY-World-2.0",
    "code_url": "https://github.com/Tencent-Hunyuan/HY-World-2.0",
    "github": {
     "ok": true,
     "repo": "Tencent-Hunyuan/HY-World-2.0",
-    "stars": 2945,
+    "stars": 2947,
     "forks": 257,
     "open_issues": 17,
     "pushed_at": "2026-08-12",
@@ -774,13 +774,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 119
+    "days_since_push": 120
    },
    "hf": {
     "ok": true,
     "repo": "tencent/HY-World-2.0",
-    "downloads_30d": 3402,
-    "downloads_all": 26603,
+    "downloads_30d": 3460,
+    "downloads_all": 26768,
     "likes": 536,
     "last_modified": "2026-05-21",
     "gated": false
@@ -788,23 +788,23 @@
    "modelscope": {
     "ok": true,
     "path": "Tencent-Hunyuan/HY-World-2.0",
-    "downloads": 34418,
+    "downloads": 34464,
     "updated": "2026-07-18",
     "official_org": false
    }
   },
   "sana-wm": {
    "model_id": "sana-wm",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0（内含的 LTX-2 refiner/VAE 沿用 LTX-2 上游许可 ltx-2-community-license-agreement）",
    "weights_url": "https://huggingface.co/Efficient-Large-Model/SANA-WM_bidirectional",
    "code_url": "https://github.com/NVlabs/Sana",
    "github": {
     "ok": true,
     "repo": "NVlabs/Sana",
-    "stars": 10011,
-    "forks": 826,
-    "open_issues": 139,
+    "stars": 10020,
+    "forks": 827,
+    "open_issues": 145,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "Apache-2.0",
@@ -815,7 +815,7 @@
      "tag": "2.1",
      "at": "2026-11-30"
     },
-    "days_since_push": 0
+    "days_since_push": 1
    },
    "hf": {
     "ok": true,
@@ -829,21 +829,21 @@
    "modelscope": {
     "ok": true,
     "path": "Efficient-Large-Model/SANA-WM_bidirectional",
-    "downloads": 714,
+    "downloads": 719,
     "updated": "2026-08-01",
     "official_org": true
    }
   },
   "lingbot-world-fast": {
    "model_id": "lingbot-world-fast",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/robbyant/lingbot-world-fast",
    "code_url": "https://github.com/Robbyant/lingbot-world",
    "github": {
     "ok": true,
     "repo": "Robbyant/lingbot-world",
-    "stars": 4605,
+    "stars": 4608,
     "forks": 415,
     "open_issues": 42,
     "pushed_at": "2026-07-09",
@@ -853,13 +853,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 153
+    "days_since_push": 154
    },
    "hf": {
     "ok": true,
     "repo": "robbyant/lingbot-world-fast",
-    "downloads_30d": 8752,
-    "downloads_all": 169644,
+    "downloads_30d": 8642,
+    "downloads_all": 169766,
     "likes": 24,
     "last_modified": "2026-04-02",
     "gated": false
@@ -867,21 +867,21 @@
    "modelscope": {
     "ok": true,
     "path": "Robbyant/lingbot-world-fast",
-    "downloads": 300,
+    "downloads": 301,
     "updated": "2026-04-28",
     "official_org": true
    }
   },
   "matrix-game-3-0": {
    "model_id": "matrix-game-3-0",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/Skywork/Matrix-Game-3.0",
    "code_url": "https://github.com/SkyworkAI/Matrix-Game/tree/main/Matrix-Game-3",
    "github": {
     "ok": true,
     "repo": "SkyworkAI/Matrix-Game",
-    "stars": 3048,
+    "stars": 3050,
     "forks": 319,
     "open_issues": 47,
     "pushed_at": "2026-10-29",
@@ -891,13 +891,13 @@
     "commits_90d": 25,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 41
+    "days_since_push": 42
    },
    "hf": {
     "ok": true,
     "repo": "Skywork/Matrix-Game-3.0",
-    "downloads_30d": 219,
-    "downloads_all": 2248,
+    "downloads_30d": 214,
+    "downloads_all": 2254,
     "likes": 135,
     "last_modified": "2026-10-26",
     "gated": false
@@ -905,23 +905,23 @@
    "modelscope": {
     "ok": true,
     "path": "Skywork/Matrix-Game-3.0",
-    "downloads": 690,
+    "downloads": 694,
     "updated": "2026-10-28",
     "official_org": true
    }
   },
   "v-jepa-2-1-vit-gigantic-384": {
    "model_id": "v-jepa-2-1-vit-gigantic-384",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": null,
    "weights_url": "https://dl.fbaipublicfiles.com/vjepa2/vjepa2_1_vitG_384.pt",
    "code_url": "https://github.com/facebookresearch/vjepa2",
    "github": {
     "ok": true,
     "repo": "facebookresearch/vjepa2",
-    "stars": 4971,
-    "forks": 603,
-    "open_issues": 101,
+    "stars": 4974,
+    "forks": 604,
+    "open_issues": 103,
     "pushed_at": "2026-10-29",
     "archived": false,
     "license": "MIT",
@@ -929,7 +929,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 41
+    "days_since_push": 42
    },
    "hf": {
     "ok": false,
@@ -942,14 +942,14 @@
   },
   "lingbot-world-base-act": {
    "model_id": "lingbot-world-base-act",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/robbyant/lingbot-world-base-act-preview",
    "code_url": "https://github.com/Robbyant/lingbot-world",
    "github": {
     "ok": true,
     "repo": "Robbyant/lingbot-world",
-    "stars": 4605,
+    "stars": 4608,
     "forks": 415,
     "open_issues": 42,
     "pushed_at": "2026-07-09",
@@ -959,7 +959,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 153
+    "days_since_push": 154
    },
    "hf": {
     "ok": true,
@@ -977,16 +977,16 @@
   },
   "ace-robotics-kairos-3-0-4b-robot-480p": {
    "model_id": "ace-robotics-kairos-3-0-4b-robot-480p",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/ACERobotics/kairos-sensenova-robot-4B-480P",
    "code_url": "https://github.com/DAXIAORobotics/kairos",
    "github": {
     "ok": true,
     "repo": "DAXIAORobotics/kairos",
-    "stars": 3343,
-    "forks": 558,
-    "open_issues": 6,
+    "stars": 3345,
+    "forks": 559,
+    "open_issues": 7,
     "pushed_at": "2026-09-15",
     "archived": false,
     "license": "Apache-2.0",
@@ -994,13 +994,13 @@
     "commits_90d": 1,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 85
+    "days_since_push": 86
    },
    "hf": {
     "ok": true,
     "repo": "ACERobotics/kairos-sensenova-robot-4B-480P",
-    "downloads_30d": 21,
-    "downloads_all": 264,
+    "downloads_30d": 22,
+    "downloads_all": 266,
     "likes": 7,
     "last_modified": "2026-03-26",
     "gated": false
@@ -1008,21 +1008,21 @@
    "modelscope": {
     "ok": true,
     "path": "ACERobotics/kairos-sensenova-robot-4B-480P",
-    "downloads": 34,
+    "downloads": 35,
     "updated": "2026-08-18",
     "official_org": true
    }
   },
   "lingbot-world-base-cam": {
    "model_id": "lingbot-world-base-cam",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/robbyant/lingbot-world-base-cam",
    "code_url": "https://github.com/Robbyant/lingbot-world",
    "github": {
     "ok": true,
     "repo": "Robbyant/lingbot-world",
-    "stars": 4605,
+    "stars": 4608,
     "forks": 415,
     "open_issues": 42,
     "pushed_at": "2026-07-09",
@@ -1032,7 +1032,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 153
+    "days_since_push": 154
    },
    "hf": {
     "ok": true,
@@ -1053,14 +1053,14 @@
   },
   "robbyant-lingbot-va": {
    "model_id": "robbyant-lingbot-va",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/robbyant/lingbot-va-base",
    "code_url": "https://github.com/Robbyant/lingbot-va",
    "github": {
     "ok": true,
     "repo": "Robbyant/lingbot-va",
-    "stars": 2010,
+    "stars": 2012,
     "forks": 195,
     "open_issues": 78,
     "pushed_at": "2026-07-09",
@@ -1070,7 +1070,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 153
+    "days_since_push": 154
    },
    "hf": {
     "ok": true,
@@ -1091,14 +1091,14 @@
   },
   "hy-world-1-5-worldplay-5b": {
    "model_id": "hy-world-1-5-worldplay-5b",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Tencent HY-WorldPlay Community License",
    "weights_url": "https://huggingface.co/tencent/HY-WorldPlay",
    "code_url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
    "github": {
     "ok": true,
     "repo": "Tencent-Hunyuan/HY-WorldPlay",
-    "stars": 1645,
+    "stars": 1646,
     "forks": 148,
     "open_issues": 29,
     "pushed_at": "2026-11-25",
@@ -1108,13 +1108,13 @@
     "commits_90d": 4,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 14
+    "days_since_push": 15
    },
    "hf": {
     "ok": true,
     "repo": "tencent/HY-WorldPlay",
-    "downloads_30d": 461,
-    "downloads_all": 12212,
+    "downloads_30d": 474,
+    "downloads_all": 12241,
     "likes": 318,
     "last_modified": "2026-03-06",
     "gated": false
@@ -1122,21 +1122,21 @@
    "modelscope": {
     "ok": true,
     "path": "Tencent-Hunyuan/HY-WorldPlay",
-    "downloads": 4735,
+    "downloads": 4741,
     "updated": "2026-07-16",
     "official_org": false
    }
   },
   "hy-world-1-5-worldplay-8b": {
    "model_id": "hy-world-1-5-worldplay-8b",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Tencent HY-WorldPlay Community License",
    "weights_url": "https://huggingface.co/tencent/HY-WorldPlay",
    "code_url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
    "github": {
     "ok": true,
     "repo": "Tencent-Hunyuan/HY-WorldPlay",
-    "stars": 1645,
+    "stars": 1646,
     "forks": 148,
     "open_issues": 29,
     "pushed_at": "2026-11-25",
@@ -1146,13 +1146,13 @@
     "commits_90d": 4,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 14
+    "days_since_push": 15
    },
    "hf": {
     "ok": true,
     "repo": "tencent/HY-WorldPlay",
-    "downloads_30d": 461,
-    "downloads_all": 12212,
+    "downloads_30d": 474,
+    "downloads_all": 12241,
     "likes": 318,
     "last_modified": "2026-03-06",
     "gated": false
@@ -1160,40 +1160,40 @@
    "modelscope": {
     "ok": true,
     "path": "Tencent-Hunyuan/HY-WorldPlay",
-    "downloads": 4735,
+    "downloads": 4741,
     "updated": "2026-07-16",
     "official_org": false
    }
   },
   "cosmos-predict2-5-14b": {
    "model_id": "cosmos-predict2-5-14b",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "NVIDIA Open Model License",
    "weights_url": "https://huggingface.co/nvidia/Cosmos-Predict2.5-14B",
    "code_url": "https://github.com/nvidia-cosmos/cosmos-predict2.5",
    "github": {
     "ok": true,
     "repo": "nvidia-cosmos/cosmos-predict2.5",
-    "stars": 1407,
+    "stars": 1408,
     "forks": 202,
     "open_issues": 36,
-    "pushed_at": "2026-06-08",
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "Apache-2.0",
     "default_branch": "main",
-    "commits_90d": 0,
+    "commits_90d": 1,
     "commits_90d_capped": false,
     "latest_release": {
      "tag": "v1.5.1",
      "at": "2026-04-03"
     },
-    "days_since_push": 184
+    "days_since_push": 0
    },
    "hf": {
     "ok": true,
     "repo": "nvidia/Cosmos-Predict2.5-14B",
-    "downloads_30d": 2973,
-    "downloads_all": 90211,
+    "downloads_30d": 2968,
+    "downloads_all": 90221,
     "likes": 34,
     "last_modified": "2026-06-29",
     "gated": false
@@ -1208,14 +1208,14 @@
   },
   "gigaai-gigaworld-0-video-pretrain-2b": {
    "model_id": "gigaai-gigaworld-0-video-pretrain-2b",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/open-gigaai/GigaWorld-0-Video-Pretrain-2b",
    "code_url": "https://github.com/open-gigaai/giga-world-0",
    "github": {
     "ok": true,
     "repo": "open-gigaai/giga-world-0",
-    "stars": 1619,
+    "stars": 1620,
     "forks": 134,
     "open_issues": 14,
     "pushed_at": "2025-12-03",
@@ -1225,7 +1225,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 371
+    "days_since_push": 372
    },
    "hf": {
     "ok": true,
@@ -1246,14 +1246,14 @@
   },
   "gigaai-gigaworld-0-video-gr1-2b": {
    "model_id": "gigaai-gigaworld-0-video-gr1-2b",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/open-gigaai/GigaWorld-0-Video-GR1-2b",
    "code_url": "https://github.com/open-gigaai/giga-world-0",
    "github": {
     "ok": true,
     "repo": "open-gigaai/giga-world-0",
-    "stars": 1619,
+    "stars": 1620,
     "forks": 134,
     "open_issues": 14,
     "pushed_at": "2025-12-03",
@@ -1263,7 +1263,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 371
+    "days_since_push": 372
    },
    "hf": {
     "ok": true,
@@ -1284,7 +1284,7 @@
   },
   "agibot-ge-sim-cosmos-v0-1": {
    "model_id": "agibot-ge-sim-cosmos-v0-1",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "CC BY-NC-SA 4.0",
    "weights_url": "https://modelscope.cn/models/agibot_world/Genie-Envisioner/file/view/master/ge_sim_cosmos_v0.1.safetensors",
    "code_url": "https://github.com/AgibotTech/Genie-Envisioner-V1",
@@ -1298,10 +1298,10 @@
     "archived": false,
     "license": null,
     "default_branch": "master",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 90
+    "days_since_push": 91
    },
    "hf": {
     "ok": false,
@@ -1314,14 +1314,14 @@
   },
   "cosmos-transfer2-5-2b": {
    "model_id": "cosmos-transfer2-5-2b",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "NVIDIA Open Model License",
    "weights_url": "https://huggingface.co/nvidia/Cosmos-Transfer2.5-2B",
    "code_url": "https://github.com/nvidia-cosmos/cosmos-transfer2.5",
    "github": {
     "ok": true,
     "repo": "nvidia-cosmos/cosmos-transfer2.5",
-    "stars": 771,
+    "stars": 770,
     "forks": 141,
     "open_issues": 63,
     "pushed_at": "2026-06-30",
@@ -1334,14 +1334,14 @@
      "tag": "v1.5.4",
      "at": "2026-05-13"
     },
-    "days_since_push": 162
+    "days_since_push": 163
    },
    "hf": {
     "ok": true,
     "repo": "nvidia/Cosmos-Transfer2.5-2B",
-    "downloads_30d": 18798,
-    "downloads_all": 541277,
-    "likes": 114,
+    "downloads_30d": 16399,
+    "downloads_all": 541793,
+    "likes": 115,
     "last_modified": "2026-06-29",
     "gated": "auto"
    },
@@ -1355,33 +1355,33 @@
   },
   "cosmos-predict2-5-2b": {
    "model_id": "cosmos-predict2-5-2b",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "NVIDIA Open Model License",
    "weights_url": "https://huggingface.co/nvidia/Cosmos-Predict2.5-2B",
    "code_url": "https://github.com/nvidia-cosmos/cosmos-predict2.5",
    "github": {
     "ok": true,
     "repo": "nvidia-cosmos/cosmos-predict2.5",
-    "stars": 1407,
+    "stars": 1408,
     "forks": 202,
     "open_issues": 36,
-    "pushed_at": "2026-06-08",
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "Apache-2.0",
     "default_branch": "main",
-    "commits_90d": 0,
+    "commits_90d": 1,
     "commits_90d_capped": false,
     "latest_release": {
      "tag": "v1.5.1",
      "at": "2026-04-03"
     },
-    "days_since_push": 184
+    "days_since_push": 0
    },
    "hf": {
     "ok": true,
     "repo": "nvidia/Cosmos-Predict2.5-2B",
-    "downloads_30d": 11698,
-    "downloads_all": 836583,
+    "downloads_30d": 11324,
+    "downloads_all": 836638,
     "likes": 228,
     "last_modified": "2026-06-29",
     "gated": "auto"
@@ -1389,14 +1389,14 @@
    "modelscope": {
     "ok": true,
     "path": "nv-community/Cosmos-Predict2.5-2B",
-    "downloads": 739,
+    "downloads": 740,
     "updated": "2026-06-29",
     "official_org": false
    }
   },
   "unitree-unifolm-wma-0-dual": {
    "model_id": "unitree-unifolm-wma-0-dual",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "CC BY-NC-SA 4.0 / apache-2.0（来源冲突）",
    "weights_url": "https://huggingface.co/unitreerobotics/UnifoLM-WMA-0-Dual",
    "code_url": "https://github.com/unitreerobotics/unifolm-world-model-action",
@@ -1404,8 +1404,8 @@
     "ok": true,
     "repo": "unitreerobotics/unifolm-world-model-action",
     "stars": 1171,
-    "forks": 152,
-    "open_issues": 19,
+    "forks": 153,
+    "open_issues": 20,
     "pushed_at": "2026-03-18",
     "archived": false,
     "license": "NOASSERTION",
@@ -1413,7 +1413,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 266
+    "days_since_push": 267
    },
    "hf": {
     "ok": true,
@@ -1434,7 +1434,7 @@
   },
   "unitree-unifolm-wma-0-base": {
    "model_id": "unitree-unifolm-wma-0-base",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "CC BY-NC-SA 4.0 / apache-2.0（来源冲突）",
    "weights_url": "https://huggingface.co/unitreerobotics/UnifoLM-WMA-0-Base",
    "code_url": "https://github.com/unitreerobotics/unifolm-world-model-action",
@@ -1442,8 +1442,8 @@
     "ok": true,
     "repo": "unitreerobotics/unifolm-world-model-action",
     "stars": 1171,
-    "forks": 152,
-    "open_issues": 19,
+    "forks": 153,
+    "open_issues": 20,
     "pushed_at": "2026-03-18",
     "archived": false,
     "license": "NOASSERTION",
@@ -1451,7 +1451,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 266
+    "days_since_push": 267
    },
    "hf": {
     "ok": true,
@@ -1472,7 +1472,7 @@
   },
   "hunyuanworld-voyager": {
    "model_id": "hunyuanworld-voyager",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Tencent HunyuanWorld-Voyager Community License",
    "weights_url": "https://huggingface.co/tencent/HunyuanWorld-Voyager",
    "code_url": "https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager",
@@ -1489,13 +1489,13 @@
     "commits_90d": 3,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 14
+    "days_since_push": 15
    },
    "hf": {
     "ok": true,
     "repo": "tencent/HunyuanWorld-Voyager",
-    "downloads_30d": 1587,
-    "downloads_all": 9219,
+    "downloads_30d": 1527,
+    "downloads_all": 9235,
     "likes": 331,
     "last_modified": "2025-10-17",
     "gated": false
@@ -1503,14 +1503,14 @@
    "modelscope": {
     "ok": true,
     "path": "Tencent-Hunyuan/HunyuanWorld-Voyager",
-    "downloads": 7066,
+    "downloads": 7070,
     "updated": "2026-07-16",
     "official_org": false
    }
   },
   "hunyuan-gamecraft-1-0": {
    "model_id": "hunyuan-gamecraft-1-0",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Tencent Hunyuan Community License",
    "weights_url": "https://huggingface.co/tencent/Hunyuan-GameCraft-1.0",
    "code_url": "https://github.com/Tencent-Hunyuan/Hunyuan-GameCraft-1.0",
@@ -1527,13 +1527,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 376
+    "days_since_push": 377
    },
    "hf": {
     "ok": true,
     "repo": "tencent/Hunyuan-GameCraft-1.0",
-    "downloads_30d": 1532,
-    "downloads_all": 3965,
+    "downloads_30d": 1473,
+    "downloads_all": 3979,
     "likes": 292,
     "last_modified": "2025-08-19",
     "gated": false
@@ -1541,14 +1541,14 @@
    "modelscope": {
     "ok": true,
     "path": "Tencent-Hunyuan/Hunyuan-GameCraft-1.0",
-    "downloads": 3286,
+    "downloads": 3288,
     "updated": "2026-07-16",
     "official_org": false
    }
   },
   "agibot-ge-base-v0-1": {
    "model_id": "agibot-ge-base-v0-1",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "LTX Video 0.9 RAIL-M License（与 ltx-video-2b-v0.9 相同）",
    "weights_url": "https://huggingface.co/agibot-world/Genie-Envisioner-v1.0",
    "code_url": "https://github.com/AgibotTech/Genie-Envisioner-V1",
@@ -1562,15 +1562,15 @@
     "archived": false,
     "license": null,
     "default_branch": "master",
-    "commits_90d": 2,
+    "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 90
+    "days_since_push": 91
    },
    "hf": {
     "ok": true,
     "repo": "agibot-world/Genie-Envisioner-v1.0",
-    "downloads_30d": 19,
+    "downloads_30d": 15,
     "downloads_all": 104,
     "likes": 10,
     "last_modified": "2025-08-25",
@@ -1583,14 +1583,14 @@
   },
   "matrix-game-2-0": {
    "model_id": "matrix-game-2-0",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "MIT",
    "weights_url": "https://huggingface.co/Skywork/Matrix-Game-2.0",
    "code_url": "https://github.com/SkyworkAI/Matrix-Game/tree/main/Matrix-Game-2",
    "github": {
     "ok": true,
     "repo": "SkyworkAI/Matrix-Game",
-    "stars": 3048,
+    "stars": 3050,
     "forks": 319,
     "open_issues": 47,
     "pushed_at": "2026-10-29",
@@ -1600,13 +1600,13 @@
     "commits_90d": 25,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 41
+    "days_since_push": 42
    },
    "hf": {
     "ok": true,
     "repo": "Skywork/Matrix-Game-2.0",
-    "downloads_30d": 298,
-    "downloads_all": 1906,
+    "downloads_30d": 303,
+    "downloads_all": 1920,
     "likes": 304,
     "last_modified": "2026-09-29",
     "gated": false
@@ -1614,21 +1614,21 @@
    "modelscope": {
     "ok": true,
     "path": "Skywork/Matrix-Game-2.0",
-    "downloads": 1051,
+    "downloads": 1059,
     "updated": "2026-10-05",
     "official_org": true
    }
   },
   "hunyuanworld-1-0": {
    "model_id": "hunyuanworld-1-0",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Tencent HunyuanWorld-1.0 Community License",
    "weights_url": "https://huggingface.co/tencent/HunyuanWorld-1",
    "code_url": "https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0",
    "github": {
     "ok": true,
     "repo": "Tencent-Hunyuan/HunyuanWorld-1.0",
-    "stars": 3007,
+    "stars": 3010,
     "forks": 281,
     "open_issues": 36,
     "pushed_at": "2026-04-15",
@@ -1638,13 +1638,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 238
+    "days_since_push": 239
    },
    "hf": {
     "ok": true,
     "repo": "tencent/HunyuanWorld-1",
-    "downloads_30d": 3216,
-    "downloads_all": 123262,
+    "downloads_30d": 3022,
+    "downloads_all": 123329,
     "likes": 398,
     "last_modified": "2025-10-20",
     "gated": false
@@ -1652,23 +1652,23 @@
    "modelscope": {
     "ok": true,
     "path": "Tencent-Hunyuan/HunyuanWorld-1",
-    "downloads": 2679,
+    "downloads": 2681,
     "updated": "2025-07-27",
     "official_org": false
    }
   },
   "v-jepa-2-ac": {
    "model_id": "v-jepa-2-ac",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": null,
    "weights_url": "https://dl.fbaipublicfiles.com/vjepa2/vjepa2-ac-vitg.pt",
    "code_url": "https://github.com/facebookresearch/vjepa2",
    "github": {
     "ok": true,
     "repo": "facebookresearch/vjepa2",
-    "stars": 4971,
-    "forks": 603,
-    "open_issues": 101,
+    "stars": 4974,
+    "forks": 604,
+    "open_issues": 103,
     "pushed_at": "2026-10-29",
     "archived": false,
     "license": "MIT",
@@ -1676,7 +1676,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 41
+    "days_since_push": 42
    },
    "hf": {
     "ok": false,
@@ -1689,16 +1689,16 @@
   },
   "v-jepa-2-vitg-384": {
    "model_id": "v-jepa-2-vitg-384",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/facebook/vjepa2-vitg-fpc64-384",
    "code_url": "https://github.com/facebookresearch/vjepa2",
    "github": {
     "ok": true,
     "repo": "facebookresearch/vjepa2",
-    "stars": 4971,
-    "forks": 603,
-    "open_issues": 101,
+    "stars": 4974,
+    "forks": 604,
+    "open_issues": 103,
     "pushed_at": "2026-10-29",
     "archived": false,
     "license": "MIT",
@@ -1706,13 +1706,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 41
+    "days_since_push": 42
    },
    "hf": {
     "ok": true,
     "repo": "facebook/vjepa2-vitg-fpc64-384",
-    "downloads_30d": 2523,
-    "downloads_all": 183302,
+    "downloads_30d": 2469,
+    "downloads_all": 183358,
     "likes": 45,
     "last_modified": "2025-08-11",
     "gated": false
@@ -1727,14 +1727,14 @@
   },
   "matrix-game-1-0": {
    "model_id": "matrix-game-1-0",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "MIT",
    "weights_url": "https://huggingface.co/Skywork/Matrix-Game",
    "code_url": "https://github.com/SkyworkAI/Matrix-Game/tree/main/Matrix-Game-1",
    "github": {
     "ok": true,
     "repo": "SkyworkAI/Matrix-Game",
-    "stars": 3048,
+    "stars": 3050,
     "forks": 319,
     "open_issues": 47,
     "pushed_at": "2026-10-29",
@@ -1744,13 +1744,13 @@
     "commits_90d": 25,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 41
+    "days_since_push": 42
    },
    "hf": {
     "ok": true,
     "repo": "Skywork/Matrix-Game",
-    "downloads_30d": 84,
-    "downloads_all": 1069,
+    "downloads_30d": 81,
+    "downloads_all": 1074,
     "likes": 48,
     "last_modified": "2025-06-26",
     "gated": false
@@ -1758,14 +1758,14 @@
    "modelscope": {
     "ok": true,
     "path": "Skywork/Matrix-Game",
-    "downloads": 460,
+    "downloads": 462,
     "updated": "2025-06-26",
     "official_org": true
    }
   },
   "wham-200m": {
    "model_id": "wham-200m",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Microsoft Research License Terms",
    "weights_url": "https://huggingface.co/microsoft/wham",
    "code_url": "https://huggingface.co/microsoft/wham",
@@ -1776,8 +1776,8 @@
    "hf": {
     "ok": true,
     "repo": "microsoft/wham",
-    "downloads_30d": 1212,
-    "downloads_all": 13365,
+    "downloads_30d": 1211,
+    "downloads_all": 13373,
     "likes": 272,
     "last_modified": "2025-12-17",
     "gated": false
@@ -1792,7 +1792,7 @@
   },
   "wham-1-6b": {
    "model_id": "wham-1-6b",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "Microsoft Research License Terms",
    "weights_url": "https://huggingface.co/microsoft/wham",
    "code_url": "https://huggingface.co/microsoft/wham",
@@ -1803,8 +1803,8 @@
    "hf": {
     "ok": true,
     "repo": "microsoft/wham",
-    "downloads_30d": 1212,
-    "downloads_all": 13365,
+    "downloads_30d": 1211,
+    "downloads_all": 13373,
     "likes": 272,
     "last_modified": "2025-12-17",
     "gated": false
@@ -1819,7 +1819,7 @@
   },
   "oasis-500m": {
    "model_id": "oasis-500m",
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-10",
    "license": "MIT",
    "weights_url": "https://huggingface.co/Etched/oasis-500m",
    "code_url": null,
@@ -1830,8 +1830,8 @@
    "hf": {
     "ok": true,
     "repo": "Etched/oasis-500m",
-    "downloads_30d": 177,
-    "downloads_all": 10130,
+    "downloads_30d": 178,
+    "downloads_all": 10132,
     "likes": 522,
     "last_modified": "2024-11-04",
     "gated": "auto"
@@ -1839,7 +1839,7 @@
    "modelscope": {
     "ok": true,
     "path": "AI-ModelScope/oasis-500m",
-    "downloads": 1494,
+    "downloads": 1496,
     "updated": "2024-11-04",
     "official_org": false
    }
