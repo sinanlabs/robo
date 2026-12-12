@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-11T23:12:14+00:00",
+ "generated": "2026-12-12T22:21:37+00:00",
  "items": {
   "gr00t-n1.7": {
    "model_id": "gr00t-n1.7",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "NVIDIA Open Model License（权重）；Apache-2.0（Isaac-GR00T 代码）",
    "weights_url": "https://huggingface.co/nvidia/GR00T-N1.7-3B",
    "code_url": "https://github.com/NVIDIA/Isaac-GR00T",
    "github": {
     "ok": true,
     "repo": "NVIDIA/Isaac-GR00T",
-    "stars": 8469,
-    "forks": 1562,
-    "open_issues": 355,
+    "stars": 8471,
+    "forks": 1564,
+    "open_issues": 356,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "Apache-2.0",
@@ -23,25 +23,28 @@
      "tag": "n1.7-release",
      "at": "2026-04-18"
     },
-    "days_since_push": 3
+    "days_since_push": 4
    },
    "hf": {
     "ok": true,
     "repo": "nvidia/GR00T-N1.7-3B",
-    "downloads_30d": 25638,
-    "downloads_all": 485048,
+    "downloads_30d": 25445,
+    "downloads_all": 485996,
     "likes": 204,
     "last_modified": "2026-11-10",
     "gated": false
    },
    "modelscope": {
-    "ok": false,
-    "why": "none"
+    "ok": true,
+    "path": "nv-community/GR00T-N1.7-3B",
+    "downloads": 770,
+    "updated": "2026-11-11",
+    "official_org": false
    }
   },
   "gr00t-n1.6-3b": {
    "model_id": "gr00t-n1.6-3b",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "模型卡标 NVIDIA License（链接 LICENSE 文件，条款待逐字核实）",
    "weights_url": "https://huggingface.co/nvidia/GR00T-N1.6-3B",
    "code_url": null,
@@ -52,8 +55,8 @@
    "hf": {
     "ok": true,
     "repo": "nvidia/GR00T-N1.6-3B",
-    "downloads_30d": 8230,
-    "downloads_all": 291586,
+    "downloads_30d": 8205,
+    "downloads_all": 291897,
     "likes": 91,
     "last_modified": "2025-12-15",
     "gated": false
@@ -68,30 +71,30 @@
   },
   "lingbot-vla-2.0": {
    "model_id": "lingbot-vla-2.0",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "Apache-2.0",
    "weights_url": "https://huggingface.co/robbyant/lingbot-vla-v2-6b",
    "code_url": "https://github.com/robbyant/lingbot-vla-v2",
    "github": {
     "ok": true,
     "repo": "robbyant/lingbot-vla-v2",
-    "stars": 1157,
+    "stars": 1160,
     "forks": 140,
     "open_issues": 34,
     "pushed_at": "2026-11-11",
     "archived": false,
     "license": "Apache-2.0",
     "default_branch": "main",
-    "commits_90d": 10,
+    "commits_90d": 8,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 30
+    "days_since_push": 31
    },
    "hf": {
     "ok": true,
     "repo": "robbyant/lingbot-vla-v2-6b",
-    "downloads_30d": 981,
-    "downloads_all": 7513,
+    "downloads_30d": 936,
+    "downloads_all": 7527,
     "likes": 54,
     "last_modified": "2026-07-07",
     "gated": false
@@ -99,14 +102,14 @@
    "modelscope": {
     "ok": true,
     "path": "Robbyant/lingbot-vla-v2-6b",
-    "downloads": 4610,
+    "downloads": 4618,
     "updated": "2026-07-07",
     "official_org": true
    }
   },
   "go-1": {
    "model_id": "go-1",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "CC BY-NC-SA 4.0",
    "weights_url": "https://huggingface.co/agibot-world/GO-1",
    "code_url": "https://github.com/OpenDriveLab/AgiBot-World",
@@ -123,13 +126,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 196
+    "days_since_push": 197
    },
    "hf": {
     "ok": true,
     "repo": "agibot-world/GO-1",
-    "downloads_30d": 178,
-    "downloads_all": 4353,
+    "downloads_30d": 177,
+    "downloads_all": 4360,
     "likes": 23,
     "last_modified": "2025-09-21",
     "gated": false
@@ -144,15 +147,15 @@
   },
   "pi0": {
    "model_id": "pi0",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "Apache-2.0（openpi 代码）；权重无独立许可证声明，仓库附 Gemma 使用条款",
    "weights_url": "https://huggingface.co/lerobot/pi0_base",
    "code_url": "https://github.com/Physical-Intelligence/openpi",
    "github": {
     "ok": true,
     "repo": "Physical-Intelligence/openpi",
-    "stars": 14918,
-    "forks": 2694,
+    "stars": 14926,
+    "forks": 2692,
     "open_issues": 397,
     "pushed_at": "2026-08-24",
     "archived": false,
@@ -161,13 +164,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 109
+    "days_since_push": 110
    },
    "hf": {
     "ok": true,
     "repo": "lerobot/pi0_base",
-    "downloads_30d": 7912,
-    "downloads_all": 158203,
+    "downloads_30d": 6954,
+    "downloads_all": 158449,
     "likes": 32,
     "last_modified": "2026-10-06",
     "gated": false
@@ -175,22 +178,22 @@
    "modelscope": {
     "ok": true,
     "path": "lerobot/pi0_base",
-    "downloads": 987,
+    "downloads": 988,
     "updated": "2026-10-12",
     "official_org": true
    }
   },
   "pi0.5": {
    "model_id": "pi0.5",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "Apache-2.0（openpi 代码）；权重无独立许可证声明，仓库附 Gemma 使用条款",
    "weights_url": "https://huggingface.co/lerobot/pi05_base",
    "code_url": "https://github.com/Physical-Intelligence/openpi",
    "github": {
     "ok": true,
     "repo": "Physical-Intelligence/openpi",
-    "stars": 14918,
-    "forks": 2694,
+    "stars": 14926,
+    "forks": 2692,
     "open_issues": 397,
     "pushed_at": "2026-08-24",
     "archived": false,
@@ -199,38 +202,38 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 109
+    "days_since_push": 110
    },
    "hf": {
     "ok": true,
     "repo": "lerobot/pi05_base",
-    "downloads_30d": 25717,
-    "downloads_all": 212219,
-    "likes": 131,
+    "downloads_30d": 26018,
+    "downloads_all": 213286,
+    "likes": 132,
     "last_modified": "2026-10-06",
     "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "lerobot/pi05_base",
-    "downloads": 73719,
+    "downloads": 76483,
     "updated": "2026-10-12",
     "official_org": true
    }
   },
   "smolvla": {
    "model_id": "smolvla",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "权重模型卡未标注许可证（LeRobot 代码仓库 Apache-2.0）",
    "weights_url": "https://huggingface.co/lerobot/smolvla_base",
    "code_url": "https://github.com/huggingface/lerobot",
    "github": {
     "ok": true,
     "repo": "huggingface/lerobot",
-    "stars": 29398,
-    "forks": 6244,
-    "open_issues": 1094,
-    "pushed_at": "2026-12-11",
+    "stars": 29420,
+    "forks": 6249,
+    "open_issues": 1103,
+    "pushed_at": "2026-12-12",
     "archived": false,
     "license": "Apache-2.0",
     "default_branch": "main",
@@ -245,8 +248,8 @@
    "hf": {
     "ok": true,
     "repo": "lerobot/smolvla_base",
-    "downloads_30d": 84440,
-    "downloads_all": 1041706,
+    "downloads_30d": 83794,
+    "downloads_all": 1043922,
     "likes": 511,
     "last_modified": "2026-10-06",
     "gated": false
@@ -254,21 +257,21 @@
    "modelscope": {
     "ok": true,
     "path": "lerobot/smolvla_base",
-    "downloads": 4355,
+    "downloads": 4387,
     "updated": "2026-10-12",
     "official_org": true
    }
   },
   "openvla": {
    "model_id": "openvla",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "MIT（代码与权重仓库标注）；权重衍生自 Llama-2，受 Llama 2 Community License 约束",
    "weights_url": "https://huggingface.co/openvla/openvla-7b",
    "code_url": "https://github.com/openvla/openvla",
    "github": {
     "ok": true,
     "repo": "openvla/openvla",
-    "stars": 7395,
+    "stars": 7397,
     "forks": 886,
     "open_issues": 121,
     "pushed_at": "2025-03-23",
@@ -278,13 +281,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 628
+    "days_since_push": 629
    },
    "hf": {
     "ok": true,
     "repo": "openvla/openvla-7b",
-    "downloads_30d": 67856,
-    "downloads_all": 18223018,
+    "downloads_30d": 63269,
+    "downloads_all": 18224743,
     "likes": 271,
     "last_modified": "2026-02-17",
     "gated": false
@@ -292,14 +295,14 @@
    "modelscope": {
     "ok": true,
     "path": "zixiaoBios/openvla-7b",
-    "downloads": 3398,
+    "downloads": 3405,
     "updated": "2025-03-05",
     "official_org": false
    }
   },
   "x-vla": {
    "model_id": "x-vla",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "Apache-2.0（代码与模型卡）",
    "weights_url": "https://huggingface.co/2toINF/X-VLA-Pt",
    "code_url": "https://github.com/2toinf/X-VLA",
@@ -316,13 +319,13 @@
     "commits_90d": 4,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 3
+    "days_since_push": 4
    },
    "hf": {
     "ok": true,
     "repo": "2toINF/X-VLA-Pt",
-    "downloads_30d": 4728,
-    "downloads_all": 141524,
+    "downloads_30d": 3413,
+    "downloads_all": 141554,
     "likes": 14,
     "last_modified": "2025-11-16",
     "gated": false
@@ -334,7 +337,7 @@
   },
   "octo": {
    "model_id": "octo",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "MIT（代码与权重仓库标注）",
    "weights_url": "https://huggingface.co/rail-berkeley/octo-base-1.5",
    "code_url": "https://github.com/octo-models/octo",
@@ -354,13 +357,13 @@
      "tag": "v1.5",
      "at": "2024-05-24"
     },
-    "days_since_push": 863
+    "days_since_push": 864
    },
    "hf": {
     "ok": true,
     "repo": "rail-berkeley/octo-base-1.5",
-    "downloads_30d": 488,
-    "downloads_all": 3837,
+    "downloads_30d": 494,
+    "downloads_all": 3850,
     "likes": 18,
     "last_modified": "2024-05-21",
     "gated": false
@@ -372,7 +375,7 @@
   },
   "rdt-1b": {
    "model_id": "rdt-1b",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "MIT（代码、权重、数据均为 MIT，README 原文）",
    "weights_url": "https://huggingface.co/robotics-diffusion-transformer/rdt-1b",
    "code_url": "https://github.com/thu-ml/RoboticsDiffusionTransformer",
@@ -389,13 +392,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 324
+    "days_since_push": 325
    },
    "hf": {
     "ok": true,
     "repo": "robotics-diffusion-transformer/rdt-1b",
-    "downloads_30d": 322,
-    "downloads_all": 36281,
+    "downloads_30d": 326,
+    "downloads_all": 36292,
     "likes": 106,
     "last_modified": "2024-10-17",
     "gated": false
@@ -410,7 +413,7 @@
   },
   "cogact": {
    "model_id": "cogact",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "MIT（代码、权重、数据均为 MIT，README 原文）",
    "weights_url": "https://huggingface.co/CogACT/CogACT-Base",
    "code_url": "https://github.com/microsoft/CogACT",
@@ -427,13 +430,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 407
+    "days_since_push": 408
    },
    "hf": {
     "ok": true,
     "repo": "CogACT/CogACT-Base",
-    "downloads_30d": 1448,
-    "downloads_all": 83558,
+    "downloads_30d": 1175,
+    "downloads_all": 83606,
     "likes": 19,
     "last_modified": "2024-12-04",
     "gated": false
@@ -445,7 +448,7 @@
   },
   "spatialvla": {
    "model_id": "spatialvla",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "MIT（代码 README 与模型卡均标 MIT）",
    "weights_url": "https://huggingface.co/IPEC-COMMUNITY/spatialvla-4b-224-pt",
    "code_url": "https://github.com/SpatialVLA/SpatialVLA",
@@ -462,13 +465,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 536
+    "days_since_push": 537
    },
    "hf": {
     "ok": true,
     "repo": "IPEC-COMMUNITY/spatialvla-4b-224-pt",
-    "downloads_30d": 2412,
-    "downloads_all": 160350,
+    "downloads_30d": 2743,
+    "downloads_all": 160686,
     "likes": 14,
     "last_modified": "2025-03-16",
     "gated": false
@@ -483,7 +486,7 @@
   },
   "univla": {
    "model_id": "univla",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "Apache-2.0（代码仓库与模型卡均标注）",
    "weights_url": "https://huggingface.co/qwbu/univla-7b",
    "code_url": "https://github.com/OpenDriveLab/UniVLA",
@@ -500,13 +503,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 387
+    "days_since_push": 388
    },
    "hf": {
     "ok": true,
     "repo": "qwbu/univla-7b",
     "downloads_30d": 75,
-    "downloads_all": 10044,
+    "downloads_all": 10045,
     "likes": 10,
     "last_modified": "2025-08-02",
     "gated": false
@@ -521,7 +524,7 @@
   },
   "molmoact": {
    "model_id": "molmoact",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "Apache-2.0（代码与权重）",
    "weights_url": "https://huggingface.co/allenai/MolmoAct-7B-D-0812",
    "code_url": "https://github.com/allenai/MolmoAct",
@@ -538,13 +541,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 214
+    "days_since_push": 215
    },
    "hf": {
     "ok": true,
     "repo": "allenai/MolmoAct-7B-D-0812",
-    "downloads_30d": 535,
-    "downloads_all": 15475,
+    "downloads_30d": 541,
+    "downloads_all": 15493,
     "likes": 53,
     "last_modified": "2025-10-24",
     "gated": false
@@ -559,7 +562,7 @@
   },
   "rynnvla-001": {
    "model_id": "rynnvla-001",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "Apache-2.0（代码与模型卡）；README 同时注明 research preview intended for non-commercial use ONLY",
    "weights_url": "https://huggingface.co/Alibaba-DAMO-Academy/RynnVLA-001-7B-Base",
    "code_url": "https://github.com/alibaba-damo-academy/RynnVLA-001",
@@ -576,12 +579,12 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 322
+    "days_since_push": 323
    },
    "hf": {
     "ok": true,
     "repo": "Alibaba-DAMO-Academy/RynnVLA-001-7B-Base",
-    "downloads_30d": 56,
+    "downloads_30d": 54,
     "downloads_all": 238,
     "likes": 9,
     "last_modified": "2025-09-18",
@@ -590,14 +593,14 @@
    "modelscope": {
     "ok": true,
     "path": "DAMO_Academy/RynnVLA-001-7B-Base",
-    "downloads": 250,
+    "downloads": 252,
     "updated": "2025-11-26",
     "official_org": false
    }
   },
   "wall-oss": {
    "model_id": "wall-oss",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "Apache-2.0（代码仓库）；权重模型卡未标注许可证",
    "weights_url": "https://huggingface.co/x-square-robot/wall-oss-flow",
    "code_url": "https://github.com/X-Square-Robot/wall-x",
@@ -614,13 +617,13 @@
     "commits_90d": 1,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 2
+    "days_since_push": 3
    },
    "hf": {
     "ok": true,
     "repo": "x-square-robot/wall-oss-flow",
-    "downloads_30d": 1133,
-    "downloads_all": 18394,
+    "downloads_30d": 1150,
+    "downloads_all": 18452,
     "likes": 35,
     "last_modified": "2026-06-02",
     "gated": false
@@ -635,7 +638,7 @@
   },
   "internvla-m1": {
    "model_id": "internvla-m1",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "代码 MIT；权重模型卡标 CC BY-NC-SA 4.0",
    "weights_url": "https://huggingface.co/InternRobotics/InternVLA-M1",
    "code_url": "https://github.com/InternRobotics/InternVLA-M1",
@@ -652,13 +655,13 @@
     "commits_90d": 1,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 63
+    "days_since_push": 64
    },
    "hf": {
     "ok": true,
     "repo": "InternRobotics/InternVLA-M1",
-    "downloads_30d": 827,
-    "downloads_all": 8569,
+    "downloads_30d": 823,
+    "downloads_all": 8582,
     "likes": 28,
     "last_modified": "2025-10-15",
     "gated": false
@@ -673,7 +676,7 @@
   },
   "graspvla": {
    "model_id": "graspvla",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "CC BY-NC 4.0（代码徽章与模型卡一致）",
    "weights_url": "https://huggingface.co/vegebirrd/GraspVLA",
    "code_url": "https://github.com/PKU-EPIC/GraspVLA",
@@ -690,13 +693,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 114
+    "days_since_push": 115
    },
    "hf": {
     "ok": true,
     "repo": "vegebirrd/GraspVLA",
-    "downloads_30d": 98,
-    "downloads_all": 364,
+    "downloads_30d": 102,
+    "downloads_all": 372,
     "likes": 1,
     "last_modified": "2026-08-18",
     "gated": false
@@ -708,7 +711,7 @@
   },
   "being-h0": {
    "model_id": "being-h0",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "MIT（代码仓库与模型卡）",
    "weights_url": "https://huggingface.co/BeingBeyond/Being-H0-8B-2508",
    "code_url": "https://github.com/BeingBeyond/Being-H0",
@@ -725,12 +728,12 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 221
+    "days_since_push": 222
    },
    "hf": {
     "ok": true,
     "repo": "BeingBeyond/Being-H0-8B-2508",
-    "downloads_30d": 37,
+    "downloads_30d": 36,
     "downloads_all": 269,
     "likes": 3,
     "last_modified": "2025-08-02",
@@ -743,7 +746,7 @@
   },
   "eo-1": {
    "model_id": "eo-1",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "MIT（模型卡）",
    "weights_url": "https://huggingface.co/IPEC-COMMUNITY/EO-1-3B",
    "code_url": "https://github.com/IPEC-PUBLIC/EO-1",
@@ -760,13 +763,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 443
+    "days_since_push": 444
    },
    "hf": {
     "ok": true,
     "repo": "IPEC-COMMUNITY/EO-1-3B",
-    "downloads_30d": 107,
-    "downloads_all": 2907,
+    "downloads_30d": 116,
+    "downloads_all": 2916,
     "likes": 15,
     "last_modified": "2026-01-14",
     "gated": false
@@ -778,7 +781,7 @@
   },
   "lingbot-vla-4b": {
    "model_id": "lingbot-vla-4b",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "Apache-2.0（代码仓库）；权重模型卡未标注许可证",
    "weights_url": "https://huggingface.co/robbyant/lingbot-vla-4b",
    "code_url": "https://github.com/robbyant/lingbot-vla",
@@ -795,13 +798,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 183
+    "days_since_push": 184
    },
    "hf": {
     "ok": true,
     "repo": "robbyant/lingbot-vla-4b",
-    "downloads_30d": 291,
-    "downloads_all": 7686,
+    "downloads_30d": 294,
+    "downloads_all": 7697,
     "likes": 33,
     "last_modified": "2026-04-30",
     "gated": false
@@ -809,14 +812,14 @@
    "modelscope": {
     "ok": true,
     "path": "Robbyant/lingbot-vla-4b",
-    "downloads": 3188,
+    "downloads": 3193,
     "updated": "2026-05-01",
     "official_org": true
    }
   },
   "nora": {
    "model_id": "nora",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "仓库与模型卡均未标注许可证",
    "weights_url": "https://huggingface.co/declare-lab/nora",
    "code_url": "https://github.com/declare-lab/nora",
@@ -833,13 +836,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 336
+    "days_since_push": 337
    },
    "hf": {
     "ok": true,
     "repo": "declare-lab/nora",
-    "downloads_30d": 152,
-    "downloads_all": 40163,
+    "downloads_30d": 149,
+    "downloads_all": 40164,
     "likes": 13,
     "last_modified": "2025-08-27",
     "gated": false
@@ -854,14 +857,14 @@
   },
   "vla-adapter": {
    "model_id": "vla-adapter",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "MIT（代码仓库）；权重模型卡未标注",
    "weights_url": "https://huggingface.co/VLA-Adapter/LIBERO-Spatial",
    "code_url": "https://github.com/OpenHelix-Team/VLA-Adapter",
    "github": {
     "ok": true,
     "repo": "OpenHelix-Team/VLA-Adapter",
-    "stars": 2353,
+    "stars": 2354,
     "forks": 215,
     "open_issues": 38,
     "pushed_at": "2026-03-19",
@@ -871,13 +874,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 267
+    "days_since_push": 268
    },
    "hf": {
     "ok": true,
     "repo": "VLA-Adapter/LIBERO-Spatial",
-    "downloads_30d": 119,
-    "downloads_all": 1333,
+    "downloads_30d": 128,
+    "downloads_all": 1343,
     "likes": 8,
     "last_modified": "2025-09-21",
     "gated": false
@@ -885,14 +888,14 @@
    "modelscope": {
     "ok": true,
     "path": "VLA-Adapter/LIBERO-Spatial",
-    "downloads": 135,
+    "downloads": 136,
     "updated": "2025-09-22",
     "official_org": true
    }
   },
   "hpt": {
    "model_id": "hpt",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "MIT（代码仓库）；模型卡未标注许可证",
    "weights_url": "https://huggingface.co/liruiw/hpt-xlarge",
    "code_url": "https://github.com/liruiw/HPT",
@@ -909,13 +912,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 735
+    "days_since_push": 736
    },
    "hf": {
     "ok": true,
     "repo": "liruiw/hpt-xlarge",
-    "downloads_30d": 23,
-    "downloads_all": 351,
+    "downloads_30d": 27,
+    "downloads_all": 355,
     "likes": 0,
     "last_modified": "2024-09-27",
     "gated": false
@@ -927,7 +930,7 @@
   },
   "lapa": {
    "model_id": "lapa",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "MIT（代码与模型卡均标注）",
    "weights_url": "https://huggingface.co/latent-action-pretraining/LAPA-7B-openx",
    "code_url": "https://github.com/LatentActionPretraining/LAPA",
@@ -944,7 +947,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 688
+    "days_since_push": 689
    },
    "hf": {
     "ok": true,
@@ -962,7 +965,7 @@
   },
   "llava-vla": {
    "model_id": "llava-vla",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "MIT（代码与模型卡）",
    "weights_url": "https://huggingface.co/chenpyyy/LLaVA-VLA",
    "code_url": "https://github.com/OpenHelix-Team/LLaVA-VLA",
@@ -979,7 +982,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 274
+    "days_since_push": 275
    },
    "hf": {
     "ok": true,
@@ -997,7 +1000,7 @@
   },
   "robovlms": {
    "model_id": "robovlms",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "Apache-2.0（代码与模型卡）",
    "weights_url": "https://huggingface.co/robovlms/RoboVLMs",
    "code_url": "https://github.com/Robot-VLAs/RoboVLMs",
@@ -1017,7 +1020,7 @@
      "tag": "v0.1.0",
      "at": "2025-11-29"
     },
-    "days_since_push": 241
+    "days_since_push": 242
    },
    "hf": {
     "ok": true,
@@ -1035,7 +1038,7 @@
   },
   "magma": {
    "model_id": "magma",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "MIT（代码与模型卡）",
    "weights_url": "https://huggingface.co/microsoft/Magma-8B",
    "code_url": "https://github.com/microsoft/Magma",
@@ -1052,14 +1055,14 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 283
+    "days_since_push": 284
    },
    "hf": {
     "ok": true,
     "repo": "microsoft/Magma-8B",
-    "downloads_30d": 516,
-    "downloads_all": 72299,
-    "likes": 419,
+    "downloads_30d": 540,
+    "downloads_all": 72338,
+    "likes": 418,
     "last_modified": "2025-12-10",
     "gated": false
    },
@@ -1073,15 +1076,15 @@
   },
   "vjepa2-ac": {
    "model_id": "vjepa2-ac",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "MIT 为主，部分文件 Apache-2.0（README 原文）；HF 权重需申请访问",
    "weights_url": "https://huggingface.co/collections/facebook/v-jepa-2-6841bad8413014e185b497a6",
    "code_url": "https://github.com/facebookresearch/vjepa2",
    "github": {
     "ok": true,
     "repo": "facebookresearch/vjepa2",
-    "stars": 4977,
-    "forks": 604,
+    "stars": 4981,
+    "forks": 605,
     "open_issues": 103,
     "pushed_at": "2026-10-29",
     "archived": false,
@@ -1090,7 +1093,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 43
+    "days_since_push": 44
    },
    "hf": {
     "ok": false,
@@ -1103,7 +1106,7 @@
   },
   "dexvla": {
    "model_id": "dexvla",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "代码 MIT；ScaleDP 预训练权重模型卡标 CC BY-NC 4.0",
    "weights_url": "https://huggingface.co/lesjie/scale_dp_h",
    "code_url": "https://github.com/juruobenruo/DexVLA",
@@ -1120,7 +1123,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 605
+    "days_since_push": 606
    },
    "hf": {
     "ok": true,
@@ -1138,7 +1141,7 @@
   },
   "gr-1": {
    "model_id": "gr-1",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "Apache-2.0（代码仓库）",
    "weights_url": "https://lf-robot-opensource.bytetos.com/obj/lab-robot-public/gr1_code_release/",
    "code_url": "https://github.com/bytedance/GR-1",
@@ -1155,7 +1158,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 963
+    "days_since_push": 964
    },
    "hf": {
     "ok": false,
@@ -1168,7 +1171,7 @@
   },
   "spirit-v1.5": {
    "model_id": "spirit-v1.5",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "代码 MIT（README）；模型卡标 apache-2.0",
    "weights_url": "https://huggingface.co/Spirit-AI-robotics/Spirit-v1.5",
    "code_url": "https://github.com/Spirit-AI-Team/spirit-v1.5",
@@ -1185,13 +1188,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 196
+    "days_since_push": 197
    },
    "hf": {
     "ok": true,
     "repo": "Spirit-AI-robotics/Spirit-v1.5",
-    "downloads_30d": 189,
-    "downloads_all": 1041,
+    "downloads_30d": 223,
+    "downloads_all": 1080,
     "likes": 33,
     "last_modified": "2026-01-11",
     "gated": false
@@ -1206,7 +1209,7 @@
   },
   "galaxea-g0.5": {
    "model_id": "galaxea-g0.5",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "G0.5 Community License（非商用 + 有限专利许可；模型卡 license: other）；2026-01-04 前版本为 Apache-2.0",
    "weights_url": "https://huggingface.co/OpenGalaxea/G05",
    "code_url": "https://github.com/OpenGalaxea/GalaxeaVLA",
@@ -1214,7 +1217,7 @@
     "ok": true,
     "repo": "OpenGalaxea/GalaxeaVLA",
     "stars": 836,
-    "forks": 72,
+    "forks": 73,
     "open_issues": 32,
     "pushed_at": "2026-08-13",
     "archived": false,
@@ -1223,7 +1226,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 120
+    "days_since_push": 121
    },
    "hf": {
     "ok": true,
@@ -1241,7 +1244,7 @@
   },
   "rdt2-vq": {
    "model_id": "rdt2-vq",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "Apache-2.0（代码与模型卡）",
    "weights_url": "https://huggingface.co/robotics-diffusion-transformer/RDT2-VQ",
    "code_url": "https://github.com/thu-ml/RDT2",
@@ -1258,13 +1261,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 307
+    "days_since_push": 308
    },
    "hf": {
     "ok": true,
     "repo": "robotics-diffusion-transformer/RDT2-VQ",
-    "downloads_30d": 525,
-    "downloads_all": 39470,
+    "downloads_30d": 488,
+    "downloads_all": 39483,
     "likes": 24,
     "last_modified": "2026-02-07",
     "gated": false
@@ -1276,7 +1279,7 @@
   },
   "internvla-a1.5": {
    "model_id": "internvla-a1.5",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "CC BY-NC-SA 4.0（代码仓库与模型卡一致）",
    "weights_url": "https://huggingface.co/InternRobotics/InternVLA-A1.5-base",
    "code_url": "https://github.com/InternRobotics/InternVLA-A1",
@@ -1293,13 +1296,13 @@
     "commits_90d": 13,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 4
+    "days_since_push": 5
    },
    "hf": {
     "ok": true,
     "repo": "InternRobotics/InternVLA-A1.5-base",
-    "downloads_30d": 128,
-    "downloads_all": 830,
+    "downloads_30d": 127,
+    "downloads_all": 832,
     "likes": 10,
     "last_modified": "2026-07-16",
     "gated": false
@@ -1307,14 +1310,14 @@
    "modelscope": {
     "ok": true,
     "path": "InternRobotics/InternVLA-A1.5-base",
-    "downloads": 212,
+    "downloads": 216,
     "updated": "2026-07-16",
     "official_org": true
    }
   },
   "vla-0": {
    "model_id": "vla-0",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "CC BY-NC 4.0（代码与权重）；底座受 Qwen Research License 约束",
    "weights_url": "https://huggingface.co/ankgoyal/vla0-libero",
    "code_url": "https://github.com/NVlabs/vla0",
@@ -1331,13 +1334,13 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 293
+    "days_since_push": 294
    },
    "hf": {
     "ok": true,
     "repo": "ankgoyal/vla0-libero",
-    "downloads_30d": 54,
-    "downloads_all": 881,
+    "downloads_30d": 55,
+    "downloads_all": 885,
     "likes": 5,
     "last_modified": "2025-11-18",
     "gated": false
@@ -1349,7 +1352,7 @@
   },
   "minivla": {
    "model_id": "minivla",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "代码 MIT；README 注明预训练权重可能继承底座（Llama Community License）限制",
    "weights_url": "https://huggingface.co/collections/Stanford-ILIAD/minivla-675a2a9aca369ff3a6c04e33",
    "code_url": "https://github.com/Stanford-ILIAD/openvla-mini",
@@ -1366,7 +1369,7 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 632
+    "days_since_push": 633
    },
    "hf": {
     "ok": false,
@@ -1379,7 +1382,7 @@
   },
   "genie-envisioner": {
    "model_id": "genie-envisioner",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "代码分两块：LTX/Cosmos/pipeline/openpi_client 部分 Apache-2.0，其余代码与数据 CC BY-NC-SA 4.0；权重模型卡未标注",
    "weights_url": "https://huggingface.co/agibot-world/Genie-Envisioner",
    "code_url": "https://github.com/AgibotTech/Genie-Envisioner",
@@ -1396,12 +1399,12 @@
     "commits_90d": 0,
     "commits_90d_capped": false,
     "latest_release": null,
-    "days_since_push": 92
+    "days_since_push": 93
    },
    "hf": {
     "ok": true,
     "repo": "agibot-world/Genie-Envisioner",
-    "downloads_30d": 9,
+    "downloads_30d": 8,
     "downloads_all": 104,
     "likes": 10,
     "last_modified": "2025-08-25",
@@ -1417,16 +1420,16 @@
   },
   "gr00t-n1.5-3b": {
    "model_id": "gr00t-n1.5-3b",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "license": "模型卡标 Nvidia License（页面注明仅限非商用）",
    "weights_url": "https://huggingface.co/nvidia/GR00T-N1.5-3B",
    "code_url": "https://github.com/NVIDIA/Isaac-GR00T",
    "github": {
     "ok": true,
     "repo": "NVIDIA/Isaac-GR00T",
-    "stars": 8469,
-    "forks": 1562,
-    "open_issues": 355,
+    "stars": 8471,
+    "forks": 1564,
+    "open_issues": 356,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "Apache-2.0",
@@ -1437,13 +1440,13 @@
      "tag": "n1.7-release",
      "at": "2026-04-18"
     },
-    "days_since_push": 3
+    "days_since_push": 4
    },
    "hf": {
     "ok": true,
     "repo": "nvidia/GR00T-N1.5-3B",
-    "downloads_30d": 2416,
-    "downloads_all": 82645,
+    "downloads_30d": 2497,
+    "downloads_all": 82818,
     "likes": 198,
     "last_modified": "2025-09-17",
     "gated": false
