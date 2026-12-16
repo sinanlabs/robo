@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T00:26:14+00:00",
+ "generated": "2026-12-16T22:49:42+00:00",
  "items": {
   "gr00t-n1.7": {
    "model_id": "gr00t-n1.7",
@@ -10,9 +10,9 @@
    "github": {
     "ok": true,
     "repo": "NVIDIA/Isaac-GR00T",
-    "stars": 8492,
+    "stars": 8499,
     "forks": 1569,
-    "open_issues": 360,
+    "open_issues": 361,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "Apache-2.0",
@@ -26,14 +26,18 @@
     "days_since_push": 8
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "nvidia/GR00T-N1.7-3B"
+    "ok": true,
+    "repo": "nvidia/GR00T-N1.7-3B",
+    "downloads_30d": 25056,
+    "downloads_all": 489132,
+    "likes": 207,
+    "last_modified": "2026-11-10",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "nv-community/GR00T-N1.7-3B",
-    "downloads": 785,
+    "downloads": 791,
     "updated": "2026-11-11",
     "official_org": false
    }
@@ -49,14 +53,18 @@
     "why": "no_github_url"
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "nvidia/GR00T-N1.6-3B"
+    "ok": true,
+    "repo": "nvidia/GR00T-N1.6-3B",
+    "downloads_30d": 7449,
+    "downloads_all": 292836,
+    "likes": 91,
+    "last_modified": "2025-12-15",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "nv-community/GR00T-N1.6-3B",
-    "downloads": 377,
+    "downloads": 382,
     "updated": "2025-12-16",
     "official_org": false
    }
@@ -83,14 +91,18 @@
     "days_since_push": 35
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "robbyant/lingbot-vla-v2-6b"
+    "ok": true,
+    "repo": "robbyant/lingbot-vla-v2-6b",
+    "downloads_30d": 812,
+    "downloads_all": 7571,
+    "likes": 54,
+    "last_modified": "2026-07-07",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "Robbyant/lingbot-vla-v2-6b",
-    "downloads": 4633,
+    "downloads": 4640,
     "updated": "2026-07-07",
     "official_org": true
    }
@@ -117,9 +129,13 @@
     "days_since_push": 201
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "agibot-world/GO-1"
+    "ok": true,
+    "repo": "agibot-world/GO-1",
+    "downloads_30d": 157,
+    "downloads_all": 4379,
+    "likes": 23,
+    "last_modified": "2025-09-21",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
@@ -138,9 +154,9 @@
    "github": {
     "ok": true,
     "repo": "Physical-Intelligence/openpi",
-    "stars": 14995,
-    "forks": 2710,
-    "open_issues": 397,
+    "stars": 15006,
+    "forks": 2712,
+    "open_issues": 398,
     "pushed_at": "2026-08-24",
     "archived": false,
     "license": "Apache-2.0",
@@ -151,14 +167,18 @@
     "days_since_push": 114
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "lerobot/pi0_base"
+    "ok": true,
+    "repo": "lerobot/pi0_base",
+    "downloads_30d": 6861,
+    "downloads_all": 159093,
+    "likes": 32,
+    "last_modified": "2026-10-06",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "lerobot/pi0_base",
-    "downloads": 1034,
+    "downloads": 1044,
     "updated": "2026-10-12",
     "official_org": true
    }
@@ -172,9 +192,9 @@
    "github": {
     "ok": true,
     "repo": "Physical-Intelligence/openpi",
-    "stars": 14995,
-    "forks": 2710,
-    "open_issues": 397,
+    "stars": 15006,
+    "forks": 2712,
+    "open_issues": 398,
     "pushed_at": "2026-08-24",
     "archived": false,
     "license": "Apache-2.0",
@@ -185,14 +205,18 @@
     "days_since_push": 114
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "lerobot/pi05_base"
+    "ok": true,
+    "repo": "lerobot/pi05_base",
+    "downloads_30d": 26228,
+    "downloads_all": 216879,
+    "likes": 134,
+    "last_modified": "2026-10-06",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "lerobot/pi05_base",
-    "downloads": 85406,
+    "downloads": 88123,
     "updated": "2026-10-12",
     "official_org": true
    }
@@ -206,10 +230,10 @@
    "github": {
     "ok": true,
     "repo": "huggingface/lerobot",
-    "stars": 29499,
-    "forks": 6275,
-    "open_issues": 1116,
-    "pushed_at": "2026-12-15",
+    "stars": 29521,
+    "forks": 6282,
+    "open_issues": 1126,
+    "pushed_at": "2026-12-16",
     "archived": false,
     "license": "Apache-2.0",
     "default_branch": "main",
@@ -219,17 +243,21 @@
      "tag": "v0.7.1",
      "at": "2026-12-10"
     },
-    "days_since_push": 1
+    "days_since_push": 0
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "lerobot/smolvla_base"
+    "ok": true,
+    "repo": "lerobot/smolvla_base",
+    "downloads_30d": 79224,
+    "downloads_all": 1051295,
+    "likes": 515,
+    "last_modified": "2026-10-06",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "lerobot/smolvla_base",
-    "downloads": 4573,
+    "downloads": 4615,
     "updated": "2026-10-12",
     "official_org": true
    }
@@ -243,7 +271,7 @@
    "github": {
     "ok": true,
     "repo": "openvla/openvla",
-    "stars": 7413,
+    "stars": 7417,
     "forks": 888,
     "open_issues": 121,
     "pushed_at": "2025-03-23",
@@ -256,14 +284,18 @@
     "days_since_push": 633
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "openvla/openvla-7b"
+    "ok": true,
+    "repo": "openvla/openvla-7b",
+    "downloads_30d": 58253,
+    "downloads_all": 18230978,
+    "likes": 273,
+    "last_modified": "2026-02-17",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "zixiaoBios/openvla-7b",
-    "downloads": 3434,
+    "downloads": 3447,
     "updated": "2025-03-05",
     "official_org": false
    }
@@ -277,7 +309,7 @@
    "github": {
     "ok": true,
     "repo": "2toinf/X-VLA",
-    "stars": 767,
+    "stars": 769,
     "forks": 82,
     "open_issues": 38,
     "pushed_at": "2026-12-08",
@@ -290,9 +322,13 @@
     "days_since_push": 8
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "2toINF/X-VLA-Pt"
+    "ok": true,
+    "repo": "2toINF/X-VLA-Pt",
+    "downloads_30d": 3657,
+    "downloads_all": 142401,
+    "likes": 14,
+    "last_modified": "2025-11-16",
+    "gated": false
    },
    "modelscope": {
     "ok": false,
@@ -308,7 +344,7 @@
    "github": {
     "ok": true,
     "repo": "octo-models/octo",
-    "stars": 1871,
+    "stars": 1872,
     "forks": 288,
     "open_issues": 101,
     "pushed_at": "2024-07-31",
@@ -324,9 +360,13 @@
     "days_since_push": 868
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "rail-berkeley/octo-base-1.5"
+    "ok": true,
+    "repo": "rail-berkeley/octo-base-1.5",
+    "downloads_30d": 511,
+    "downloads_all": 3915,
+    "likes": 18,
+    "last_modified": "2024-05-21",
+    "gated": false
    },
    "modelscope": {
     "ok": false,
@@ -355,9 +395,13 @@
     "days_since_push": 329
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "robotics-diffusion-transformer/rdt-1b"
+    "ok": true,
+    "repo": "robotics-diffusion-transformer/rdt-1b",
+    "downloads_30d": 293,
+    "downloads_all": 36326,
+    "likes": 106,
+    "last_modified": "2024-10-17",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
@@ -389,9 +433,13 @@
     "days_since_push": 412
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "CogACT/CogACT-Base"
+    "ok": true,
+    "repo": "CogACT/CogACT-Base",
+    "downloads_30d": 1136,
+    "downloads_all": 83737,
+    "likes": 19,
+    "last_modified": "2024-12-04",
+    "gated": false
    },
    "modelscope": {
     "ok": false,
@@ -420,9 +468,13 @@
     "days_since_push": 541
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "IPEC-COMMUNITY/spatialvla-4b-224-pt"
+    "ok": true,
+    "repo": "IPEC-COMMUNITY/spatialvla-4b-224-pt",
+    "downloads_30d": 2502,
+    "downloads_all": 161071,
+    "likes": 14,
+    "last_modified": "2025-03-16",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
@@ -454,9 +506,13 @@
     "days_since_push": 392
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "qwbu/univla-7b"
+    "ok": true,
+    "repo": "qwbu/univla-7b",
+    "downloads_30d": 85,
+    "downloads_all": 10064,
+    "likes": 10,
+    "last_modified": "2025-08-02",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
@@ -488,9 +544,13 @@
     "days_since_push": 219
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "allenai/MolmoAct-7B-D-0812"
+    "ok": true,
+    "repo": "allenai/MolmoAct-7B-D-0812",
+    "downloads_30d": 559,
+    "downloads_all": 15570,
+    "likes": 53,
+    "last_modified": "2025-10-24",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
@@ -522,14 +582,18 @@
     "days_since_push": 327
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "Alibaba-DAMO-Academy/RynnVLA-001-7B-Base"
+    "ok": true,
+    "repo": "Alibaba-DAMO-Academy/RynnVLA-001-7B-Base",
+    "downloads_30d": 51,
+    "downloads_all": 243,
+    "likes": 9,
+    "last_modified": "2025-09-18",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "DAMO_Academy/RynnVLA-001-7B-Base",
-    "downloads": 255,
+    "downloads": 256,
     "updated": "2025-11-26",
     "official_org": false
    }
@@ -543,7 +607,7 @@
    "github": {
     "ok": true,
     "repo": "X-Square-Robot/wall-x",
-    "stars": 1381,
+    "stars": 1382,
     "forks": 113,
     "open_issues": 56,
     "pushed_at": "2026-12-09",
@@ -556,14 +620,18 @@
     "days_since_push": 7
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "x-square-robot/wall-oss-flow"
+    "ok": true,
+    "repo": "x-square-robot/wall-oss-flow",
+    "downloads_30d": 1157,
+    "downloads_all": 18546,
+    "likes": 35,
+    "last_modified": "2026-06-02",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "X-Square-Robot/wall-oss-flow",
-    "downloads": 340,
+    "downloads": 341,
     "updated": "2026-06-02",
     "official_org": true
    }
@@ -590,9 +658,13 @@
     "days_since_push": 68
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "InternRobotics/InternVLA-M1"
+    "ok": true,
+    "repo": "InternRobotics/InternVLA-M1",
+    "downloads_30d": 766,
+    "downloads_all": 8628,
+    "likes": 28,
+    "last_modified": "2025-10-15",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
@@ -624,9 +696,13 @@
     "days_since_push": 119
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "vegebirrd/GraspVLA"
+    "ok": true,
+    "repo": "vegebirrd/GraspVLA",
+    "downloads_30d": 107,
+    "downloads_all": 385,
+    "likes": 1,
+    "last_modified": "2026-08-18",
+    "gated": false
    },
    "modelscope": {
     "ok": false,
@@ -655,9 +731,13 @@
     "days_since_push": 226
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "BeingBeyond/Being-H0-8B-2508"
+    "ok": true,
+    "repo": "BeingBeyond/Being-H0-8B-2508",
+    "downloads_30d": 33,
+    "downloads_all": 270,
+    "likes": 3,
+    "last_modified": "2025-08-02",
+    "gated": false
    },
    "modelscope": {
     "ok": false,
@@ -686,9 +766,13 @@
     "days_since_push": 448
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "IPEC-COMMUNITY/EO-1-3B"
+    "ok": true,
+    "repo": "IPEC-COMMUNITY/EO-1-3B",
+    "downloads_30d": 112,
+    "downloads_all": 2925,
+    "likes": 15,
+    "last_modified": "2026-01-14",
+    "gated": false
    },
    "modelscope": {
     "ok": false,
@@ -704,7 +788,7 @@
    "github": {
     "ok": true,
     "repo": "robbyant/lingbot-vla",
-    "stars": 1918,
+    "stars": 1920,
     "forks": 194,
     "open_issues": 42,
     "pushed_at": "2026-06-11",
@@ -717,14 +801,18 @@
     "days_since_push": 188
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "robbyant/lingbot-vla-4b"
+    "ok": true,
+    "repo": "robbyant/lingbot-vla-4b",
+    "downloads_30d": 284,
+    "downloads_all": 7716,
+    "likes": 33,
+    "last_modified": "2026-04-30",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "Robbyant/lingbot-vla-4b",
-    "downloads": 3205,
+    "downloads": 3241,
     "updated": "2026-05-01",
     "official_org": true
    }
@@ -751,9 +839,13 @@
     "days_since_push": 341
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "declare-lab/nora"
+    "ok": true,
+    "repo": "declare-lab/nora",
+    "downloads_30d": 153,
+    "downloads_all": 40175,
+    "likes": 13,
+    "last_modified": "2025-08-27",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
@@ -785,14 +877,18 @@
     "days_since_push": 272
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "VLA-Adapter/LIBERO-Spatial"
+    "ok": true,
+    "repo": "VLA-Adapter/LIBERO-Spatial",
+    "downloads_30d": 150,
+    "downloads_all": 1376,
+    "likes": 8,
+    "last_modified": "2025-09-21",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "VLA-Adapter/LIBERO-Spatial",
-    "downloads": 137,
+    "downloads": 138,
     "updated": "2025-09-22",
     "official_org": true
    }
@@ -819,9 +915,13 @@
     "days_since_push": 740
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "liruiw/hpt-xlarge"
+    "ok": true,
+    "repo": "liruiw/hpt-xlarge",
+    "downloads_30d": 18,
+    "downloads_all": 355,
+    "likes": 0,
+    "last_modified": "2024-09-27",
+    "gated": false
    },
    "modelscope": {
     "ok": false,
@@ -838,7 +938,7 @@
     "ok": true,
     "repo": "LatentActionPretraining/LAPA",
     "stars": 592,
-    "forks": 44,
+    "forks": 43,
     "open_issues": 14,
     "pushed_at": "2025-01-22",
     "archived": false,
@@ -850,9 +950,13 @@
     "days_since_push": 693
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "latent-action-pretraining/LAPA-7B-openx"
+    "ok": true,
+    "repo": "latent-action-pretraining/LAPA-7B-openx",
+    "downloads_30d": 0,
+    "downloads_all": 0,
+    "likes": 17,
+    "last_modified": "2024-11-22",
+    "gated": false
    },
    "modelscope": {
     "ok": false,
@@ -881,9 +985,13 @@
     "days_since_push": 279
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "chenpyyy/LLaVA-VLA"
+    "ok": true,
+    "repo": "chenpyyy/LLaVA-VLA",
+    "downloads_30d": 0,
+    "downloads_all": 0,
+    "likes": 0,
+    "last_modified": "2025-07-06",
+    "gated": false
    },
    "modelscope": {
     "ok": false,
@@ -899,8 +1007,8 @@
    "github": {
     "ok": true,
     "repo": "Robot-VLAs/RoboVLMs",
-    "stars": 493,
-    "forks": 25,
+    "stars": 492,
+    "forks": 24,
     "open_issues": 26,
     "pushed_at": "2026-04-14",
     "archived": false,
@@ -915,9 +1023,13 @@
     "days_since_push": 246
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "robovlms/RoboVLMs"
+    "ok": true,
+    "repo": "robovlms/RoboVLMs",
+    "downloads_30d": 0,
+    "downloads_all": 0,
+    "likes": 6,
+    "last_modified": "2025-01-15",
+    "gated": false
    },
    "modelscope": {
     "ok": false,
@@ -946,9 +1058,13 @@
     "days_since_push": 288
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "microsoft/Magma-8B"
+    "ok": true,
+    "repo": "microsoft/Magma-8B",
+    "downloads_30d": 550,
+    "downloads_all": 72444,
+    "likes": 418,
+    "last_modified": "2025-12-10",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
@@ -967,7 +1083,7 @@
    "github": {
     "ok": true,
     "repo": "facebookresearch/vjepa2",
-    "stars": 5005,
+    "stars": 5014,
     "forks": 610,
     "open_issues": 103,
     "pushed_at": "2026-10-29",
@@ -1010,9 +1126,13 @@
     "days_since_push": 610
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "lesjie/scale_dp_h"
+    "ok": true,
+    "repo": "lesjie/scale_dp_h",
+    "downloads_30d": 0,
+    "downloads_all": 0,
+    "likes": 0,
+    "last_modified": "2025-02-24",
+    "gated": false
    },
    "modelscope": {
     "ok": false,
@@ -1071,14 +1191,18 @@
     "days_since_push": 201
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "Spirit-AI-robotics/Spirit-v1.5"
+    "ok": true,
+    "repo": "Spirit-AI-robotics/Spirit-v1.5",
+    "downloads_30d": 228,
+    "downloads_all": 1097,
+    "likes": 33,
+    "last_modified": "2026-01-11",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "Spirit-AI-robotics/Spirit-v1.5",
-    "downloads": 203,
+    "downloads": 204,
     "updated": "2026-01-12",
     "official_org": true
    }
@@ -1105,9 +1229,13 @@
     "days_since_push": 125
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "OpenGalaxea/G05"
+    "ok": true,
+    "repo": "OpenGalaxea/G05",
+    "downloads_30d": 0,
+    "downloads_all": 0,
+    "likes": 28,
+    "last_modified": "2026-06-30",
+    "gated": "auto"
    },
    "modelscope": {
     "ok": false,
@@ -1136,9 +1264,13 @@
     "days_since_push": 312
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "robotics-diffusion-transformer/RDT2-VQ"
+    "ok": true,
+    "repo": "robotics-diffusion-transformer/RDT2-VQ",
+    "downloads_30d": 486,
+    "downloads_all": 39543,
+    "likes": 24,
+    "last_modified": "2026-02-07",
+    "gated": false
    },
    "modelscope": {
     "ok": false,
@@ -1156,7 +1288,7 @@
     "repo": "InternRobotics/InternVLA-A1",
     "stars": 594,
     "forks": 45,
-    "open_issues": 21,
+    "open_issues": 22,
     "pushed_at": "2026-12-15",
     "archived": false,
     "license": "NOASSERTION",
@@ -1167,14 +1299,18 @@
     "days_since_push": 1
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "InternRobotics/InternVLA-A1.5-base"
+    "ok": true,
+    "repo": "InternRobotics/InternVLA-A1.5-base",
+    "downloads_30d": 126,
+    "downloads_all": 862,
+    "likes": 10,
+    "last_modified": "2026-07-16",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "InternRobotics/InternVLA-A1.5-base",
-    "downloads": 222,
+    "downloads": 224,
     "updated": "2026-07-16",
     "official_org": true
    }
@@ -1201,9 +1337,13 @@
     "days_since_push": 298
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "ankgoyal/vla0-libero"
+    "ok": true,
+    "repo": "ankgoyal/vla0-libero",
+    "downloads_30d": 58,
+    "downloads_all": 893,
+    "likes": 5,
+    "last_modified": "2025-11-18",
+    "gated": false
    },
    "modelscope": {
     "ok": false,
@@ -1262,9 +1402,13 @@
     "days_since_push": 97
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "agibot-world/Genie-Envisioner"
+    "ok": true,
+    "repo": "agibot-world/Genie-Envisioner",
+    "downloads_30d": 2,
+    "downloads_all": 105,
+    "likes": 10,
+    "last_modified": "2025-08-25",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
@@ -1283,9 +1427,9 @@
    "github": {
     "ok": true,
     "repo": "NVIDIA/Isaac-GR00T",
-    "stars": 8492,
+    "stars": 8499,
     "forks": 1569,
-    "open_issues": 360,
+    "open_issues": 361,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "Apache-2.0",
@@ -1299,14 +1443,18 @@
     "days_since_push": 8
    },
    "hf": {
-    "ok": false,
-    "why": "http_0",
-    "repo": "nvidia/GR00T-N1.5-3B"
+    "ok": true,
+    "repo": "nvidia/GR00T-N1.5-3B",
+    "downloads_30d": 2387,
+    "downloads_all": 83073,
+    "likes": 198,
+    "last_modified": "2025-09-17",
+    "gated": false
    },
    "modelscope": {
     "ok": true,
     "path": "nv-community/GR00T-N1.5-3B",
-    "downloads": 849,
+    "downloads": 855,
     "updated": "2025-09-18",
     "official_org": false
    }
