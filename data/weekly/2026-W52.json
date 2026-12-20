@@ -2,7 +2,7 @@
  "week": "2026-W52",
  "from": "2026-12-14",
  "to": "2026-12-21",
- "generated": "2026-12-21T00:42:43+08:00",
+ "generated": "2026-12-21T07:46:52+08:00",
  "snapshot_days": [
   "2026-12-14",
   "2026-12-16",
@@ -81,26 +81,26 @@
   {
    "id": "smolvla",
    "name": "SmolVLA",
-   "delta": 136,
-   "stars": 29593
+   "delta": 141,
+   "stars": 29598
   },
   {
    "id": "pi0",
    "name": "π0 (pi-zero)",
-   "delta": 69,
-   "stars": 15055
+   "delta": 70,
+   "stars": 15056
   },
   {
    "id": "pi0.5",
    "name": "π0.5",
-   "delta": 69,
-   "stars": 15055
+   "delta": 70,
+   "stars": 15056
   },
   {
    "id": "vjepa2-ac",
    "name": "V-JEPA 2-AC",
-   "delta": 48,
-   "stars": 5035
+   "delta": 49,
+   "stars": 5036
   },
   {
    "id": "gr00t-n1.5-3b",
@@ -135,8 +135,8 @@
   {
    "id": "go-1",
    "name": "GO-1 (Genie Operator-1)",
-   "delta": 2,
-   "stars": 3237
+   "delta": 3,
+   "stars": 3238
   }
  ],
  "downloads": [

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T16:42:43+00:00",
+ "generated": "2026-12-20T23:46:51+00:00",
  "items": {
   "primebot-primesim": {
    "model_id": "primebot-primesim",
@@ -45,7 +45,7 @@
    "github": {
     "ok": true,
     "repo": "SkyworkAI/Matrix-Game",
-    "stars": 3077,
+    "stars": 3079,
     "forks": 321,
     "open_issues": 47,
     "pushed_at": "2026-10-29",
@@ -69,7 +69,7 @@
    "modelscope": {
     "ok": true,
     "path": "Skywork/Matrix-Game-4.0",
-    "downloads": 645,
+    "downloads": 649,
     "updated": "2026-10-16",
     "official_org": true
    }
@@ -84,7 +84,7 @@
     "ok": true,
     "repo": "Robbyant/lingbot-world-v2",
     "stars": 1970,
-    "forks": 157,
+    "forks": 158,
     "open_issues": 10,
     "pushed_at": "2026-09-10",
     "archived": false,
@@ -107,7 +107,7 @@
    "modelscope": {
     "ok": true,
     "path": "Robbyant/lingbot-world-v2-14b-causal-pretrain",
-    "downloads": 194,
+    "downloads": 196,
     "updated": "2026-09-10",
     "official_org": true
    }
@@ -122,7 +122,7 @@
     "ok": true,
     "repo": "Robbyant/lingbot-world-v2",
     "stars": 1970,
-    "forks": 157,
+    "forks": 158,
     "open_issues": 10,
     "pushed_at": "2026-09-10",
     "archived": false,
@@ -145,7 +145,7 @@
    "modelscope": {
     "ok": true,
     "path": "Robbyant/lingbot-world-v2-14b-bid",
-    "downloads": 108,
+    "downloads": 109,
     "updated": "2026-09-10",
     "official_org": true
    }
@@ -160,7 +160,7 @@
     "ok": true,
     "repo": "Robbyant/lingbot-world-v2",
     "stars": 1970,
-    "forks": 157,
+    "forks": 158,
     "open_issues": 10,
     "pushed_at": "2026-09-10",
     "archived": false,
@@ -183,7 +183,7 @@
    "modelscope": {
     "ok": true,
     "path": "Robbyant/lingbot-world-v2-1.3b-causal-fast",
-    "downloads": 1082,
+    "downloads": 1084,
     "updated": "2026-09-10",
     "official_org": true
    }
@@ -221,7 +221,7 @@
    "modelscope": {
     "ok": true,
     "path": "XiaomiRobotics/Xiaomi-Robotics-U0-Sequence",
-    "downloads": 104,
+    "downloads": 106,
     "updated": "2026-09-09",
     "official_org": true
    }
@@ -259,7 +259,7 @@
    "modelscope": {
     "ok": true,
     "path": "XiaomiRobotics/Xiaomi-Robotics-U0-4B-Sequence",
-    "downloads": 126,
+    "downloads": 128,
     "updated": "2026-09-09",
     "official_org": true
    }
@@ -297,7 +297,7 @@
    "modelscope": {
     "ok": true,
     "path": "XiaomiRobotics/Xiaomi-Robotics-U0-4B",
-    "downloads": 155,
+    "downloads": 157,
     "updated": "2026-09-09",
     "official_org": true
    }
@@ -405,7 +405,7 @@
    "modelscope": {
     "ok": true,
     "path": "ACERobotics/Puffin-World",
-    "downloads": 43,
+    "downloads": 44,
     "updated": "2026-09-06",
     "official_org": true
    }
@@ -443,7 +443,7 @@
    "modelscope": {
     "ok": true,
     "path": "ACERobotics/Puffin-World",
-    "downloads": 43,
+    "downloads": 44,
     "updated": "2026-09-06",
     "official_org": true
    }
@@ -464,7 +464,7 @@
     "archived": false,
     "license": "NOASSERTION",
     "default_branch": "main",
-    "commits_90d": null,
+    "commits_90d": 52,
     "commits_90d_capped": false,
     "latest_release": {
      "tag": "Cosmos3",
@@ -484,7 +484,7 @@
    "modelscope": {
     "ok": true,
     "path": "nv-community/Cosmos3-Edge",
-    "downloads": 10170,
+    "downloads": 10177,
     "updated": "2026-12-15",
     "official_org": false
    }
@@ -522,7 +522,7 @@
    "modelscope": {
     "ok": true,
     "path": "XiaomiRobotics/Xiaomi-Robotics-U0",
-    "downloads": 219,
+    "downloads": 221,
     "updated": "2026-07-15",
     "official_org": true
    }
@@ -537,7 +537,7 @@
     "ok": true,
     "repo": "Robbyant/lingbot-world-v2",
     "stars": 1970,
-    "forks": 157,
+    "forks": 158,
     "open_issues": 10,
     "pushed_at": "2026-09-10",
     "archived": false,
@@ -560,7 +560,7 @@
    "modelscope": {
     "ok": true,
     "path": "Robbyant/lingbot-world-v2-14b-causal-fast",
-    "downloads": 992,
+    "downloads": 994,
     "updated": "2026-07-09",
     "official_org": true
    }
@@ -598,7 +598,7 @@
    "modelscope": {
     "ok": true,
     "path": "ACERobotics/Kairos3.1-4B-robot-480P",
-    "downloads": 46,
+    "downloads": 47,
     "updated": "2026-08-18",
     "official_org": true
    }
@@ -715,7 +715,7 @@
    "modelscope": {
     "ok": true,
     "path": "nv-community/Cosmos3-Nano",
-    "downloads": 211381,
+    "downloads": 211386,
     "updated": "2026-12-16",
     "official_org": false
    }
@@ -802,7 +802,7 @@
    "github": {
     "ok": true,
     "repo": "NVlabs/Sana",
-    "stars": 10049,
+    "stars": 10050,
     "forks": 835,
     "open_issues": 153,
     "pushed_at": "2026-12-17",
@@ -843,7 +843,7 @@
    "github": {
     "ok": true,
     "repo": "Robbyant/lingbot-world",
-    "stars": 4615,
+    "stars": 4614,
     "forks": 418,
     "open_issues": 42,
     "pushed_at": "2026-07-09",
@@ -867,7 +867,7 @@
    "modelscope": {
     "ok": true,
     "path": "Robbyant/lingbot-world-fast",
-    "downloads": 305,
+    "downloads": 306,
     "updated": "2026-04-28",
     "official_org": true
    }
@@ -881,7 +881,7 @@
    "github": {
     "ok": true,
     "repo": "SkyworkAI/Matrix-Game",
-    "stars": 3077,
+    "stars": 3079,
     "forks": 321,
     "open_issues": 47,
     "pushed_at": "2026-10-29",
@@ -919,9 +919,9 @@
    "github": {
     "ok": true,
     "repo": "facebookresearch/vjepa2",
-    "stars": 5035,
-    "forks": 613,
-    "open_issues": 105,
+    "stars": 5036,
+    "forks": 614,
+    "open_issues": 108,
     "pushed_at": "2026-10-29",
     "archived": false,
     "license": "MIT",
@@ -949,7 +949,7 @@
    "github": {
     "ok": true,
     "repo": "Robbyant/lingbot-world",
-    "stars": 4615,
+    "stars": 4614,
     "forks": 418,
     "open_issues": 42,
     "pushed_at": "2026-07-09",
@@ -1008,7 +1008,7 @@
    "modelscope": {
     "ok": true,
     "path": "ACERobotics/kairos-sensenova-robot-4B-480P",
-    "downloads": 44,
+    "downloads": 45,
     "updated": "2026-08-18",
     "official_org": true
    }
@@ -1022,7 +1022,7 @@
    "github": {
     "ok": true,
     "repo": "Robbyant/lingbot-world",
-    "stars": 4615,
+    "stars": 4614,
     "forks": 418,
     "open_issues": 42,
     "pushed_at": "2026-07-09",
@@ -1389,7 +1389,7 @@
    "modelscope": {
     "ok": true,
     "path": "nv-community/Cosmos-Predict2.5-2B",
-    "downloads": 765,
+    "downloads": 766,
     "updated": "2026-06-29",
     "official_org": false
    }
@@ -1480,7 +1480,7 @@
     "ok": true,
     "repo": "Tencent-Hunyuan/HunyuanWorld-Voyager",
     "stars": 1627,
-    "forks": 170,
+    "forks": 169,
     "open_issues": 30,
     "pushed_at": "2026-11-25",
     "archived": false,
@@ -1518,7 +1518,7 @@
     "ok": true,
     "repo": "Tencent-Hunyuan/Hunyuan-GameCraft-1.0",
     "stars": 774,
-    "forks": 79,
+    "forks": 78,
     "open_issues": 19,
     "pushed_at": "2025-11-28",
     "archived": false,
@@ -1590,7 +1590,7 @@
    "github": {
     "ok": true,
     "repo": "SkyworkAI/Matrix-Game",
-    "stars": 3077,
+    "stars": 3079,
     "forks": 321,
     "open_issues": 47,
     "pushed_at": "2026-10-29",
@@ -1628,8 +1628,8 @@
    "github": {
     "ok": true,
     "repo": "Tencent-Hunyuan/HunyuanWorld-1.0",
-    "stars": 3044,
-    "forks": 286,
+    "stars": 3045,
+    "forks": 285,
     "open_issues": 36,
     "pushed_at": "2026-04-15",
     "archived": false,
@@ -1652,7 +1652,7 @@
    "modelscope": {
     "ok": true,
     "path": "Tencent-Hunyuan/HunyuanWorld-1",
-    "downloads": 2707,
+    "downloads": 2708,
     "updated": "2025-07-27",
     "official_org": false
    }
@@ -1666,9 +1666,9 @@
    "github": {
     "ok": true,
     "repo": "facebookresearch/vjepa2",
-    "stars": 5035,
-    "forks": 613,
-    "open_issues": 105,
+    "stars": 5036,
+    "forks": 614,
+    "open_issues": 108,
     "pushed_at": "2026-10-29",
     "archived": false,
     "license": "MIT",
@@ -1696,9 +1696,9 @@
    "github": {
     "ok": true,
     "repo": "facebookresearch/vjepa2",
-    "stars": 5035,
-    "forks": 613,
-    "open_issues": 105,
+    "stars": 5036,
+    "forks": 614,
+    "open_issues": 108,
     "pushed_at": "2026-10-29",
     "archived": false,
     "license": "MIT",
@@ -1734,7 +1734,7 @@
    "github": {
     "ok": true,
     "repo": "SkyworkAI/Matrix-Game",
-    "stars": 3077,
+    "stars": 3079,
     "forks": 321,
     "open_issues": 47,
     "pushed_at": "2026-10-29",
