@@ -1,31 +1,34 @@
 ---
 import Base from '../../layouts/Base.astro';
 import '../../styles/robots.css';
-import { DATA, ROBOTS, FORMS, wan, clean } from '../../lib/robots';
+import { kit, clean } from '../../lib/robots';
+const { lang = 'zh-cn' } = Astro.props as any;
+const { en, H, DATA, ROBOTS, FORMS, wan } = kit(lang);
 const M = DATA.market, p = M.price; const h = (v: number, mx: number) => Math.max(2, v / mx * 74);
 const nf = (n: number) => n.toLocaleString('en-US'); const cut = (a: number, b: number) => Math.round((1 - b / a) * 100);
+const k10 = (a: any[]) => en ? a.map((x) => x && +(x * 10).toFixed(1)) : a;   // 英文版用千元
 const gap = ROBOTS.filter((r) => clean(r).length >= 3).map((r) => ({ r, k: r.deal_hi / r.deal_lo })).sort((a, b) => b.k - a.k).slice(0, 6);
 const sm = Math.max(...M.ship.map((s: any) => s.n)), sd = Math.max(...M.ship_dog.map((s: any) => s.n));
 ---
-<Base lang="zh-cn" title="市场行情 · 机器人评测 · Sinan Robo" desc="人形机器人和四足机器狗的价格、销量、出货量和买家。" active="robots" path="/robots/market" crumbs={[{ label: '机器人评测', href: '/robots' }, { label: '市场行情' }]}>
+<Base lang={lang} title={en ? 'Market · Robot evaluation · Sinan Robo' : "市场行情 · 机器人评测 · Sinan Robo"} desc={en ? 'Prices, sales, shipments and buyers of humanoid robots and robot dogs.' : "人形机器人和四足机器狗的价格、销量、出货量和买家。"} active="robots" path="/robots/market" crumbs={[{ label: (en ? 'Robot evaluation' : '机器人评测'), href: H('/robots') }, { label: (en ? 'Market' : '市场行情') }]}>
 <div class="rb">
-  <div class="rise" style="--i:0"><h1>宇树的人形机器人，均价一年降了三成多</h1><p class="big">宇树上市时公开了每年的销量和平均售价，这是目前能查到最扎实的一组价格数据。2024 年到 2025 年前三季度，人形均价降了 {cut(p.bot[2], p.bot[3])}%，四足降了 {cut(p.dog[2], p.dog[3])}%。人形里有一部分是便宜的 G1 卖得更多带来的，不过文件也写明 G1 和 H1 各自的单价都在降。</p></div>
+  <div class="rise" style="--i:0"><h1>{en ? 'The average price of a Unitree humanoid fell by over 30% in a year' : '宇树的人形机器人，均价一年降了三成多'}</h1><p class="big">{en ? <>Unitree’s IPO filing gives its yearly unit sales and average prices, the most solid set of price data we have found. From 2024 to the first nine months of 2025 the humanoid average fell {cut(p.bot[2], p.bot[3])}% and the robot-dog average fell {cut(p.dog[2], p.dog[3])}%. Part of the humanoid drop comes from selling more of the cheaper G1, but the filing also says the unit prices of both the G1 and the H1 were falling.</> : <>宇树上市时公开了每年的销量和平均售价，这是目前能查到最扎实的一组价格数据。2024 年到 2025 年前三季度，人形均价降了 {cut(p.bot[2], p.bot[3])}%，四足降了 {cut(p.dog[2], p.dog[3])}%。人形里有一部分是便宜的 G1 卖得更多带来的，不过文件也写明 G1 和 H1 各自的单价都在降。</>}</p></div>
   <div class="two rise" style="--i:1">
-    {[['人形平均售价（万元）', p.bot, ''], ['四足平均售价（万元）', p.dog, 'vio'], ['人形销量（台）', p.bot_n, ''], ['四足销量（台）', p.dog_n, 'vio']].map(([t, a, c]: any) => { const mx = Math.max(...a.filter((x: any) => x)); return <div><h3>{t}</h3><div class={'steps ' + c}>{a.map((v: any, i: number) => <div class="co" data-tip={`<b>${v == null ? '文件没有列出' : nf(v)}</b><br>${p.years[i]}<br>${t}`}>{v != null && <><b>{nf(v)}</b><i style={`height:${h(v, mx)}%;animation-delay:${i * 90}ms`}></i></>}<span>{p.years[i].replace(' 前三季度', '前三季')}</span></div>)}</div><div style="height:26px"></div></div>; })}
+    {[[en ? 'Humanoid average price (¥ thousand)' : '人形平均售价（万元）', k10(p.bot), ''], [en ? 'Robot-dog average price (¥ thousand)' : '四足平均售价（万元）', k10(p.dog), 'vio'], [en ? 'Humanoids sold' : '人形销量（台）', p.bot_n, ''], [en ? 'Robot dogs sold' : '四足销量（台）', p.dog_n, 'vio']].map(([t, a, c]: any) => { const mx = Math.max(...a.filter((x: any) => x)); return <div><h3>{t}</h3><div class={'steps ' + c}>{a.map((v: any, i: number) => <div class="co" data-tip={`<b>${v == null ? (en ? 'Not in the filing' : '文件没有列出') : nf(v)}</b><br>${p.years[i]}<br>${t}`}>{v != null && <><b>{nf(v)}</b><i style={`height:${h(v, mx)}%;animation-delay:${i * 90}ms`}></i></>}<span>{p.years[i].replace(' 前三季度', '前三季')}</span></div>)}</div><div style="height:26px"></div></div>; })}
   </div>
-  <p class="srcl">2023 年人形只卖出 5 台初代 H1，价格不能和后面比。2025 年只到 9 月。<a href={p.url} target="_blank" rel="noopener">{p.name}</a></p>
+  <p class="srcl">{en ? <>Only 5 humanoids, all first-generation H1, were sold in 2023, so that price is not comparable with later years. 2025 covers January to September. </> : <>2023 年人形只卖出 5 台初代 H1，价格不能和后面比。2025 年只到 9 月。</>}<a href={p.url} target="_blank" rel="noopener">{p.name}</a></p>
 
-  <div class="sec2"><h2>出货量：三家机构，三个数</h2><p class="big">2026 年上半年全球出货。统计口径不同，我们并排放，不挑一个当标准答案。</p>
-    <div class="two">{[['人形机器人', M.ship, sm, '#D97400'], ['四足机器人', M.ship_dog, sd, '#6E56F5']].map(([t, a, mx, c]: any) => <div><h3>{t}</h3><div class="hb">{a.map((s: any) => <><span>{s.who}</span><div class="w"><div class="bar" style={`width:${s.n / mx * 62}%;background:${c}`}></div><a class="num" href={s.url} target="_blank" rel="noopener" style="border-bottom:1px solid var(--hair-2)">{s.v}</a></div><small>{s.det}</small></>)}</div></div>)}</div></div>
+  <div class="sec2"><h2>{en ? 'Shipments: three firms, three numbers' : '出货量：三家机构，三个数'}</h2><p class="big">{en ? <>Global shipments in the first half of 2026. Each firm counts differently, so we show them side by side and do not pick one as the answer.</> : <>2026 年上半年全球出货。统计口径不同，我们并排放，不挑一个当标准答案。</>}</p>
+    <div class="two">{[[(en ? 'Humanoid robots' : '人形机器人'), M.ship, sm, '#D97400'], [(en ? 'Robot dogs' : '四足机器人'), M.ship_dog, sd, '#6E56F5']].map(([t, a, mx, c]: any) => <div><h3>{t}</h3><div class="hb">{a.map((s: any) => <><span>{s.who}</span><div class="w"><div class="bar" style={`width:${s.n / mx * 62}%;background:${c}`}></div><a class="num" href={s.url} target="_blank" rel="noopener" style="border-bottom:1px solid var(--hair-2)">{s.v}</a></div><small>{s.det}</small></>)}</div></div>)}</div></div>
 
-  <div class="sec2"><h2>买家里，学校数量最多，国企花钱最多</h2><div class="finds" style="margin-top:14px">
-    <div class="find"><div class="n">{M.buyers.school_pct}<small>%</small></div><div><h3>的采购项目来自学校</h3><p>302 个项目里有 {M.buyers.school_n} 个。这里只统计公开招采，企业自己采购的不在里面。</p></div></div>
-    <div class="find"><div class="n">{M.buyers.soe_pct}<small>%</small></div><div><h3>的采购金额来自国企</h3><p>全部项目合计 {M.buyers.total}。</p></div></div></div>
-    <p class="srcl">{M.buyers.by}。<a href={M.buyers.url} target="_blank" rel="noopener">查看原文</a></p></div>
+  <div class="sec2"><h2>{en ? 'Schools buy most often, state-owned firms spend the most' : '买家里，学校数量最多，国企花钱最多'}</h2><div class="finds" style="margin-top:14px">
+    <div class="find"><div class="n">{M.buyers.school_pct}<small>%</small></div><div><h3>{en ? 'of the tenders came from schools' : '的采购项目来自学校'}</h3><p>{en ? <>{M.buyers.school_n} of 302 tenders. This counts public tenders only, not what companies buy privately.</> : <>302 个项目里有 {M.buyers.school_n} 个。这里只统计公开招采，企业自己采购的不在里面。</>}</p></div></div>
+    <div class="find"><div class="n">{M.buyers.soe_pct}<small>%</small></div><div><h3>{en ? 'of the money came from state-owned firms' : '的采购金额来自国企'}</h3><p>{en ? <>All tenders together: {M.buyers.total}.</> : <>全部项目合计 {M.buyers.total}。</>}</p></div></div></div>
+    <p class="srcl">{M.buyers.by}{en ? '. ' : '。'}<a href={M.buyers.url} target="_blank" rel="noopener">{en ? 'Source (in Chinese)' : '查看原文'}</a></p></div>
 
-  <div class="sec2"><h2>同一款，成交价差得最多的几台</h2><p class="big">左端是查到的最低价，右端是最高价，已去掉含配套和明显偏高的记录。版本和配置不同是主要原因之一，谈价前先对清单。</p>
-    <div class="dumb gap" style="margin-top:12px">{gap.map(({ r, k }) => { const mx = Math.max(...gap.map((g) => g.r.deal_hi)); const a = r.deal_lo / mx * 74, b = r.deal_hi / mx * 74; return <><a class="nm" href={'/robots/' + r.id}>{r.name}</a><div class="t" data-tip={`<b>${k.toFixed(1)} 倍</b><br>${r.name}<br>${wan(r.deal_lo)}元 到 ${wan(r.deal_hi)}元，${clean(r).length} 笔`}><u style={`left:${a}%;width:${b - a}%`}></u><s style={`left:${a}%`}></s><s style={`left:${b}%`}></s><em style={`left:calc(${b}% + 14px);top:27px;transform:none`}>{wan(r.deal_lo)} – {wan(r.deal_hi)}，{k.toFixed(1)} 倍</em></div></>; })}</div></div>
-  <p style="margin-top:36px"><a href="/robots" style="color:var(--robo-deep);font-weight:600">← 回到机器人评测</a></p>
+  <div class="sec2"><h2>{en ? 'Robots with the widest price range' : '同一款，成交价差得最多的几台'}</h2><p class="big">{en ? <>The left end is the lowest price we found, the right end the highest, leaving out purchases that include extras or cost far above the rest. Different versions and configurations are a main reason, so compare the lists before you negotiate.</> : <>左端是查到的最低价，右端是最高价，已去掉含配套和明显偏高的记录。版本和配置不同是主要原因之一，谈价前先对清单。</>}</p>
+    <div class="dumb gap" style="margin-top:12px">{gap.map(({ r, k }) => { const mx = Math.max(...gap.map((g) => g.r.deal_hi)); const a = r.deal_lo / mx * 74, b = r.deal_hi / mx * 74; return <><a class="nm" href={H('/robots/') + r.id}>{r.name}</a><div class="t" data-tip={(en ? `<b>${k.toFixed(1)}×</b><br>${r.name}<br>${wan(r.deal_lo)} to ${wan(r.deal_hi)}, ${clean(r).length} purchases` : `<b>${k.toFixed(1)} 倍</b><br>${r.name}<br>${wan(r.deal_lo)}元 到 ${wan(r.deal_hi)}元，${clean(r).length} 笔`)}><u style={`left:${a}%;width:${b - a}%`}></u><s style={`left:${a}%`}></s><s style={`left:${b}%`}></s><em style={`left:calc(${b}% + 14px);top:27px;transform:none`}>{wan(r.deal_lo)} – {wan(r.deal_hi)}{en ? `, ${k.toFixed(1)}×` : `，${k.toFixed(1)} 倍`}</em></div></>; })}</div></div>
+  <p style="margin-top:36px"><a href={H('/robots')} style="color:var(--robo-deep);font-weight:600">{en ? '← Robot evaluation' : '← 回到机器人评测'}</a></p>
 </div>
 </Base>
 <script>import { tip } from '../../lib/robots-ui'; tip();</script>

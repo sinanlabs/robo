@@ -7,8 +7,7 @@ interface Props { lang: Lang; title: string; desc?: string; active?: string; pat
 const { lang, title, desc, active = '', path, crumbs } = Astro.props;
 const site = 'https://robo.sinanlab.com';
 const canonical = site + href(lang, path);
-const zhOnly = path.startsWith('/robots');   // 机器人评测目前只有中文版，英文入口先回英文首页
-const altZh = site + href('zh-cn', path), altEn = site + href('en', zhOnly ? '/' : path);
+const altZh = site + href('zh-cn', path), altEn = site + href('en', path);
 const models = await getCollection('models');
 const embs = await getCollection('embodiments');
 const worldN = (await getCollection('world_models')).length || '';
@@ -44,7 +43,7 @@ const nav2 = [
 <meta name="description" content={description}>
 <link rel="canonical" href={canonical}>
 <link rel="alternate" hreflang="zh-CN" href={altZh}>
-{!zhOnly && <link rel="alternate" hreflang="en" href={altEn}>}
+<link rel="alternate" hreflang="en" href={altEn}>
 <link rel="alternate" hreflang="x-default" href={altZh}>
 <meta property="og:site_name" content="Sinan Robo">
 <meta property="og:type" content="website">
@@ -62,7 +61,7 @@ const nav2 = [
 <aside class="rail">
   <a class="brand" href={href(lang, '/')}><span class="mark"></span><div><b>Sinan Robo</b><small>{lang === 'en' ? 'EMBODIED MODEL INDEX · SINAN LAB' : '司南·机脑 · SINAN LAB'}</small></div></a>
   <div class="sect">{lang === 'en' ? 'Index' : '索引'}</div>
-  {nav.filter(([k]) => k !== 'robots' || lang !== 'en').map(([k, p, ico, badge]) => (
+  {nav.map(([k, p, ico, badge]) => (
     <a class={'nav' + (active === k ? ' on' : '')} href={href(lang, p)}><svg viewBox="0 0 24 24" set:html={ico}></svg>{t(lang, 'nav.' + k)}{badge && <span class="badge">{badge}</span>}</a>
   ))}
   <div class="sect">{lang === 'en' ? 'Foundations' : '底层'}</div>
@@ -74,7 +73,7 @@ const nav2 = [
 <div class="main">
   <div class="top">
     <div class="crumb"><a href="https://sinanlab.com">{t(lang, 'nav.lab')}</a>{crumbs && crumbs.map((c) => (<span> › {c.href ? <a href={c.href}>{c.label}</a> : c.label}</span>))}</div>
-    <div class="right"><div id="auth" data-lang={lang}></div><a class="lang" href={zhOnly ? '/en' : switchPath(lang, Astro.url.pathname)}>{t(lang, 'lang.switch')}</a></div>
+    <div class="right"><div id="auth" data-lang={lang}></div><a class="lang" href={switchPath(lang, Astro.url.pathname)}>{t(lang, 'lang.switch')}</a></div>
   </div>
   <slot />
 <script is:inline>

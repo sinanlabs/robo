@@ -9,7 +9,7 @@
     "build": "npm run robots && npm run validate && astro build && node scripts/en_apply.mjs",
     "preview": "astro preview",
     "import": "node scripts/import-seed.mjs",
-    "robots": "npm run import && (python3 scripts/build_robots.py || echo '机器人底表没更新，沿用上一份')",
+    "robots": "npm run import && (python3 scripts/build_robots.py || echo '机器人底表没更新，沿用上一份') && python3 scripts/robots_en.py",
     "validate": "node scripts/validate.mjs",
     "deploy": "npm run build && npx wrangler pages deploy dist --project-name sinan-robo"
   },

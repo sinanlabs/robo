@@ -134,3 +134,7 @@
 @media (max-width:640px){.pipes{top:170px;width:64%}.greet svg{width:160px;height:160px}.dogs svg{width:150px;height:150px}.dogs{right:10px}}
 .plant,.talk,.door.patrol{--lg:#fff}.door.teach .crowd{transform:scale(.86);transform-origin:100% 100%}
 @media (max-width:640px){.door.teach .crowd{transform:scale(.76)}}
+/* 英文版：词比中文长，单独留宽 */
+html[lang=en] .vs>div{grid-template-columns:36px 1fr 96px}html[lang=en] .sign{font-size:25px}html[lang=en] .bub{left:-26px;top:2px}
+@media (min-width:641px){html[lang=en] .heat th:first-child{width:214px}}
+@media (max-width:640px){html[lang=en] .pips{min-width:132px}}

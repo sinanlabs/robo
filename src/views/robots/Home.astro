@@ -2,46 +2,48 @@
 import Base from '../../layouts/Base.astro';
 import BotArt from '../../components/BotArt.astro';
 import '../../styles/robots.css';
-import { DATA, ROBOTS, TASKS, FORMS, byId, wan, live, clean } from '../../lib/robots';
+import { kit, live, clean } from '../../lib/robots';
+const { lang = 'zh-cn' } = Astro.props as any;
+const { en, H, DATA, ROBOTS, TASKS, FORMS, byId, wan, short } = kit(lang);
 const scan = TASKS.find((t) => t.id === 'scan_QR_code'); const zeros = TASKS.filter((t) => t.mid === 0).length;
 const kv = byId('leju-kuavo'); const kd = clean(kv); const pd = byId('franka-panda'); const pp = byId('agilex-piper');
 const gm = DATA.patrol.gauge.rows; const hr = DATA.reception.halu.rows.filter((r: any) => r.cost != null) as any[]; const lo = [...hr].sort((a, b) => a.rate - b.rate)[0], dear = [...hr].sort((a, b) => b.cost - a.cost)[0];
 const nd = ROBOTS.reduce((a, r) => a + r.deals.length, 0);
 ---
-<Base lang="zh-cn" title="机器人评测 · Sinan Robo" desc="按要干的活选机器人：别人做到几成、配哪个模型、公开成交价多少。" active="robots" path="/robots" crumbs={[{ label: '机器人评测' }]}>
+<Base lang={lang} title={en ? 'Robot evaluation · Sinan Robo' : "机器人评测 · Sinan Robo"} desc={en ? 'Choose a robot by the job: how often others got it done, which model it takes, and what public buyers paid.' : "按要干的活选机器人：别人做到几成、配哪个模型、公开成交价多少。"} active="robots" path="/robots" crumbs={[{ label: (en ? 'Robot evaluation' : '机器人评测') }]}>
 <div class="rb">
-  <div class="rise" style="--i:0"><h1>买机器人之前，先看它干得成什么活</h1>
-  <p class="big">从您要干的活开始查：别人在真机上做成过几次，要配哪个模型，公开招标里花了多少钱。{ROBOTS.length} 款机器人，{nd} 条成交价，每个数字都能点开出处。</p></div>
+  <div class="rise" style="--i:0"><h1>{en ? 'Before you buy a robot, see what it can actually do' : '买机器人之前，先看它干得成什么活'}</h1>
+  <p class="big">{en ? <>Start from the job. See how often other teams got it done on real hardware, which model it takes, and what public buyers in China paid. {ROBOTS.length} robots and {nd} purchase prices, each linked to its source.</> : <>从您要干的活开始查：别人在真机上做成过几次，要配哪个模型，公开招标里花了多少钱。{ROBOTS.length} 款机器人，{nd} 条成交价，每个数字都能点开出处。</>}</p></div>
   <div class="doors">
-    <a class="door desk rise" style="--i:1" href="/robots/desk"><h2>让它在桌上<br>分拣、整理东西</h2><p>30 种桌面活，挑一种，看机械臂按真实成绩试 10 次。</p>
+    <a class="door desk rise" style="--i:1" href={H('/robots/desk')}><h2>{en ? <>Sort and tidy<br/>things on a desk</> : <>让它在桌上<br>分拣、整理东西</>}</h2><p>{en ? '30 desk tasks. Pick one and watch an arm try it 10 times at the measured rate.' : '30 种桌面活，挑一种，看机械臂按真实成绩试 10 次。'}</p>
       <svg class="art" viewBox="0 0 360 260" aria-hidden="true"><rect x="-900" y="216" width="1800" height="200" fill="#1B1F38"/><g id="hd"><path id="ha" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path id="hg" fill="none" stroke="#F79009" stroke-width="7" stroke-linecap="round"/></g><rect x="160" y="196" width="52" height="20" rx="6" fill="#6E56F5"/><rect id="hb" x="-13" y="-26" width="26" height="26" rx="6" fill="#F79009"/><path d="M262 216v-30h64v30" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span class="go">挑一种活试试 <span>→</span></span></a>
-    <a class="door teach rise" style="--i:2" href="/robots/teach"><h2>买来教学、<br>做科研</h2><p>拉一下预算，看这个价以内别的学校买到过什么。</p>
+      <span class="go">{en ? <>Try a task </> : <>挑一种活试试 </>}<span>→</span></span></a>
+    <a class="door teach rise" style="--i:2" href={H('/robots/teach')}><h2>{en ? <>Teaching<br/>and research</> : <>买来教学、<br>做科研</>}</h2><p>{en ? 'Set a budget and see what schools have bought for it.' : '拉一下预算，看这个价以内别的学校买到过什么。'}</p>
       <div class="crowd" style="--bb:#FFF3DF;--bl:#1A1204"><BotArt form="dog" size={104}/><BotArt form="arm" size={122}/><BotArt form="wheeled" size={140}/><BotArt form="biped" size={168}/></div>
-      <span class="go">按预算看 <span>→</span></span></a>
-    <a class="door recep rise" style="--i:3" href="/robots/reception"><h2>站在展厅里<br>接待、讲解</h2><p>租还是买，配哪个模型讲错得少。</p>
+      <span class="go">{en ? <>Browse by budget </> : <>按预算看 </>}<span>→</span></span></a>
+    <a class="door recep rise" style="--i:3" href={H('/robots/reception')}><h2>{en ? <>Greet and guide<br/>in a showroom</> : <>站在展厅里<br>接待、讲解</>}</h2><p>{en ? 'Rent or buy, and which models make up less.' : '租还是买，配哪个模型讲错得少。'}</p>
       <div class="greet"><div class="bub"><i></i><i></i><i></i></div><div style="--bb:#fff;--bl:#0F1222"><BotArt form="biped" size={196}/></div></div>
-      <span class="go">拖一下天数 <span>→</span></span></a>
-    <a class="door patrol rise" style="--i:4" href="/robots/patrol"><h2>在厂里巡检、<br>看仪表</h2><p>楼梯、淋雨、低温，点亮您现场的情况，看谁进得去。</p>
+      <span class="go">{en ? <>Drag the days </> : <>拖一下天数 </>}<span>→</span></span></a>
+    <a class="door patrol rise" style="--i:4" href={H('/robots/patrol')}><h2>{en ? <>Patrol a plant,<br/>read the gauges</> : <>在厂里巡检、<br>看仪表</>}</h2><p>{en ? 'Stairs, rain, cold: switch on your conditions and see which dogs get in.' : '楼梯、淋雨、低温，点亮您现场的情况，看谁进得去。'}</p>
       <svg class="pipes" viewBox="0 0 420 200" aria-hidden="true"><g fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="8" stroke-linecap="round"><path d="M0 60h150M200 60h90v-60M290 60h130"/></g><circle cx="175" cy="60" r="30" fill="#fff"/><path d="M157 72a21 21 0 1 1 36 0" fill="none" stroke="#0F1222" stroke-width="3.5" stroke-linecap="round"/><g transform="translate(175 60)"><path class="ndl" d="M0 3V-16" stroke="#F79009" stroke-width="4.5" stroke-linecap="round"/><circle r="4" fill="#0F1222"/></g></svg>
       <div class="dogs" style="--bb:#fff;--bl:#0F1222"><BotArt form="dog" size={176}/></div>
-      <span class="go">看哪台进得去 <span>→</span></span></a>
+      <span class="go">{en ? <>See which ones get in </> : <>看哪台进得去 </>}<span>→</span></span></a>
   </div>
-  <div class="soon"><a href="/robots/market" style="color:var(--robo-deep);font-weight:600">再看市场行情：价格、出货量、谁在买 →</a></div>
+  <div class="soon"><a href={H('/robots/market')} style="color:var(--robo-deep);font-weight:600">{en ? 'Market: prices, shipments and who is buying →' : '再看市场行情：价格、出货量、谁在买 →'}</a></div>
 
   <div class="finds">
-    <div class="find"><div class="n">{scan.best}<small>%</small><i>→</i>{scan.mid}</div><div><h3>别人做到了，不等于您买回来能做到</h3><p>「{scan.zh}」这件事，{scan.n} 支队伍里成绩最高的 10 次全成，排在中间的那支一次没成。30 种桌面活里有 {zeros} 种是这样：中间那支队伍成功率为 0。<a href="/robots/desk" style="color:var(--robo-deep);font-weight:600">逐项看 →</a></p></div></div>
-    <div class="find"><div class="n">{(kd.at(-1).price / kd[0].price).toFixed(1)}<small>倍</small></div><div><h3>{kd[0].ver === kd.at(-1).ver ? '同一个型号' : '同一系列机器人'}，成交价能差出一倍多</h3><p>乐聚夸父 {kd[0].ver === kd.at(-1).ver ? kd[0].ver : 'KUAVO'}，{kd[0].buyer}成交价 {wan(kd[0].price)}元，{kd.at(-1).buyer} {wan(kd.at(-1).price)}元。乐聚上市文件写的 2025 年平均售价是 {wan(kv.avg_v)}元。差价里包了多少软件、灵巧手和培训，公告没有拆开。<a href="/robots/leju-kuavo" style="color:var(--robo-deep);font-weight:600">看每一笔 →</a></p></div></div>
-    <div class="find"><div class="n">{gm[0][2]}<small>%</small></div><div><h3>机器狗走得到表前，模型不一定读得对</h3><p>公开测试里读表成绩最高的通用模型是{gm[0][1]}，真实照片的正确率 {gm[0][2]}%。拿现场照片练过的小模型，偏差能小很多。<a href="/robots/patrol" style="color:var(--robo-deep);font-weight:600">换种表看看 →</a></p></div></div>
-    <div class="find"><div class="n">{Math.round(dear.cost / lo.cost)}<small>倍</small></div><div><h3>模型费差这么多，编得少的是便宜的那个</h3><p>照着资料讲解，{lo.name} 有 {lo.rate}% 掺了编的内容，{dear.name} 是 {dear.rate}%，后者的模型费是前者的 {Math.round(dear.cost / lo.cost)} 倍。<a href="/robots/reception" style="color:var(--robo-deep);font-weight:600">比一比 {hr.length} 个模型 →</a></p></div></div>
-    <div class="find"><div class="n">{pd.models.length}<small>个</small><i>→</i>停产</div><div><h3>模型支持最多的那台，已经买不到新的了</h3><p>我们跟踪的 {DATA.n_models} 个开源模型里，{pd.models.length} 个写明支持 Franka Panda，它已由 FR3 接替。松灵 PiPER 还在卖，写明支持它的 {pp.models.length} 个模型{live(pp) ? `里只有 ${live(pp)} 个` : '都'}超过半年没有更新。<a href="/robots/teach#models" style="color:var(--robo-deep);font-weight:600">看每台机器人能跑什么 →</a></p></div></div>
+    <div class="find"><div class="n">{scan.best}<small>%</small><i>→</i>{scan.mid}</div><div><h3>{en ? 'Another team did it. That does not mean yours will' : '别人做到了，不等于您买回来能做到'}</h3><p>{en ? <>“{scan.zh}”: the highest-scoring of {scan.n} teams succeeded 10 times out of 10. The team in the middle never did. In {zeros} of the 30 desk tasks, the middle team scored 0. </> : <>「{scan.zh}」这件事，{scan.n} 支队伍里成绩最高的 10 次全成，排在中间的那支一次没成。30 种桌面活里有 {zeros} 种是这样：中间那支队伍成功率为 0。</>}<a href={H('/robots/desk')} style="color:var(--robo-deep);font-weight:600">{en ? 'See every task →' : '逐项看 →'}</a></p></div></div>
+    <div class="find"><div class="n">{(kd.at(-1).price / kd[0].price).toFixed(1)}<small>{en ? "×" : "倍"}</small></div><div><h3>{en ? <>{kd[0].ver === kd.at(-1).ver ? 'The same model number' : 'The same robot series'} sold for more than twice the price</> : <>{kd[0].ver === kd.at(-1).ver ? '同一个型号' : '同一系列机器人'}，成交价能差出一倍多</>}</h3><p>{en ? <>Leju KUAVO{kd[0].ver === kd.at(-1).ver ? ' ' + kd[0].ver : ''}: {kd[0].buyer} paid {wan(kd[0].price)}, {kd.at(-1).buyer} paid {wan(kd.at(-1).price)}. Leju’s IPO filing puts the 2025 average at {wan(kv.avg_v)}. The notices do not say how much software, hands or training was included. </> : <>乐聚夸父 {kd[0].ver === kd.at(-1).ver ? kd[0].ver : 'KUAVO'}，{kd[0].buyer}成交价 {wan(kd[0].price)}元，{kd.at(-1).buyer} {wan(kd.at(-1).price)}元。乐聚上市文件写的 2025 年平均售价是 {wan(kv.avg_v)}元。差价里包了多少软件、灵巧手和培训，公告没有拆开。</>}<a href={H('/robots/leju-kuavo')} style="color:var(--robo-deep);font-weight:600">{en ? 'See each purchase →' : '看每一笔 →'}</a></p></div></div>
+    <div class="find"><div class="n">{gm[0][2]}<small>%</small></div><div><h3>{en ? 'The dog can reach the gauge. The model may still misread it' : '机器狗走得到表前，模型不一定读得对'}</h3><p>{en ? <>In a public test, the highest-scoring general model, {gm[0][1]}, read {gm[0][2]}% of real gauge photos correctly. A small model trained on site photos came much closer to the true reading. </> : <>公开测试里读表成绩最高的通用模型是{gm[0][1]}，真实照片的正确率 {gm[0][2]}%。拿现场照片练过的小模型，偏差能小很多。</>}<a href={H('/robots/patrol')} style="color:var(--robo-deep);font-weight:600">{en ? 'Try other gauges →' : '换种表看看 →'}</a></p></div></div>
+    <div class="find"><div class="n">{Math.round(dear.cost / lo.cost)}<small>{en ? "×" : "倍"}</small></div><div><h3>{en ? 'The cheaper of these two models made up less' : '模型费差这么多，编得少的是便宜的那个'}</h3><p>{en ? <>Working only from given material, {lo.name} added made-up content {lo.rate}% of the time and {dear.name} did so {dear.rate}% of the time. The second costs {Math.round(dear.cost / lo.cost)} times as much. </> : <>照着资料讲解，{lo.name} 有 {lo.rate}% 掺了编的内容，{dear.name} 是 {dear.rate}%，后者的模型费是前者的 {Math.round(dear.cost / lo.cost)} 倍。</>}<a href={H('/robots/reception')} style="color:var(--robo-deep);font-weight:600">{en ? <>Compare {hr.length} models →</> : <>比一比 {hr.length} 个模型 →</>}</a></p></div></div>
+    <div class="find"><div class="n">{pd.models.length}{en ? <small> models</small> : <><small>个</small><i>→</i>停产</>}</div><div><h3>{en ? 'The robot most models support is no longer sold' : '模型支持最多的那台，已经买不到新的了'}</h3><p>{en ? <>Of the {DATA.n_models} open models we track, {pd.models.length} list support for the Franka Panda, which the FR3 has replaced. The AgileX PiPER is still sold, but {live(pp) ? `only ${live(pp)} of the ${pp.models.length} models that list support for it have` : `none of the ${pp.models.length} models that list support for it has`} been updated in the past six months. </> : <>我们跟踪的 {DATA.n_models} 个开源模型里，{pd.models.length} 个写明支持 Franka Panda，它已由 FR3 接替。松灵 PiPER 还在卖，写明支持它的 {pp.models.length} 个模型{live(pp) ? `里只有 ${live(pp)} 个` : '都'}超过半年没有更新。</>}<a href={H('/robots/teach#models')} style="color:var(--robo-deep);font-weight:600">{en ? 'See what each robot can run →' : '看每台机器人能跑什么 →'}</a></p></div></div>
   </div>
 
-  <div class="sec2"><h2>全部 {ROBOTS.length} 款</h2>
+  <div class="sec2"><h2>{en ? <>All {ROBOTS.length} robots</> : <>全部 {ROBOTS.length} 款</>}</h2>
     {Object.entries(FORMS).map(([f, z]) => { const L = ROBOTS.filter((r) => r.form === f); return (
-      <div class="lane"><div class="who"><BotArt form={f} size={76}/><div><b>{z.zh}</b><span class="muted" style="font-size:12.5px">{L.length} 款，{z.tip}</span></div></div>
-      <div class="names">{L.map((r) => <a href={'/robots/' + r.id}>{r.name}<span>{r.deal_mid ? wan(r.deal_mid) : r.deal_lo ? wan(r.deal_lo) : r.avg_v ? wan(r.avg_v) : r.eol ? '停产' : ''}</span></a>)}</div></div>); })}
-    <p class="srcl">名字后面是公开成交价，满三笔的取中位数，不满三笔的取最低一笔；没有成交记录的，用厂家上市文件里的平均售价；两样都没有就空着。</p></div>
+      <div class="lane"><div class="who"><BotArt form={f} size={76}/><div><b>{z.zh}</b><span class="muted" style="font-size:12.5px">{en ? <>{L.length} robots, {z.tip}</> : <>{L.length} 款，{z.tip}</>}</span></div></div>
+      <div class="names">{L.map((r) => <a href={H('/robots/') + r.id}>{r.name}<span>{r.deal_mid ? wan(r.deal_mid) : r.deal_lo ? wan(r.deal_lo) : r.avg_v ? wan(r.avg_v) : r.eol ? (en ? 'discontinued' : '停产') : ''}</span></a>)}</div></div>); })}
+    <p class="srcl">{en ? <>The figure after each name is a public purchase price in Chinese yuan (US$1 ≈ ¥{DATA.fx.toFixed(2)}): the median where there are three or more purchases, otherwise the lowest. With no purchase on record we use the average price in the maker’s IPO filing, and leave it blank if there is none.</> : <>名字后面是公开成交价，满三笔的取中位数，不满三笔的取最低一笔；没有成交记录的，用厂家上市文件里的平均售价；两样都没有就空着。</>}</p></div>
 </div>
 </Base>
 <script>
