@@ -7,6 +7,7 @@
     "desc": "A neutral model-selection layer for robot developers: which brain, where to run it, what it costs. Every field carries its source; unverified fields are labeled as such."
   },
   "nav": {
+    "robots": "Robot evaluation",
     "home": "Overview",
     "models": "Models",
     "world": "World models",

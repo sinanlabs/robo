@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+import BotArt from '../../components/BotArt.astro';
+import '../../styles/robots.css';
+import { DATA, TASKS, FORMS, wan, wanx, live, ym, host } from '../../lib/robots';
+const { r } = Astro.props as any;
+const T = TASKS.filter((t) => t.bot === r.id); const P = DATA.pairs.flatMap((p: any) => p.rows.filter((x: any) => x[0] === r.id).map((x: any) => ({ p, v: x[2] })));
+const L = r.models || []; const nb = r.deals.filter((d: any) => d.bundle).length;
+const miss = [!r.deals.length && '公开成交价', !r.list && '官网标价', !r.ship && '单款出货量', r.models == null && '支持哪些开源模型', !T.length && !P.length && '公开的真机操作成绩'].filter(Boolean);
+---
+<Base lang="zh-cn" title={`${r.maker} ${r.name} · 机器人评测 · Sinan Robo`} desc={`${r.maker} ${r.name} 的公开成交价、能跑的模型和真机成绩。`} active="robots" path={'/robots/' + r.id} crumbs={[{ label: '机器人评测', href: '/robots' }, { label: r.name }]}>
+<div class="rb">
+  <div class="dt rise" style="--i:0"><div class="pic" style="--bb:#fff;--bl:#1A1204"><BotArt form={r.form} size={210}/></div>
+    <div><h1>{r.name}{r.eol && <span class="chip warn" style="margin-left:12px;vertical-align:middle">已停产</span>}</h1><p class="big" style="margin-top:4px">{r.maker}，{FORMS[r.form].zh}</p>
+      <dl class="facts">
+        <div><dt>公开成交价</dt><dd>{r.deals.length ? <>{r.deal_lo === r.deal_hi ? <b>{wanx(r.deal_lo)}元</b> : <><b>{wanx(r.deal_lo)}</b> 到 <b>{wanx(r.deal_hi)}元</b>{r.deal_mid && <>，中位 {wanx(r.deal_mid)}元</>}</>}<span class="muted">（{r.deals.length - nb} 笔{nb ? `，另有 ${nb} 笔含配套或明显偏高，没算进来` : ''}）</span></> : '还没查到'}</dd></div>
+        {r.avg && <div><dt>厂家平均售价</dt><dd>{r.avg}。<a href={r.avg_url} target="_blank" rel="noopener">上市申报文件</a></dd></div>}
+        {r.list && <div><dt>官方标价</dt><dd>{r.list}{r.list_url && <>。<a href={r.list_url} target="_blank" rel="noopener">官网</a></>}</dd></div>}
+        {r.ship && <div><dt>出货</dt><dd>{r.ship}。<a href={r.ship_url} target="_blank" rel="noopener">上市申报文件</a></dd></div>}
+        <div><dt>能跑的模型</dt><dd>{r.models == null ? '还没核对' : `${L.length} 个，${live(r)} 个半年内有更新`}</dd></div>
+      </dl>{r.note && <p class="warnl">{r.note}</p>}</div></div>
+  {r.deals.length > 0 && <div class="sec2"><h2>每一笔成交</h2><div class="tablewrap"><table class="live deal"><thead><tr><th>单价</th><th>数量</th><th>版本</th><th>谁买的</th><th>时间</th><th>出处</th></tr></thead><tbody>{r.deals.map((d: any) => <tr><td class="num"><b>{wanx(d.price)}元</b>{d.bundle && <span class="muted" style="font-size:12px"> {d.kit ? '含配套' : '偏高'}</span>}</td><td class="num">{d.qty}</td><td>{d.ver}</td><td>{d.buyer}</td><td style="white-space:nowrap">{ym(d.date)}</td><td><a href={d.url} target="_blank" rel="noopener" style="color:var(--robo-deep)">{host(d.url)}</a></td></tr>)}</tbody></table></div>{nb > 0 && <p class="srcl">「含配套」是公告写明带了平台、软件或其他设备，「偏高」是单价超过同款中位数两倍。这两种都没有算进上面的区间。</p>}</div>}
+  {T.length > 0 && <div class="sec2"><h2>在它身上测过的 {T.length} 种桌面活</h2><div class="key"><span><i class="dot mid"></i>中间水平</span><span><i class="dot"></i>最高成绩</span></div><div class="dumb" style="grid-template-columns:minmax(120px,210px) 1fr">{T.map((t) => <><div class="nm" style="font-weight:500;font-size:14px">{t.zh}</div><div class="t" data-tip={`<b>${t.zh}</b><br>${t.n} 支队伍，中间水平 ${t.mid}%，最高 ${t.best}%`}><u style={`left:${t.mid * .92}%;width:${(t.best - t.mid) * .92}%`}></u><s class="m" style={`left:${t.mid * .92}%`}></s><s style={`left:${t.best * .92}%`}></s>{t.best - t.mid > 9 && <em style={`left:${t.mid * .92}%`}>{t.mid}%</em>}<em style={`left:${t.best * .92}%`}>{t.best}%</em></div></>)}</div><p class="srcl">每种活试 10 次，来自 <a href="https://robochallenge.ai/" target="_blank" rel="noopener">RoboChallenge</a>。</p></div>}
+  {P.length > 0 && <div class="sec2"><h2>配不同模型，成功率差多少</h2>{P.map(({ p, v }: any) => <div style="margin-top:18px"><h3 style="font-size:15px">{p.title}</h3><div class="hb" style="grid-template-columns:minmax(110px,190px) 1fr">{p.models.map((m: string, i: number) => <><span>{m}</span><div class="w"><div class="bar" style={`width:${v[i] * 2}%`}></div><span class="num">{v[i]}%</span></div></>)}</div><p class="srcl">{p.by}。<a href={p.url} target="_blank" rel="noopener">查看原文</a></p></div>)}</div>}
+  {L.length > 0 && <div class="sec2"><h2>能跑的开源模型</h2><div class="tablewrap"><table class="live deal"><thead><tr><th>模型</th><th>谁做的</th><th>上次更新</th><th>可商用</th><th>依据</th></tr></thead><tbody>{L.map((m: any) => <tr><td><a href={'/models/' + m.id}><b style="font-weight:600">{m.name}</b></a></td><td>{m.org}</td><td class="num">{m.days == null ? '没查到' : m.days < 1 ? '今天' : m.days + ' 天前'}</td><td>{m.comm === true ? '可以' : m.comm === false ? '不可以' : '待核实'}</td><td>{m.ran ? <a href={m.ran} target="_blank" rel="noopener" style="color:var(--robo-deep)">公布过真机成绩</a> : '写明支持'}</td></tr>)}</tbody></table></div></div>}
+  {miss.length > 0 && <div class="sec2"><h2>还缺什么</h2><p class="big">{miss.join('、')}。查到有出处的数据就补上。</p></div>}
+  <p style="margin-top:36px"><a href="/robots" style="color:var(--robo-deep);font-weight:600">← 回到全部机器人</a></p>
+</div>
+</Base>
+<script>import { tip } from '../../lib/robots-ui'; tip();</script>

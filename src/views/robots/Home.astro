@@ -1,0 +1,48 @@
+---
+import Base from '../../layouts/Base.astro';
+import BotArt from '../../components/BotArt.astro';
+import '../../styles/robots.css';
+import { DATA, ROBOTS, TASKS, FORMS, byId, wan, live, clean } from '../../lib/robots';
+const scan = TASKS.find((t) => t.id === 'scan_QR_code'); const zeros = TASKS.filter((t) => t.mid === 0).length;
+const kv = byId('leju-kuavo'); const kd = clean(kv); const pd = byId('franka-panda'); const pp = byId('agilex-piper');
+const nd = ROBOTS.reduce((a, r) => a + r.deals.length, 0);
+---
+<Base lang="zh-cn" title="机器人评测 · Sinan Robo" desc="按要干的活选机器人：别人做到几成、配哪个模型、公开成交价多少。" active="robots" path="/robots" crumbs={[{ label: '机器人评测' }]}>
+<div class="rb">
+  <div class="rise" style="--i:0"><h1>买机器人之前，先看它干得成什么活</h1>
+  <p class="big">从您要干的活开始查：别人在真机上做成过几次，要配哪个模型，公开招标里花了多少钱。{ROBOTS.length} 款机器人，{nd} 条成交价，每个数字都能点开出处。</p></div>
+  <div class="doors">
+    <a class="door desk rise" style="--i:1" href="/robots/desk"><h2>让它在桌上<br>分拣、整理东西</h2><p>30 种桌面活，挑一种，看机械臂按真实成绩试 10 次。</p>
+      <svg class="art" viewBox="0 0 360 260" aria-hidden="true"><rect x="-900" y="216" width="1800" height="200" fill="#1B1F38"/><g id="hd"><path id="ha" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path id="hg" fill="none" stroke="#F79009" stroke-width="7" stroke-linecap="round"/></g><rect x="160" y="196" width="52" height="20" rx="6" fill="#6E56F5"/><rect id="hb" x="-13" y="-26" width="26" height="26" rx="6" fill="#F79009"/><path d="M262 216v-30h64v30" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="go">挑一种活试试 <span>→</span></span></a>
+    <a class="door teach rise" style="--i:2" href="/robots/teach"><h2>买来教学、<br>做科研</h2><p>拉一下预算，看这个价以内别的学校买到过什么。</p>
+      <div class="crowd" style="--bb:#FFF3DF;--bl:#1A1204"><BotArt form="dog" size={104}/><BotArt form="arm" size={122}/><BotArt form="wheeled" size={140}/><BotArt form="biped" size={168}/></div>
+      <span class="go">按预算看 <span>→</span></span></a>
+  </div>
+  <div class="soon"><span>下一批场景：工厂巡检、展厅接待</span><a href="/robots/market" style="color:var(--robo-deep);font-weight:600">先看市场行情：价格、出货量、谁在买 →</a></div>
+
+  <div class="finds">
+    <div class="find"><div class="n">{scan.best}<small>%</small><i>→</i>{scan.mid}</div><div><h3>别人做到了，不等于您买回来能做到</h3><p>「{scan.zh}」这件事，{scan.n} 支队伍里成绩最高的 10 次全成，排在中间的那支一次没成。30 种桌面活里有 {zeros} 种是这样：中间那支队伍成功率为 0。<a href="/robots/desk" style="color:var(--robo-deep);font-weight:600">逐项看 →</a></p></div></div>
+    <div class="find"><div class="n">{(kd.at(-1).price / kd[0].price).toFixed(1)}<small>倍</small></div><div><h3>{kd[0].ver === kd.at(-1).ver ? '同一个型号' : '同一系列机器人'}，成交价能差出一倍多</h3><p>乐聚夸父 {kd[0].ver === kd.at(-1).ver ? kd[0].ver : 'KUAVO'}，{kd[0].buyer}成交价 {wan(kd[0].price)}元，{kd.at(-1).buyer} {wan(kd.at(-1).price)}元。乐聚上市文件写的 2025 年平均售价是 {wan(kv.avg_v)}元。差价里包了多少软件、灵巧手和培训，公告没有拆开。<a href="/robots/leju-kuavo" style="color:var(--robo-deep);font-weight:600">看每一笔 →</a></p></div></div>
+    <div class="find"><div class="n">{pd.models.length}<small>个</small><i>→</i>停产</div><div><h3>模型支持最多的那台，已经买不到新的了</h3><p>我们跟踪的 {DATA.n_models} 个开源模型里，{pd.models.length} 个写明支持 Franka Panda，它已由 FR3 接替。松灵 PiPER 还在卖，写明支持它的 {pp.models.length} 个模型{live(pp) ? `里只有 ${live(pp)} 个` : '都'}超过半年没有更新。<a href="/robots/teach#models" style="color:var(--robo-deep);font-weight:600">看每台机器人能跑什么 →</a></p></div></div>
+  </div>
+
+  <div class="sec2"><h2>全部 {ROBOTS.length} 款</h2>
+    {Object.entries(FORMS).map(([f, z]) => { const L = ROBOTS.filter((r) => r.form === f); return (
+      <div class="lane"><div class="who"><BotArt form={f} size={76}/><div><b>{z.zh}</b><span class="muted" style="font-size:12.5px">{L.length} 款，{z.tip}</span></div></div>
+      <div class="names">{L.map((r) => <a href={'/robots/' + r.id}>{r.name}<span>{r.deal_mid ? wan(r.deal_mid) : r.deal_lo ? wan(r.deal_lo) : r.avg_v ? wan(r.avg_v) : r.eol ? '停产' : ''}</span></a>)}</div></div>); })}
+    <p class="srcl">名字后面是公开成交价，满三笔的取中位数，不满三笔的取最低一笔；没有成交记录的，用厂家上市文件里的平均售价；两样都没有就空着。</p></div>
+</div>
+</Base>
+<script>
+  // 首页小动画：一只手把积木从台子搬进盒子
+  const a = document.getElementById('ha')!, g = document.getElementById('hg')!, b = document.getElementById('hb')!;
+  const B = [92, 206], L1 = 104, L2 = 98;
+  const arm = (x: number, y: number) => { const dx = x - B[0], dy = y - B[1], d = Math.min(Math.hypot(dx, dy), L1 + L2 - 1), t = Math.atan2(dy, dx), q = Math.acos((L1 * L1 + d * d - L2 * L2) / (2 * L1 * d)); const ex = B[0] + L1 * Math.cos(t - q), ey = B[1] + L1 * Math.sin(t - q);
+    a.setAttribute('d', `M${B[0]} ${B[1]}L${ex} ${ey}L${x} ${y}`); g.setAttribute('d', `M${x - 13} ${y + 16}v-9a7 7 0 0 1 7-7h12a7 7 0 0 1 7 7v9`); };
+  const K: number[][] = [[186, 90, 0], [186, 158, 0], [186, 158, 1], [186, 80, 1], [270, 80, 1], [282, 128, 1], [282, 128, 0], [240, 70, 0], [186, 90, 0]];
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const draw = (t: number) => { const n = K.length - 1, p = (t / 5200 % 1) * n, i = Math.floor(p), f = p - i, e = f * f * (3 - 2 * f), x = K[i][0] + (K[i + 1][0] - K[i][0]) * e, y = K[i][1] + (K[i + 1][1] - K[i][1]) * e; arm(x, y);
+    let bx = 186, by = 196, op = 1; if (K[i][2] && K[i + 1][2]) { bx = x; by = y + 38; } else if (i >= 5) { bx = 282; by = Math.min(214, 166 + (i > 5 ? 48 : 48 * e)); if (i === 7) op = 1 - e; } b.setAttribute('transform', `translate(${bx} ${by})`); b.setAttribute('opacity', String(op)); if (!calm) requestAnimationFrame(draw); };
+  draw(0);
+</script>

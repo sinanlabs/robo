@@ -6,9 +6,10 @@
   "description": "Sinan Robo · 司南·机脑 —— 开源具身模型（VLA）的可审计索引、适配矩阵与延迟/成本层",
   "scripts": {
     "dev": "astro dev",
-    "build": "npm run import && npm run validate && astro build && node scripts/en_apply.mjs",
+    "build": "npm run robots && npm run validate && astro build && node scripts/en_apply.mjs",
     "preview": "astro preview",
     "import": "node scripts/import-seed.mjs",
+    "robots": "npm run import && (python3 scripts/build_robots.py || echo '机器人底表没更新，沿用上一份')",
     "validate": "node scripts/validate.mjs",
     "deploy": "npm run build && npx wrangler pages deploy dist --project-name sinan-robo"
   },

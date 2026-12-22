@@ -1,0 +1,88 @@
+[
+ {
+  "title": "2026 年 1 月：四台机器人，同样 100 个任务",
+  "by": "LingBot 团队（表中 LingBot 模型的开发方）自己测的，每台每个任务 15 次",
+  "url": "https://arxiv.org/html/2601.18692",
+  "models": [
+   "WALL-OSS",
+   "GR00T N1.6",
+   "π0.5",
+   "LingBot-VLA（带深度）"
+  ],
+  "rows": [
+   [
+    "agibot-genie-g1",
+    "智元 G1（轮式）",
+    [
+     2.99,
+     5.23,
+     7.77,
+     11.98
+    ]
+   ],
+   [
+    "cobot-magic",
+    "松灵 AgileX（轮式）",
+    [
+     2.26,
+     3.26,
+     17.2,
+     18.93
+    ]
+   ],
+   [
+    "galaxea-r1pro",
+    "星海图 R1 Pro（轮式）",
+    [
+     6.89,
+     14.29,
+     14.1,
+     20.98
+    ]
+   ],
+   [
+    "leju-kuavo",
+    "乐聚 KUAVO 4 Pro（双足）",
+    [
+     3.26,
+     6.45,
+     12.91,
+     15.6
+    ]
+   ]
+  ]
+ },
+ {
+  "title": "2026 年 7 月：两台机器人，换了新一代模型",
+  "by": "LingBot 团队自己测的，没写每个任务测了几次",
+  "url": "https://github.com/robbyant/lingbot-vla-v2",
+  "models": [
+   "GR00T N1.7",
+   "π0.5",
+   "LingBot-VLA 1.0",
+   "LingBot-VLA 2.0"
+  ],
+  "rows": [
+   [
+    "cobot-magic",
+    "松灵 Cobot Magic",
+    [
+     17.8,
+     32.2,
+     30.0,
+     34.4
+    ]
+   ],
+   [
+    "galaxea-r1pro",
+    "星海图 R1 Pro",
+    [
+     5.6,
+     8.9,
+     15.6,
+     15.6
+    ]
+   ]
+  ]
+ }
+]

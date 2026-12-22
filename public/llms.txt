@@ -8,6 +8,10 @@
 - [模型 × 本体适配矩阵](https://robo.sinanlab.com/matrix)
 - [机器人本体](https://robo.sinanlab.com/embodiments)
 - [硬件与成本](https://robo.sinanlab.com/hardware)
+- [机器人评测](https://robo.sinanlab.com/robots)：按场景看真机成绩、公开成交价和能配的模型（中文）
+  - [桌面分拣整理](https://robo.sinanlab.com/robots/desk)
+  - [科研教学](https://robo.sinanlab.com/robots/teach)
+  - [市场行情](https://robo.sinanlab.com/robots/market)
 - [方法论](https://robo.sinanlab.com/methodology)
 
 ## 正确引用方式

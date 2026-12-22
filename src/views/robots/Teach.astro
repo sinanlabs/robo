@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import BotArt from '../../components/BotArt.astro';
+import '../../styles/robots.css';
+import { DATA, ROBOTS, FORMS, wan, wanx, live, ym } from '../../lib/robots';
+// 对数刻度：1 万 → 0%，300 万 → 100%
+const LO = Math.log(1e4), HI = Math.log(3e6); const X = (v: number) => (Math.log(v) - LO) / (HI - LO) * 100;
+const TK = [1e4, 2e4, 5e4, 1e5, 2e5, 5e5, 1e6, 2e6];
+const has = ROBOTS.filter((r) => r.deals.length || r.avg_v); const nd = ROBOTS.reduce((a, r) => a + r.deals.length, 0);
+const md = ROBOTS.filter((r) => r.models?.length).sort((a, b) => live(b) - live(a) || b.models.length - a.models.length);
+const lows = has.map((r) => r.deal_lo ?? r.avg_v); const schools = ROBOTS.flatMap((r) => r.deals).filter((d: any) => /大学|学院|学校|中学|高中/.test(d.buyer)).length;
+---
+<Base lang="zh-cn" title="科研教学 · 机器人评测 · Sinan Robo" desc="按预算看别的学校买到过什么机器人，以及每台能跑哪些还在更新的模型。" active="robots" path="/robots/teach" crumbs={[{ label: '机器人评测', href: '/robots' }, { label: '科研教学' }]}>
+<div class="rb">
+  <div class="rise" style="--i:0"><h1>这笔预算，别的学校买到过什么？</h1><p class="big">{nd} 条公开成交记录，{schools} 条来自学校。拖动预算，亮着的就是有人在这个价以内买到过的。</p></div>
+  <div class="budwrap" id="budroot"><div class="bud"><div class="row1"><b id="bv">20 万元</b><span id="bs"></span></div><input type="range" id="bg" min="0" max="1000" value={Math.round(X(2e5) * 10)} aria-label="每台预算"/></div>
+  <div class="key"><span><i class="dot"></i>一笔成交</span><span><i class="dot hol"></i>写明含平台、软件等配套，或高出同款中位数一倍以上</span><span><i class="dia"></i>厂家上市文件里的平均售价</span></div>
+  <div class="strip" id="strip"><i class="cut" aria-hidden="true"></i>
+    <div></div><div class="axis">{TK.map((v, i) => <em class={i % 2 ? "alt" : ""} style={`left:${X(v)}%`}>{v / 1e4} 万</em>)}</div>
+    {Object.entries(FORMS).map(([f, z]) => { const L = has.filter((r) => r.form === f).sort((a, b) => (a.deal_mid ?? a.deal_lo ?? a.avg_v) - (b.deal_mid ?? b.deal_lo ?? b.avg_v)); return (<>
+      <div class="fh"><BotArt form={f} size={44}/>{z.zh}</div>
+      {L.map((r) => <><a class="nm" href={'/robots/' + r.id} data-lo={r.deal_lo ?? r.avg_v}><b>{r.name}</b><small>{r.maker}{r.deal_mid ? `，中位 ${wan(r.deal_mid)}` : ''}</small></a>
+        <div class="tr" data-lo={r.deal_lo ?? r.avg_v}>
+          {r.avg_v && <a class="d" href={r.avg_url} target="_blank" rel="noopener" style={`left:${X(r.avg_v)}%`} aria-label={`${r.name} 平均售价 ${wan(r.avg_v)}元`} data-tip={`<b>${wanx(r.avg_v)}元</b><br>${r.avg}<br>出自上市申报文件，点开看原文`}><i class="dia"></i></a>}
+          {r.deals.map((d: any) => <a class="d" href={d.url} target="_blank" rel="noopener" style={`left:${X(d.price)}%`} aria-label={`${r.name} ${wan(d.price)}元 ${d.buyer}`} data-tip={`<b>${wanx(d.price)}元</b>${d.qty > 1 ? ` × ${d.qty} 台` : ''}<br>${d.ver}<br>${d.buyer}，${ym(d.date)}<br>点开看公告`}><i class={'dot' + (d.bundle ? ' hol' : '')}></i></a>)}
+        </div></>)}</>); })}
+  </div>
+</div>
+  <p class="srcl">横轴越往右一格跨得越大，不是等距。成交价是公告里写的单价；同一款的不同配置放在一行，悬停看具体版本。人工逐条核对过公告原文，只收写明了型号和单价的，所以不是全部成交。成交价整理到 {DATA.deals_at}。</p>
+
+  <div class="sec2" id="models"><h2>买回来，能跑哪些模型？</h2><p class="big">一格是一个写明支持它、或公布过真机成绩的开源模型。实心的半年内还在更新，空心的已经超过半年没动。</p>
+    <div class="tablewrap"><table class="live"><thead><tr><th>机器人</th><th>模型</th><th>半年内有更新</th><th>其中写明可商用</th></tr></thead><tbody>{md.map((r) => <tr><td><a href={'/robots/' + r.id}><b style="font-weight:600">{r.name}</b></a>{r.eol && <span class="muted">（已停产）</span>}</td><td><div class="pips">{r.models.map((m: any) => <i class={m.days != null && m.days <= 180 ? '' : 'old'} data-tip={`<b>${m.name}</b><br>${m.org}<br>${m.days == null ? '更新时间没查到' : m.days < 1 ? '今天有更新' : m.days + ' 天前更新'}${m.ran ? '<br>公布过真机成绩，没写明官方支持' : ''}`}></i>)}</div></td><td class="num">{live(r)} / {r.models.length}</td><td class="num">{r.models.filter((m: any) => m.days != null && m.days <= 180 && m.comm === true).length}</td></tr>)}</tbody></table></div>
+    <p class="srcl">来自我们一直在跟踪的 {DATA.n_models} 个开源具身模型和它们的更新记录，{DATA.generated} 更新。宇树 R1、H2、Go2 和睿尔曼、越疆等还没逐个核对过模型支持，所以没列，不代表没有。</p></div>
+
+  <div class="sec2 say3"><h2>看完这页，可以先定三件事</h2>
+    <p><b>要不要双足。</b> 做抓取和操作研究，开源模型多半是在机械臂和轮式双臂上做的；双足人形目前能查到的现成模型很少。</p>
+    <p><b>买哪个版本。</b> 宇树 G1 官网标的是标准版，公告里学校买的多是能二次开发的 EDU 版，价格从十几万到三十多万。</p>
+    <p><b>清单里有什么。</b> 同一款差出一倍时，先对照公告里的配置，再去谈价。</p></div>
+</div>
+</Base>
+<script>
+  import { tip } from '../../lib/robots-ui';
+  tip(); const g = document.getElementById('bg') as HTMLInputElement, LO = Math.log(1e4), HI = Math.log(3e6), rows = [...document.querySelectorAll('#strip .nm')] as HTMLElement[], all = [...document.querySelectorAll('#strip [data-lo]')] as HTMLElement[];
+  const set = () => { const v = Math.exp(LO + +g.value / 1000 * (HI - LO)), w = v / 1e4, s = w < 10 ? w.toFixed(1) : String(Math.round(w)), lim = +s * 1e4; document.getElementById('bv')!.textContent = s.replace(/\.0$/, '') + ' 万元'; all.forEach((e) => e.classList.toggle('off', +e.dataset.lo! > lim)); document.getElementById('budroot')!.style.setProperty('--p', String(+g.value / 1000)); const n = rows.filter((e) => +e.dataset.lo! <= lim).length; document.getElementById('bs')!.textContent = n ? `一台以内，${rows.length} 款里有 ${n} 款能查到这个价` : '一台以内，还没查到成交记录'; };
+  g.addEventListener('input', set); set();
+</script>

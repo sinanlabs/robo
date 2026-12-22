@@ -1,0 +1,83 @@
+{
+ "price": {
+  "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202603/002178_20260320_OE27.pdf",
+  "name": "宇树科技上市申报文件",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025 前三季度"
+  ],
+  "dog": [
+   3.86,
+   3.83,
+   3.23,
+   2.72
+  ],
+  "dog_n": [
+   2403,
+   3121,
+   7136,
+   17946
+  ],
+  "bot": [
+   null,
+   59.34,
+   26.07,
+   16.76
+  ],
+  "bot_n": [
+   null,
+   5,
+   410,
+   3551
+  ]
+ },
+ "ship": [
+  {
+   "who": "IDC",
+   "v": "约 2.5 万台",
+   "n": 25000,
+   "url": "https://www.idc.com/?p=121156",
+   "det": "只公布了总量"
+  },
+  {
+   "who": "Counterpoint",
+   "v": "超 2.2 万台",
+   "n": 22000,
+   "url": "https://news.qq.com/rain/a/20260820A06HTR00",
+   "det": "智元约 9,700 台，宇树超 7,000 台"
+  },
+  {
+   "who": "SAG",
+   "v": "约 1.91 万台",
+   "n": 19100,
+   "url": "https://stock.10jqka.com.cn/20260812/c678891578.shtml",
+   "det": "智元 8,400 台，宇树 5,900 台"
+  }
+ ],
+ "ship_dog": [
+  {
+   "who": "IDC",
+   "v": "超 4.9 万台",
+   "n": 49000,
+   "url": "https://www.idc.com/?p=120909",
+   "det": "只公布了总量"
+  },
+  {
+   "who": "Counterpoint",
+   "v": "约 3.5 万台",
+   "n": 35000,
+   "url": "https://finance.eastmoney.com/a/202610103891953071.html",
+   "det": "宇树占 37%，智元酷拓占 16.3%"
+  }
+ ],
+ "buyers": {
+  "url": "https://www.tmtpost.com/8099369.html",
+  "by": "媒体统计：2025 年春节后至 2026 年 6 月，302 个采购了人形机器人的公开招采项目",
+  "total": "18.38 亿元",
+  "school_n": 205,
+  "school_pct": 68,
+  "soe_pct": 74
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "pour_fries_into_plate": [
+  "开盒把薯条倒进盘子",
+  "用工具"
+ ],
+ "stack_bowls": [
+  "把三只碗叠起来",
+  "摆放叠放"
+ ],
+ "make_vegetarian_sandwich": [
+  "做一份素三明治",
+  "精细活"
+ ],
+ "clean_dining_table": [
+  "收拾餐桌，废物和餐具分开",
+  "分拣归类"
+ ],
+ "place_shoes_on_rack": [
+  "把一双鞋放上鞋架",
+  "摆放叠放"
+ ],
+ "put_pen_into_pencil_case": [
+  "把笔放进笔袋",
+  "收纳装盒"
+ ],
+ "stick_tape_to_box": [
+  "撕胶带贴到盒子上",
+  "精细活"
+ ],
+ "scan_QR_code": [
+  "拿扫码枪扫药盒",
+  "用工具"
+ ],
+ "arrange_paper_cups": [
+  "把纸杯叠好放上架",
+  "摆放叠放"
+ ],
+ "open_the_drawer": [
+  "拉开抽屉",
+  "开关按压"
+ ],
+ "put_cup_on_coaster": [
+  "把杯子放到杯垫上",
+  "摆放叠放"
+ ],
+ "arrange_flowers": [
+  "把三枝花插进花瓶",
+  "精细活"
+ ],
+ "fold_dishcloth": [
+  "把抹布对折两次",
+  "软的东西"
+ ],
+ "water_potted_plant": [
+  "拿水壶浇花",
+  "用工具"
+ ],
+ "sort_electronic_products": [
+  "四件电子产品分类放好",
+  "分拣归类"
+ ],
+ "sweep_the_rubbish": [
+  "用扫帚把碎屑扫进簸箕",
+  "用工具"
+ ],
+ "arrange_fruits_in_basket": [
+  "把四个水果放进篮子",
+  "收纳装盒"
+ ],
+ "shred_scrap_paper": [
+  "把纸送进碎纸机",
+  "软的东西"
+ ],
+ "put_opener_in_drawer": [
+  "把开罐器收进抽屉",
+  "收纳装盒"
+ ],
+ "search_green_boxes": [
+  "从一堆积木里挑出绿色的",
+  "分拣归类"
+ ],
+ "wipe_the_table": [
+  "抽纸巾把桌子擦干净",
+  "软的东西"
+ ],
+ "set_the_plates": [
+  "把三个盘子立上盘架",
+  "摆放叠放"
+ ],
+ "stack_color_blocks": [
+  "把黄积木叠到橙积木上",
+  "摆放叠放"
+ ],
+ "hang_toothbrush_cup": [
+  "把牙刷杯挂上杯架",
+  "精细活"
+ ],
+ "turn_on_light_switch": [
+  "按开关开灯",
+  "开关按压"
+ ],
+ "sort_books": [
+  "三本书归到对应书区",
+  "分拣归类"
+ ],
+ "turn_on_faucet": [
+  "打开水龙头",
+  "开关按压"
+ ],
+ "press_three_buttons": [
+  "按顺序按三个按钮",
+  "开关按压"
+ ],
+ "plug_in_network_cable": [
+  "把网线插进主机",
+  "精细活"
+ ],
+ "move_objects_into_box": [
+  "把桌上杂物收进盒子",
+  "收纳装盒"
+ ],
+ "zero_knock_over_bottles": "按高矮推倒两个水瓶",
+ "zero_place_block": "把大积木放到盘子上",
+ "zero_pick_up_doll": "把穿蓝衣服的玩偶放进盒子",
+ "zero_fix_equation": "移动一根小棒让算式成立",
+ "zero_write_z0": "一手扶纸一手写字",
+ "zero_untangle_cable": "解开缠住的数据线"
+}

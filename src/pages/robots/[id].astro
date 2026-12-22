@@ -1,0 +1,7 @@
+---
+import V from '../../views/robots/Detail.astro';
+import { ROBOTS } from '../../lib/robots';
+export const getStaticPaths = () => ROBOTS.map((r) => ({ params: { id: r.id }, props: { r } }));
+const { r } = Astro.props;
+---
+<V r={r} />

@@ -1,0 +1,4568 @@
+{
+"generated": "2026-12-22",
+"deals_at": "2026-12-22",
+"n_models": 40,
+"robots": [
+{
+"id": "unitree-g1",
+"name": "G1",
+"maker": "宇树科技",
+"form": "biped",
+"emb": [
+"unitree-g1"
+],
+"list": "官网 1.35 万美元起（标准版，不含税和运费）",
+"list_url": "https://www.unitree.com/g1",
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": "2025 年 1–9 月销售 3,395 台，2024 年全年 257 台",
+"ship_url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202603/002178_20260320_OE27.pdf",
+"eol": false,
+"note": "学校买的多是 EDU 教育版，官网不标价。",
+"deals": [
+{
+"ver": "基础版",
+"price": 97900,
+"qty": 1,
+"buyer": "宁波大学",
+"date": "2026-07",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202607/t20260703_26871794.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "未写明版本",
+"price": 103000,
+"qty": 1,
+"buyer": "四川省成都市石室中学",
+"date": "2025-09",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202509/t20250901_25266247.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "未写明版本",
+"price": 110000,
+"qty": 1,
+"buyer": "勐腊县教师进修学校",
+"date": "2025-09",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202509/t20250919_25383989.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "未写明版本",
+"price": 147800,
+"qty": 1,
+"buyer": "丽江职业技术学院",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260824_27188599.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 标准",
+"price": 168600,
+"qty": 1,
+"buyer": "暨南大学",
+"date": "2025-12",
+"url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202512/t20251229_26006139.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 标准",
+"price": 171000,
+"qty": 1,
+"buyer": "楚雄师范学院",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/cjgg/202608/t20260813_27127744.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU",
+"price": 178000,
+"qty": 1,
+"buyer": "广州市技师学院",
+"date": "2026-06",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202606/t20260610_26722375.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 进阶",
+"price": 185000,
+"qty": 5,
+"buyer": "鄂尔多斯生态环境职业学院",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260810_27103608.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU-U2",
+"price": 190000,
+"qty": 1,
+"buyer": "襄阳市科技馆",
+"date": "2025-09",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202509/t20250929_25437674.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU-U1 基础",
+"price": 194350,
+"qty": 1,
+"buyer": "长治市职业高级中学",
+"date": "2026-06",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202606/t20260608_26708484.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "未写明版本",
+"price": 194380,
+"qty": 2,
+"buyer": "宜昌市科技高中",
+"date": "2025-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202511/t20251128_25804862.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 进阶",
+"price": 196500,
+"qty": 1,
+"buyer": "宁波大学",
+"date": "2026-07",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202607/t20260703_26871794.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU-U2",
+"price": 200000,
+"qty": 3,
+"buyer": "广西壮族自治区文化和旅游厅",
+"date": "2026-04",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202604/t20260429_26482165.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 进阶",
+"price": 203000,
+"qty": 2,
+"buyer": "五邑大学",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261105_27626260.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU-U2",
+"price": 209000,
+"qty": 3,
+"buyer": "长春市机械工业学校",
+"date": "2026-09",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202609/t20260930_27424188.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 进阶",
+"price": 228000,
+"qty": 1,
+"buyer": "阿拉善盟中等职业学校",
+"date": "2026-10",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202610/t20261015_27496180.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU",
+"price": 228580,
+"qty": 1,
+"buyer": "赤峰大学",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261127_27772832.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 进阶",
+"price": 234000,
+"qty": 1,
+"buyer": "河南应用技术职业学院",
+"date": "2026-06",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/cjgg/202606/t20260612_26740205.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 旗舰-S",
+"price": 236000,
+"qty": 2,
+"buyer": "上海大学",
+"date": "2025-07",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202507/t20250722_25016665.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU-U2 进阶",
+"price": 240350,
+"qty": 1,
+"buyer": "长治市职业高级中学",
+"date": "2026-06",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202606/t20260608_26708484.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 旗舰 B1",
+"price": 241000,
+"qty": 5,
+"buyer": "上海大学",
+"date": "2025-09",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202509/t20250925_25413516.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 标准（警用项目）",
+"price": 257500,
+"qty": 1,
+"buyer": "台州市公安局",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261121_27730536.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 旗舰 C",
+"price": 268000,
+"qty": 1,
+"buyer": "浙江科技大学",
+"date": "2025-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202508/t20250814_25163848.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 标准",
+"price": 278000,
+"qty": 1,
+"buyer": "中南民族大学",
+"date": "2025-11",
+"url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202511/t20251118_25714565.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 旗舰",
+"price": 280000,
+"qty": 1,
+"buyer": "楚雄师范学院",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/cjgg/202608/t20260813_27127744.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU U8-ZL 旗舰 F",
+"price": 281000,
+"qty": 2,
+"buyer": "深圳理工大学",
+"date": "2026",
+"url": "https://suat-sz.edu.cn/info/1071/4739.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU",
+"price": 284500,
+"qty": 1,
+"buyer": "山西大学",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260806_27080901.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU-1",
+"price": 295000,
+"qty": 1,
+"buyer": "湖南第一师范学院",
+"date": "2026-11",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/430000/0202/20261106/0043b700354dcef9472a941df1b983d2495a.html",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU",
+"price": 299000,
+"qty": 2,
+"buyer": "深圳河套学院",
+"date": "2026-08",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/440000/0202/20260821/0044210dd1f51785499681926eb8814528f6.html",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "仿生人形机器人系统",
+"price": 345800,
+"qty": 1,
+"buyer": "东南大学",
+"date": "2025-08",
+"url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202508/t20250820_25200456.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "旗舰",
+"price": 350000,
+"qty": 2,
+"buyer": "同济大学",
+"date": "2025-01",
+"url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202501/t20250102_24009059.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU-U6",
+"price": 350000,
+"qty": 1,
+"buyer": "长春理工大学",
+"date": "2026-10",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/220000/0202/20261021/0022654e4d2e62094eeabbe8d5fa9c637ef8.html",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "未写明版本",
+"price": 400000,
+"qty": 1,
+"buyer": "上海体育大学",
+"date": "2025-07",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202507/t20250718_24993855.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "研创套件",
+"price": 419144,
+"qty": 1,
+"buyer": "青岛幼儿师范高等专科学校",
+"date": "2025-12",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202512/t20251219_25961914.htm",
+"kit": true,
+"bundle": true
+},
+{
+"ver": "未写明版本",
+"price": 440500,
+"qty": 1,
+"buyer": "东南大学",
+"date": "2025-01",
+"url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202501/t20250108_24034443.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 旗舰 C",
+"price": 1646000,
+"qty": 1,
+"buyer": "浙江大学",
+"date": "2025-10",
+"url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202510/t20251017_25524107.htm",
+"kit": false,
+"bundle": true
+},
+{
+"ver": "EDU-U2 训练平台",
+"price": 1900000,
+"qty": 3,
+"buyer": "哈尔滨职业技术大学",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260817_27147437.htm",
+"kit": true,
+"bundle": true
+},
+{
+"ver": "EDU 旗舰",
+"price": 2063000,
+"qty": 1,
+"buyer": "浙江理工大学",
+"date": "2025-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202511/t20251115_25705134.htm",
+"kit": false,
+"bundle": true
+}
+],
+"deal_mid": 231290,
+"deal_lo": 97900,
+"deal_hi": 440500,
+"units": 58,
+"models": [
+{
+"id": "gr00t-n1.5-3b",
+"name": "GR00T N1.5 3B",
+"org": "NVIDIA",
+"days": 13,
+"comm": false,
+"ran": "https://research.nvidia.com/labs/gear/gr00t-n1_5/"
+}
+]
+},
+{
+"id": "unitree-r1",
+"name": "R1",
+"maker": "宇树科技",
+"form": "biped",
+"emb": null,
+"list": "官网 4,900 美元起，R1 为 5,900 美元（不含税和运费）",
+"list_url": "https://www.unitree.com/R1",
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "基础版",
+"price": 56500,
+"qty": 2,
+"buyer": "镇雄县科学技术协会",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/cjgg/202611/t20261119_27719547.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 标准",
+"price": 78500,
+"qty": 1,
+"buyer": "漳州高新职业技术学校",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261105_27627891.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 智能",
+"price": 80900,
+"qty": 6,
+"buyer": "鄂尔多斯生态环境职业学院",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260810_27103608.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 专业 F",
+"price": 96000,
+"qty": 2,
+"buyer": "五邑大学",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261105_27626260.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 专业 C",
+"price": 129900,
+"qty": 2,
+"buyer": "长春市机械工业学校",
+"date": "2026-09",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202609/t20260930_27424188.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 智能",
+"price": 150000,
+"qty": 1,
+"buyer": "南宁职业技术大学",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/cjgg/202611/t20261109_27643632.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 专业 C，含运动控制系统",
+"price": 308000,
+"qty": 1,
+"buyer": "广东科学技术职业学院",
+"date": "2025-12",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202512/t20251217_25966838.htm",
+"kit": true,
+"bundle": true
+}
+],
+"deal_mid": 88450,
+"deal_lo": 56500,
+"deal_hi": 150000,
+"units": 15,
+"models": null
+},
+{
+"id": "unitree-h1",
+"name": "H1 / H1-2",
+"maker": "宇树科技",
+"form": "biped",
+"emb": [
+"unitree-h1"
+],
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "H1-2",
+"price": 646900,
+"qty": 1,
+"buyer": "复旦大学",
+"date": "2025-11",
+"url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202511/t20251121_25746244.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "H1-2",
+"price": 658000,
+"qty": 1,
+"buyer": "上海大学",
+"date": "2025-07",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202507/t20250722_25016665.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "H1-2 高配 U1",
+"price": 669000,
+"qty": 2,
+"buyer": "上海大学",
+"date": "2025-09",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202509/t20250925_25413516.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "H1-2",
+"price": 685000,
+"qty": 1,
+"buyer": "南京大学",
+"date": "2025-11",
+"url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202511/t20251107_25654208.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "H1-2",
+"price": 749500,
+"qty": 1,
+"buyer": "哈尔滨工业大学（深圳）",
+"date": "2025-06",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202506/t20250610_26501860.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "H1-2",
+"price": 795000,
+"qty": 2,
+"buyer": "北京邮电大学",
+"date": "2025-11",
+"url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202511/t20251107_25652284.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "H1-2",
+"price": 800000,
+"qty": 1,
+"buyer": "上海体育大学",
+"date": "2025-07",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202507/t20250718_24993855.htm",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": 685000,
+"deal_lo": 646900,
+"deal_hi": 800000,
+"units": 9,
+"models": []
+},
+{
+"id": "unitree-h2",
+"name": "H2",
+"maker": "宇树科技",
+"form": "biped",
+"emb": null,
+"list": "官网 2.99 万美元（不含税和运费），EDU 版询价",
+"list_url": "https://www.unitree.com/H2",
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "EDU",
+"price": 279000,
+"qty": 1,
+"buyer": "鄂尔多斯生态环境职业学院",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260810_27103608.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU",
+"price": 414500,
+"qty": 1,
+"buyer": "山西大学",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260806_27080901.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU",
+"price": 543800,
+"qty": 1,
+"buyer": "丽江师范学院",
+"date": "2026-06",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202606/t20260608_26707862.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU",
+"price": 550000,
+"qty": 1,
+"buyer": "青岛幼儿师范高等专科学校",
+"date": "2025-12",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202512/t20251219_25961301.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU",
+"price": 600000,
+"qty": 1,
+"buyer": "哈尔滨职业技术大学",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260817_27147437.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU-S",
+"price": 615000,
+"qty": 1,
+"buyer": "湖南第一师范学院",
+"date": "2026-11",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/430000/0202/20261106/0043b700354dcef9472a941df1b983d2495a.html",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": 546900,
+"deal_lo": 279000,
+"deal_hi": 615000,
+"units": 6,
+"models": null
+},
+{
+"id": "leju-kuavo",
+"name": "夸父 KUAVO",
+"maker": "乐聚",
+"form": "biped",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": "2025 年平均每台 30.81 万元，2024 年 41.39 万元",
+"avg_v": 308100,
+"avg_url": "https://pdf.dfcfw.com/pdf/H2_AN202605191822449150_1.pdf",
+"ship": "2025 年销售 577 台，2024 年 32 台",
+"ship_url": "https://pdf.dfcfw.com/pdf/H2_AN202605191822449150_1.pdf",
+"eol": false,
+"note": "同一系列的采购公告从 29.7 万元到 80.6 万元都有，媒体还统计到一笔 164.8 万元。签约前要问清包含哪些软件、培训和配套。",
+"deals": [
+{
+"ver": "KUA-C1.C",
+"price": 297380,
+"qty": 1,
+"buyer": "同济大学",
+"date": "2025-05",
+"url": "https://xxgk.tongji.edu.cn/index.php?classid=4577&newsid=19791&t=show",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "Kuavo 4 Pro",
+"price": 490000,
+"qty": 1,
+"buyer": "广州市技师学院",
+"date": "2026-06",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202606/t20260610_26722375.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "KUA-C1.C",
+"price": 805600,
+"qty": 1,
+"buyer": "南京大学",
+"date": "2025-11",
+"url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202511/t20251107_25654208.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "Kuavo 4 Pro（媒体统计）",
+"price": 1648000,
+"qty": 1,
+"buyer": "武汉软件工程职业学院",
+"date": "2026",
+"url": "https://www.tmtpost.com/8099369.html",
+"kit": false,
+"bundle": true
+}
+],
+"deal_mid": 490000,
+"deal_lo": 297380,
+"deal_hi": 805600,
+"units": 4,
+"models": [
+{
+"id": "wall-oss",
+"name": "WALL-OSS",
+"org": "自变量机器人（X Square Robot）",
+"days": 12,
+"comm": null,
+"ran": "https://arxiv.org/html/2601.18692"
+},
+{
+"id": "pi0.5",
+"name": "π0.5",
+"org": "Physical Intelligence",
+"days": 119,
+"comm": null,
+"ran": "https://arxiv.org/html/2601.18692"
+},
+{
+"id": "lingbot-vla-4b",
+"name": "LingBot-VLA 4B",
+"org": "蚂蚁灵波（Robbyant）",
+"days": 193,
+"comm": null,
+"ran": "https://arxiv.org/html/2601.18692"
+},
+{
+"id": "gr00t-n1.6-3b",
+"name": "GR00T N1.6 3B",
+"org": "NVIDIA",
+"days": null,
+"comm": null,
+"ran": "https://arxiv.org/html/2601.18692"
+}
+]
+},
+{
+"id": "agibot-x2",
+"name": "灵犀 X2",
+"maker": "智元",
+"form": "biped",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "青春版",
+"price": 99000,
+"qty": 2,
+"buyer": "柳州职业技术大学",
+"date": "2026-11",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/450000/0202/20261112/00457dd568385d8d4bdab194767bf5628867.html",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "未写明版本",
+"price": 165388,
+"qty": 1,
+"buyer": "浙江工商职业技术学院",
+"date": "2026-09",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/330000/0202/20260929/0033245ace3e565141f991ab049746acd741.html",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "旗舰版",
+"price": 180000,
+"qty": 1,
+"buyer": "成都市技师学院",
+"date": "2026-08",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/510000/0202/20260828/005110b7b2a7eddc4bdfac8bf30e0fdb48de.html",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "旗舰款",
+"price": 219500,
+"qty": 1,
+"buyer": "青岛健康科技职业学院",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261120_27729594.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU",
+"price": 253500,
+"qty": 1,
+"buyer": "青岛健康科技职业学院",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261120_27729594.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "旗舰，含灵创平台",
+"price": 283333,
+"qty": 3,
+"buyer": "成都职业技术学院",
+"date": "2026-11",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/510000/0202/20261119/00513eed986ecfda495bbb2f5246bb980eff.html",
+"kit": true,
+"bundle": true
+}
+],
+"deal_mid": 180000,
+"deal_lo": 99000,
+"deal_hi": 253500,
+"units": 9,
+"models": null
+},
+{
+"id": "agibot-a2",
+"name": "远征 A2 / A3",
+"maker": "智元",
+"form": "biped",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "A3 Ultra EDU",
+"price": 429500,
+"qty": 1,
+"buyer": "青岛健康科技职业学院",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261120_27729594.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "A2 旗舰",
+"price": 480000,
+"qty": 1,
+"buyer": "成都市技师学院",
+"date": "2026-08",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/510000/0202/20260828/005110b7b2a7eddc4bdfac8bf30e0fdb48de.html",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "A2 旗舰",
+"price": 520000,
+"qty": 1,
+"buyer": "广西壮族自治区文化和旅游厅",
+"date": "2026-04",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202604/t20260429_26482165.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "A2 旗舰，含灵心平台",
+"price": 530000,
+"qty": 1,
+"buyer": "成都职业技术学院",
+"date": "2026-11",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/510000/0202/20261119/00513eed986ecfda495bbb2f5246bb980eff.html",
+"kit": true,
+"bundle": true
+},
+{
+"ver": "A2 旗舰，含数采平台",
+"price": 550000,
+"qty": 2,
+"buyer": "成都职业技术学院",
+"date": "2026-11",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/510000/0202/20261119/00513eed986ecfda495bbb2f5246bb980eff.html",
+"kit": true,
+"bundle": true
+}
+],
+"deal_mid": 480000,
+"deal_lo": 429500,
+"deal_hi": 520000,
+"units": 6,
+"models": null
+},
+{
+"id": "tiangong",
+"name": "天工（TK2201 / 3.0）",
+"maker": "优必选 / 北京人形",
+"form": "biped",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "TK2201（含机械臂）",
+"price": 299900,
+"qty": 1,
+"buyer": "广州大学",
+"date": "2026-05",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202605/t20260525_26626144.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "TK2201 无界",
+"price": 414750,
+"qty": 1,
+"buyer": "台州职业技术学院",
+"date": "2026-08",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/330000/0202/20260818/00336c8c5d3722f843139cebb623d4e1fb07.html",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "天工 3.0，含灵巧手",
+"price": 618000,
+"qty": 1,
+"buyer": "连云港职业技术学院",
+"date": "2026-11",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/320000/0202/20261118/003274f91f233ee64f80874f4fd8e294df5b.html",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": 414750,
+"deal_lo": 299900,
+"deal_hi": 618000,
+"units": 3,
+"models": null
+},
+{
+"id": "ubtech-walker-s2",
+"name": "Walker S2 EDU",
+"maker": "优必选",
+"form": "biped",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "Walker S2 EDU",
+"price": 895000,
+"qty": 1,
+"buyer": "南京林业大学",
+"date": "2026-11",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/320000/0202/20261117/0032e3e601f6a437469bbd296604272c4a2d.html",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": null,
+"deal_lo": 895000,
+"deal_hi": 895000,
+"units": 1,
+"models": null
+},
+{
+"id": "booster-t2",
+"name": "BOOSTER T2",
+"maker": "加速进化",
+"form": "biped",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "教育版",
+"price": 181350,
+"qty": 1,
+"buyer": "眉山职业技术学院",
+"date": "2026-11",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/510000/0202/20261102/0051fc50b52eb33e4adfbeeb58f09605023b.html",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": null,
+"deal_lo": 181350,
+"deal_hi": 181350,
+"units": 1,
+"models": null
+},
+{
+"id": "noetix-e1",
+"name": "E1",
+"maker": "松延动力",
+"form": "biped",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "E1 EDU",
+"price": 164890,
+"qty": 1,
+"buyer": "长治市职业高级中学",
+"date": "2026-06",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202606/t20260608_26708484.htm",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": null,
+"deal_lo": 164890,
+"deal_hi": 164890,
+"units": 1,
+"models": null
+},
+{
+"id": "noetix-bumi",
+"name": "Bumi",
+"maker": "松延动力",
+"form": "biped",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "教育版",
+"price": 39900,
+"qty": 1,
+"buyer": "长治学院",
+"date": "2026-12",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/140000/0202/20261203/00148a609b0fa23cda2601a23ce9c1c109dc.html",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": null,
+"deal_lo": 39900,
+"deal_hi": 39900,
+"units": 1,
+"models": null
+},
+{
+"id": "fourier-gr",
+"name": "GR-2",
+"maker": "傅利叶",
+"form": "biped",
+"emb": [
+"fourier-gr"
+],
+"list": "只卖给企业和机构，官网未标价",
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [],
+"deal_mid": null,
+"deal_lo": null,
+"deal_hi": null,
+"units": 0,
+"models": [
+{
+"id": "gr00t-n1.7",
+"name": "Isaac GR00T N1.7",
+"org": "NVIDIA",
+"days": 13,
+"comm": true
+},
+{
+"id": "gr00t-n1.5-3b",
+"name": "GR00T N1.5 3B",
+"org": "NVIDIA",
+"days": 13,
+"comm": false
+}
+]
+},
+{
+"id": "fourier-n1",
+"name": "N1",
+"maker": "傅利叶",
+"form": "biped",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "N1",
+"price": 299800,
+"qty": 1,
+"buyer": "广州大学",
+"date": "2026-05",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202605/t20260525_26626144.htm",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": null,
+"deal_lo": 299800,
+"deal_hi": 299800,
+"units": 1,
+"models": null
+},
+{
+"id": "agibot-genie-g1",
+"name": "精灵 G1",
+"maker": "智元",
+"form": "wheeled",
+"emb": [
+"agibot-genie-g1"
+],
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "精灵 G1",
+"price": 305441,
+"qty": 1,
+"buyer": "浙江工商职业技术学院",
+"date": "2026-09",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/330000/0202/20260929/0033245ace3e565141f991ab049746acd741.html",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": null,
+"deal_lo": 305441,
+"deal_hi": 305441,
+"units": 1,
+"models": [
+{
+"id": "wall-oss",
+"name": "WALL-OSS",
+"org": "自变量机器人（X Square Robot）",
+"days": 12,
+"comm": null,
+"ran": "https://arxiv.org/html/2601.18692"
+},
+{
+"id": "x-vla",
+"name": "X-VLA",
+"org": "清华大学 AIR（2toINF）",
+"days": 13,
+"comm": true
+},
+{
+"id": "genie-envisioner",
+"name": "Genie Envisioner（GE-Act）",
+"org": "智元机器人（AgiBot）",
+"days": 102,
+"comm": null
+},
+{
+"id": "pi0",
+"name": "π0 (pi-zero)",
+"org": "Physical Intelligence",
+"days": 119,
+"comm": null,
+"ran": "https://arxiv.org/pdf/2503.06669"
+},
+{
+"id": "pi0.5",
+"name": "π0.5",
+"org": "Physical Intelligence",
+"days": 119,
+"comm": null,
+"ran": "https://arxiv.org/html/2601.18692"
+},
+{
+"id": "lingbot-vla-4b",
+"name": "LingBot-VLA 4B",
+"org": "蚂蚁灵波（Robbyant）",
+"days": 193,
+"comm": null
+},
+{
+"id": "go-1",
+"name": "GO-1 (Genie Operator-1)",
+"org": "智元机器人 (AgiBot)",
+"days": 206,
+"comm": false
+},
+{
+"id": "rdt-1b",
+"name": "RDT-1B",
+"org": "清华大学 TSAIL（thu-ml）",
+"days": 334,
+"comm": true,
+"ran": "https://arxiv.org/pdf/2503.06669"
+},
+{
+"id": "eo-1",
+"name": "EO-1",
+"org": "IPEC-COMMUNITY（上海人工智能实验室 系）",
+"days": 453,
+"comm": true
+},
+{
+"id": "gr00t-n1.6-3b",
+"name": "GR00T N1.6 3B",
+"org": "NVIDIA",
+"days": null,
+"comm": null,
+"ran": "https://arxiv.org/html/2601.18692"
+}
+]
+},
+{
+"id": "agibot-g2",
+"name": "精灵 G2",
+"maker": "智元",
+"form": "wheeled",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "精灵 G2",
+"price": 504680,
+"qty": 1,
+"buyer": "浙江工商职业技术学院",
+"date": "2026-09",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/330000/0202/20260929/0033245ace3e565141f991ab049746acd741.html",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "精灵 G2",
+"price": 633600,
+"qty": 1,
+"buyer": "柳州职业技术大学",
+"date": "2026-11",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/450000/0202/20261112/00457dd568385d8d4bdab194767bf5628867.html",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "精灵 G2，含数采平台",
+"price": 780000,
+"qty": 1,
+"buyer": "成都职业技术学院",
+"date": "2026-11",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/510000/0202/20261119/00513eed986ecfda495bbb2f5246bb980eff.html",
+"kit": true,
+"bundle": true
+}
+],
+"deal_mid": null,
+"deal_lo": 504680,
+"deal_hi": 633600,
+"units": 3,
+"models": null
+},
+{
+"id": "unitree-g1d",
+"name": "G1-D",
+"maker": "宇树科技",
+"form": "wheeled",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "旗舰 A",
+"price": 99800,
+"qty": 1,
+"buyer": "广州大学",
+"date": "2026-05",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202605/t20260525_26626144.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "G1-D",
+"price": 229000,
+"qty": 2,
+"buyer": "温州技师学院",
+"date": "2026-10",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/330000/0202/20261015/003309bbcbd9cea54f67921dbb2bea9e2597.html",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "旗舰 E",
+"price": 300000,
+"qty": 1,
+"buyer": "五邑大学",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261105_27626260.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "旗舰",
+"price": 310000,
+"qty": 2,
+"buyer": "鄂尔多斯生态环境职业学院",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260810_27103608.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "旗舰 E",
+"price": 738000,
+"qty": 1,
+"buyer": "浙江科技大学",
+"date": "2026-06",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202606/t20260623_26792700.htm",
+"kit": false,
+"bundle": true
+}
+],
+"deal_mid": 264500,
+"deal_lo": 99800,
+"deal_hi": 310000,
+"units": 7,
+"models": null
+},
+{
+"id": "galaxea-r1pro",
+"name": "R1 Pro",
+"maker": "星海图",
+"form": "wheeled",
+"emb": [
+"galaxea-r1pro"
+],
+"list": "官网未标价",
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [],
+"deal_mid": null,
+"deal_lo": null,
+"deal_hi": null,
+"units": 0,
+"models": [
+{
+"id": "wall-oss",
+"name": "WALL-OSS",
+"org": "自变量机器人（X Square Robot）",
+"days": 12,
+"comm": null,
+"ran": "https://arxiv.org/html/2601.18692"
+},
+{
+"id": "lingbot-vla-2.0",
+"name": "LingBot-VLA 2.0",
+"org": "蚂蚁灵波科技 (Ant Group)",
+"days": 40,
+"comm": true
+},
+{
+"id": "pi0.5",
+"name": "π0.5",
+"org": "Physical Intelligence",
+"days": 119,
+"comm": null,
+"ran": "https://arxiv.org/html/2601.18692"
+},
+{
+"id": "galaxea-g0.5",
+"name": "Galaxea G0.5",
+"org": "星海图（Galaxea）",
+"days": 130,
+"comm": false
+},
+{
+"id": "lingbot-vla-4b",
+"name": "LingBot-VLA 4B",
+"org": "蚂蚁灵波（Robbyant）",
+"days": 193,
+"comm": null
+},
+{
+"id": "gr00t-n1.6-3b",
+"name": "GR00T N1.6 3B",
+"org": "NVIDIA",
+"days": null,
+"comm": null,
+"ran": "https://arxiv.org/html/2601.18692"
+}
+]
+},
+{
+"id": "galaxea-r1lite",
+"name": "R1 Lite",
+"maker": "星海图",
+"form": "wheeled",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "R1 Lite 一体机",
+"price": 402000,
+"qty": 1,
+"buyer": "温州技师学院",
+"date": "2026-10",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/330000/0202/20261015/003309bbcbd9cea54f67921dbb2bea9e2597.html",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": null,
+"deal_lo": 402000,
+"deal_hi": 402000,
+"units": 1,
+"models": null
+},
+{
+"id": "cobot-magic",
+"name": "Cobot Magic（ALOHA 双臂）",
+"maker": "松灵",
+"form": "wheeled",
+"emb": [
+"aloha-2"
+],
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "Cobot Magic",
+"price": 249500,
+"qty": 2,
+"buyer": "上海大学",
+"date": "2024-08",
+"url": "http://www.dav01.com/bid/2024/08/b892978.html",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": null,
+"deal_lo": 249500,
+"deal_hi": 249500,
+"units": 2,
+"models": [
+{
+"id": "internvla-a1.5",
+"name": "InternVLA-A1.5",
+"org": "上海人工智能实验室 InternRobotics",
+"days": 6,
+"comm": false
+},
+{
+"id": "wall-oss",
+"name": "WALL-OSS",
+"org": "自变量机器人（X Square Robot）",
+"days": 12,
+"comm": null,
+"ran": "https://arxiv.org/html/2601.18692"
+},
+{
+"id": "lingbot-vla-2.0",
+"name": "LingBot-VLA 2.0",
+"org": "蚂蚁灵波科技 (Ant Group)",
+"days": 40,
+"comm": true
+},
+{
+"id": "genie-envisioner",
+"name": "Genie Envisioner（GE-Act）",
+"org": "智元机器人（AgiBot）",
+"days": 102,
+"comm": null
+},
+{
+"id": "pi0",
+"name": "π0 (pi-zero)",
+"org": "Physical Intelligence",
+"days": 119,
+"comm": null
+},
+{
+"id": "pi0.5",
+"name": "π0.5",
+"org": "Physical Intelligence",
+"days": 119,
+"comm": null
+},
+{
+"id": "lingbot-vla-4b",
+"name": "LingBot-VLA 4B",
+"org": "蚂蚁灵波（Robbyant）",
+"days": 193,
+"comm": null,
+"ran": "https://arxiv.org/html/2601.18692"
+},
+{
+"id": "go-1",
+"name": "GO-1 (Genie Operator-1)",
+"org": "智元机器人 (AgiBot)",
+"days": 206,
+"comm": false
+},
+{
+"id": "vla-adapter",
+"name": "VLA-Adapter",
+"org": "OpenHelix 团队",
+"days": 277,
+"comm": null
+},
+{
+"id": "llava-vla",
+"name": "LLaVA-VLA",
+"org": "OpenHelix 团队",
+"days": 284,
+"comm": true
+},
+{
+"id": "rdt-1b",
+"name": "RDT-1B",
+"org": "清华大学 TSAIL（thu-ml）",
+"days": 334,
+"comm": true
+},
+{
+"id": "dexvla",
+"name": "DexVLA",
+"org": "美的 AI 研究院 等（DexVLA 团队）",
+"days": 615,
+"comm": false
+},
+{
+"id": "hpt",
+"name": "HPT（Heterogeneous Pre-trained Transformers）",
+"org": "MIT（Lirui Wang, Kaiming He 等）",
+"days": 745,
+"comm": null
+},
+{
+"id": "octo",
+"name": "Octo",
+"org": "UC Berkeley RAIL 等",
+"days": 873,
+"comm": true
+},
+{
+"id": "gr00t-n1.6-3b",
+"name": "GR00T N1.6 3B",
+"org": "NVIDIA",
+"days": null,
+"comm": null,
+"ran": "https://arxiv.org/html/2601.18692"
+}
+]
+},
+{
+"id": "dos-w1",
+"name": "DOS-W1 双臂",
+"maker": "原力灵机",
+"form": "arm",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": "RoboChallenge 新题库和大模型测试用的双臂机器人。",
+"deals": [],
+"deal_mid": null,
+"deal_lo": null,
+"deal_hi": null,
+"units": 0,
+"models": null
+},
+{
+"id": "agilex-piper",
+"name": "PiPER",
+"maker": "松灵",
+"form": "arm",
+"emb": [
+"agilex-piper"
+],
+"list": "官网 1,999 美元",
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "套装",
+"price": 14800,
+"qty": 8,
+"buyer": "青岛健康科技职业学院",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261120_27729594.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "标准版",
+"price": 18000,
+"qty": 2,
+"buyer": "五邑大学",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261105_27626260.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "视觉分拣套件",
+"price": 27900,
+"qty": 1,
+"buyer": "漳州高新职业技术学校",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261105_27627891.htm",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": 18000,
+"deal_lo": 14800,
+"deal_hi": 27900,
+"units": 11,
+"models": [
+{
+"id": "llava-vla",
+"name": "LLaVA-VLA",
+"org": "OpenHelix 团队",
+"days": 284,
+"comm": true
+},
+{
+"id": "univla",
+"name": "UniVLA",
+"org": "OpenDriveLab（香港大学 等）",
+"days": 397,
+"comm": true
+},
+{
+"id": "dexvla",
+"name": "DexVLA",
+"org": "美的 AI 研究院 等（DexVLA 团队）",
+"days": 615,
+"comm": false
+}
+]
+},
+{
+"id": "so-101",
+"name": "SO-101",
+"maker": "LeRobot 开源",
+"form": "arm",
+"emb": [
+"so-101"
+],
+"list": "自己买零件组装，从动臂约 122 美元，主从一对约 230 美元",
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [],
+"deal_mid": null,
+"deal_lo": null,
+"deal_hi": null,
+"units": 0,
+"models": [
+{
+"id": "smolvla",
+"name": "SmolVLA",
+"org": "Hugging Face (LeRobot)",
+"days": 0,
+"comm": null
+},
+{
+"id": "gr00t-n1.7",
+"name": "Isaac GR00T N1.7",
+"org": "NVIDIA",
+"days": 13,
+"comm": true
+},
+{
+"id": "galaxea-g0.5",
+"name": "Galaxea G0.5",
+"org": "星海图（Galaxea）",
+"days": 130,
+"comm": false
+},
+{
+"id": "vla-0",
+"name": "VLA-0",
+"org": "NVIDIA Research",
+"days": 303,
+"comm": false
+},
+{
+"id": "rynnvla-001",
+"name": "RynnVLA-001",
+"org": "阿里巴巴达摩院",
+"days": 332,
+"comm": null
+},
+{
+"id": "eo-1",
+"name": "EO-1",
+"org": "IPEC-COMMUNITY（上海人工智能实验室 系）",
+"days": 453,
+"comm": true
+}
+]
+},
+{
+"id": "arx-x5",
+"name": "ARX X5",
+"maker": "方舟无限",
+"form": "arm",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [],
+"deal_mid": null,
+"deal_lo": null,
+"deal_hi": null,
+"units": 0,
+"models": null
+},
+{
+"id": "ur5",
+"name": "UR5 / UR5e",
+"maker": "优傲",
+"form": "arm",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "UR5E（医疗科研项目）",
+"price": 539000,
+"qty": 1,
+"buyer": "长春理工大学中山研究院",
+"date": "2022-07",
+"url": "https://www.zsjypt.cn/artical/55/220196",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": null,
+"deal_lo": 539000,
+"deal_hi": 539000,
+"units": 1,
+"models": null
+},
+{
+"id": "franka-fr3",
+"name": "FR3",
+"maker": "Franka",
+"form": "arm",
+"emb": [
+"franka-fr3"
+],
+"list": "官网未标价",
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "FR3-R",
+"price": 99300,
+"qty": 1,
+"buyer": "华中科技大学",
+"date": "2023-05",
+"url": "http://cgzx.hust.edu.cn/jgfscg/22646.chtml",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": null,
+"deal_lo": 99300,
+"deal_hi": 99300,
+"units": 1,
+"models": [
+{
+"id": "internvla-m1",
+"name": "InternVLA-M1",
+"org": "上海人工智能实验室 InternRobotics",
+"days": 73,
+"comm": false
+},
+{
+"id": "galaxea-g0.5",
+"name": "Galaxea G0.5",
+"org": "星海图（Galaxea）",
+"days": 130,
+"comm": false
+},
+{
+"id": "being-h0",
+"name": "Being-H0",
+"org": "BeingBeyond（北京）",
+"days": 231,
+"comm": true
+},
+{
+"id": "rdt2-vq",
+"name": "RDT2-VQ",
+"org": "清华大学 TSAIL（thu-ml）",
+"days": 317,
+"comm": true
+}
+]
+},
+{
+"id": "franka-panda",
+"name": "Panda",
+"maker": "Franka",
+"form": "arm",
+"emb": [
+"franka-panda"
+],
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": true,
+"note": "已停产，由 FR3 接替。",
+"deals": [],
+"deal_mid": null,
+"deal_lo": null,
+"deal_hi": null,
+"units": 0,
+"models": [
+{
+"id": "gr00t-n1.7",
+"name": "Isaac GR00T N1.7",
+"org": "NVIDIA",
+"days": 13,
+"comm": true
+},
+{
+"id": "x-vla",
+"name": "X-VLA",
+"org": "清华大学 AIR（2toINF）",
+"days": 13,
+"comm": true
+},
+{
+"id": "vjepa2-ac",
+"name": "V-JEPA 2-AC",
+"org": "Meta FAIR",
+"days": 53,
+"comm": null
+},
+{
+"id": "internvla-m1",
+"name": "InternVLA-M1",
+"org": "上海人工智能实验室 InternRobotics",
+"days": 73,
+"comm": false
+},
+{
+"id": "genie-envisioner",
+"name": "Genie Envisioner（GE-Act）",
+"org": "智元机器人（AgiBot）",
+"days": 102,
+"comm": null
+},
+{
+"id": "pi0",
+"name": "π0 (pi-zero)",
+"org": "Physical Intelligence",
+"days": 119,
+"comm": null
+},
+{
+"id": "pi0.5",
+"name": "π0.5",
+"org": "Physical Intelligence",
+"days": 119,
+"comm": null
+},
+{
+"id": "galaxea-g0.5",
+"name": "Galaxea G0.5",
+"org": "星海图（Galaxea）",
+"days": 130,
+"comm": false
+},
+{
+"id": "lingbot-vla-4b",
+"name": "LingBot-VLA 4B",
+"org": "蚂蚁灵波（Robbyant）",
+"days": 193,
+"comm": null
+},
+{
+"id": "go-1",
+"name": "GO-1 (Genie Operator-1)",
+"org": "智元机器人 (AgiBot)",
+"days": 206,
+"comm": false
+},
+{
+"id": "molmoact",
+"name": "MolmoAct",
+"org": "Allen Institute for AI（Ai2）",
+"days": 224,
+"comm": true
+},
+{
+"id": "llava-vla",
+"name": "LLaVA-VLA",
+"org": "OpenHelix 团队",
+"days": 284,
+"comm": true
+},
+{
+"id": "cogact",
+"name": "CogACT",
+"org": "Microsoft Research",
+"days": 417,
+"comm": true
+},
+{
+"id": "eo-1",
+"name": "EO-1",
+"org": "IPEC-COMMUNITY（上海人工智能实验室 系）",
+"days": 453,
+"comm": true
+},
+{
+"id": "spatialvla",
+"name": "SpatialVLA",
+"org": "上海人工智能实验室 等",
+"days": 546,
+"comm": true
+},
+{
+"id": "dexvla",
+"name": "DexVLA",
+"org": "美的 AI 研究院 等（DexVLA 团队）",
+"days": 615,
+"comm": false
+},
+{
+"id": "openvla",
+"name": "OpenVLA",
+"org": "Stanford / UC Berkeley / TRI 等（OpenVLA 团队）",
+"days": 638,
+"comm": null
+},
+{
+"id": "lapa",
+"name": "LAPA",
+"org": "KAIST / 华盛顿大学 等（Latent Action Pretraining）",
+"days": 698,
+"comm": true
+},
+{
+"id": "hpt",
+"name": "HPT（Heterogeneous Pre-trained Transformers）",
+"org": "MIT（Lirui Wang, Kaiming He 等）",
+"days": 745,
+"comm": null
+},
+{
+"id": "octo",
+"name": "Octo",
+"org": "UC Berkeley RAIL 等",
+"days": 873,
+"comm": true
+},
+{
+"id": "gr-1",
+"name": "GR-1",
+"org": "字节跳动 Research",
+"days": 973,
+"comm": null
+}
+]
+},
+{
+"id": "widowx-250s",
+"name": "WidowX 250 S",
+"maker": "Trossen",
+"form": "arm",
+"emb": [
+"widowx-250s"
+],
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": true,
+"note": "已停产。",
+"deals": [],
+"deal_mid": null,
+"deal_lo": null,
+"deal_hi": null,
+"units": 0,
+"models": [
+{
+"id": "internvla-a1.5",
+"name": "InternVLA-A1.5",
+"org": "上海人工智能实验室 InternRobotics",
+"days": 6,
+"comm": false
+},
+{
+"id": "gr00t-n1.7",
+"name": "Isaac GR00T N1.7",
+"org": "NVIDIA",
+"days": 13,
+"comm": true
+},
+{
+"id": "x-vla",
+"name": "X-VLA",
+"org": "清华大学 AIR（2toINF）",
+"days": 13,
+"comm": true
+},
+{
+"id": "internvla-m1",
+"name": "InternVLA-M1",
+"org": "上海人工智能实验室 InternRobotics",
+"days": 73,
+"comm": false
+},
+{
+"id": "robovlms",
+"name": "RoboVLMs（KosMos P.H.）",
+"org": "清华大学 / 字节跳动 Research / 中科院自动化所 等",
+"days": 251,
+"comm": true
+},
+{
+"id": "magma",
+"name": "Magma-8B",
+"org": "Microsoft Research",
+"days": 293,
+"comm": true
+},
+{
+"id": "nora",
+"name": "NORA",
+"org": "Declare Lab（新加坡科技设计大学）",
+"days": 346,
+"comm": null
+},
+{
+"id": "univla",
+"name": "UniVLA",
+"org": "OpenDriveLab（香港大学 等）",
+"days": 397,
+"comm": true
+},
+{
+"id": "cogact",
+"name": "CogACT",
+"org": "Microsoft Research",
+"days": 417,
+"comm": true
+},
+{
+"id": "eo-1",
+"name": "EO-1",
+"org": "IPEC-COMMUNITY（上海人工智能实验室 系）",
+"days": 453,
+"comm": true
+},
+{
+"id": "spatialvla",
+"name": "SpatialVLA",
+"org": "上海人工智能实验室 等",
+"days": 546,
+"comm": true
+},
+{
+"id": "openvla",
+"name": "OpenVLA",
+"org": "Stanford / UC Berkeley / TRI 等（OpenVLA 团队）",
+"days": 638,
+"comm": null
+},
+{
+"id": "lapa",
+"name": "LAPA",
+"org": "KAIST / 华盛顿大学 等（Latent Action Pretraining）",
+"days": 698,
+"comm": true
+},
+{
+"id": "octo",
+"name": "Octo",
+"org": "UC Berkeley RAIL 等",
+"days": 873,
+"comm": true
+}
+]
+},
+{
+"id": "realman-rm65",
+"name": "RM65",
+"maker": "睿尔曼",
+"form": "arm",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "RM65-6F",
+"price": 79800,
+"qty": 1,
+"buyer": "北京航空航天大学",
+"date": "2023-09",
+"url": "https://zbcg.buaa.edu.cn/info/1048/47269.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "RM65-B，含五指灵巧手和电源",
+"price": 249900,
+"qty": 2,
+"buyer": "广州大学",
+"date": "2026-05",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202605/t20260525_26626144.htm",
+"kit": true,
+"bundle": true
+}
+],
+"deal_mid": null,
+"deal_lo": 79800,
+"deal_hi": 79800,
+"units": 3,
+"models": null
+},
+{
+"id": "dobot-cr",
+"name": "CR / Nova 系列",
+"maker": "越疆",
+"form": "arm",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "Nova 5",
+"price": 35800,
+"qty": 4,
+"buyer": "青岛健康科技职业学院",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261120_27729594.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "CR10（拟成交公告，没写品牌）",
+"price": 135000,
+"qty": 1,
+"buyer": "深圳大学",
+"date": "2024-09",
+"url": "https://bidding.szu.edu.cn/info/1023/31190.htm",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": null,
+"deal_lo": 35800,
+"deal_hi": 135000,
+"units": 5,
+"models": null
+},
+{
+"id": "unitree-go2",
+"name": "Go2",
+"maker": "宇树科技",
+"form": "dog",
+"emb": null,
+"list": "官网 1,600 / 2,800 / 4,500 美元三档（不含税和运费），EDU 版询价",
+"list_url": "https://www.unitree.com/go2",
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "AIR",
+"price": 13500,
+"qty": 4,
+"buyer": "镇雄县科学技术协会",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/cjgg/202611/t20261119_27719547.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "Pro",
+"price": 24980,
+"qty": 3,
+"buyer": "宜昌市科技高中",
+"date": "2025-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202511/t20251128_25804862.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "Pro",
+"price": 26000,
+"qty": 1,
+"buyer": "四川省成都市石室中学",
+"date": "2025-09",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202509/t20250901_25266247.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 标准",
+"price": 35000,
+"qty": 5,
+"buyer": "鄂尔多斯生态环境职业学院",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260810_27103608.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 标准",
+"price": 38500,
+"qty": 1,
+"buyer": "漳州高新职业技术学校",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261105_27627891.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "ent-U6（气体检测）",
+"price": 45999,
+"qty": 1,
+"buyer": "鄂尔多斯生态环境职业学院",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260810_27103608.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU",
+"price": 48800,
+"qty": 2,
+"buyer": "丽江师范学院",
+"date": "2026-06",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202606/t20260608_26707862.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 智能",
+"price": 50000,
+"qty": 3,
+"buyer": "楚雄师范学院",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/cjgg/202608/t20260813_27127744.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU-U2",
+"price": 50000,
+"qty": 1,
+"buyer": "五邑大学",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261105_27626260.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 智能",
+"price": 58900,
+"qty": 8,
+"buyer": "哈尔滨工程大学",
+"date": "2025-06",
+"url": "https://www.ccgp.gov.cn/cggg/zygg/cjgg/202506/t20250620_24817889.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 激光智能",
+"price": 70500,
+"qty": 1,
+"buyer": "楚雄师范学院",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/cjgg/202608/t20260813_27127744.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 旗舰 U1",
+"price": 77000,
+"qty": 2,
+"buyer": "上海大学",
+"date": "2025-09",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202509/t20250925_25413516.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 标准",
+"price": 79500,
+"qty": 1,
+"buyer": "青岛健康科技职业学院",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261120_27729594.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU 旗舰",
+"price": 81000,
+"qty": 1,
+"buyer": "楚雄师范学院",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/cjgg/202608/t20260813_27127744.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "EDU-U4",
+"price": 82000,
+"qty": 1,
+"buyer": "长春理工大学",
+"date": "2026-10",
+"url": "https://www.ggzy.gov.cn/information/deal/html/b/220000/0202/20261021/0022654e4d2e62094eeabbe8d5fa9c637ef8.html",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "ent-U5",
+"price": 110000,
+"qty": 1,
+"buyer": "鄂尔多斯生态环境职业学院",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260810_27103608.htm",
+"kit": false,
+"bundle": true
+},
+{
+"ver": "研创套件",
+"price": 374430,
+"qty": 1,
+"buyer": "青岛幼儿师范高等专科学校",
+"date": "2025-12",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202512/t20251219_25961914.htm",
+"kit": true,
+"bundle": true
+},
+{
+"ver": "EDU-U2 电力巡检训练平台",
+"price": 2700000,
+"qty": 1,
+"buyer": "哈尔滨职业技术大学",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260817_27147437.htm",
+"kit": true,
+"bundle": true
+}
+],
+"deal_mid": 50000,
+"deal_lo": 13500,
+"deal_hi": 82000,
+"units": 38,
+"models": null
+},
+{
+"id": "unitree-go2w",
+"name": "Go2-W（轮足）",
+"maker": "宇树科技",
+"form": "dog",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "智能版",
+"price": 69900,
+"qty": 2,
+"buyer": "长春市机械工业学校",
+"date": "2026-09",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202609/t20260930_27424188.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "智能版",
+"price": 79500,
+"qty": 1,
+"buyer": "青岛健康科技职业学院",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261120_27729594.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "定制版",
+"price": 90000,
+"qty": 1,
+"buyer": "上海大学",
+"date": "2025-07",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202507/t20250722_25016665.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "旗舰 U1",
+"price": 94000,
+"qty": 2,
+"buyer": "上海大学",
+"date": "2025-09",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202509/t20250925_25413516.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "U2",
+"price": 100000,
+"qty": 2,
+"buyer": "北京邮电大学",
+"date": "2025-11",
+"url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202511/t20251107_25652284.htm",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": 90000,
+"deal_lo": 69900,
+"deal_hi": 100000,
+"units": 8,
+"models": null
+},
+{
+"id": "unitree-b2",
+"name": "B2 / B2-W",
+"maker": "宇树科技",
+"form": "dog",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "B2-SLAM 激光雷达版",
+"price": 329000,
+"qty": 1,
+"buyer": "鄂尔多斯生态环境职业学院",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260810_27103608.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "B2-SLAM",
+"price": 349500,
+"qty": 1,
+"buyer": "山西大学",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260806_27080901.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "B2 旗舰-S",
+"price": 350000,
+"qty": 1,
+"buyer": "上海大学",
+"date": "2025-07",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202507/t20250722_25016665.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "B2 旗舰 U1",
+"price": 364000,
+"qty": 1,
+"buyer": "上海大学",
+"date": "2025-09",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202509/t20250925_25413516.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "B2-W 定制",
+"price": 430000,
+"qty": 1,
+"buyer": "上海大学",
+"date": "2025-07",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202507/t20250722_25016665.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "B2-W-SLAM",
+"price": 448500,
+"qty": 1,
+"buyer": "山西大学",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260806_27080901.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "B2-W-U1",
+"price": 451000,
+"qty": 1,
+"buyer": "上海大学",
+"date": "2025-09",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202509/t20250925_25413516.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "B2",
+"price": 530000,
+"qty": 1,
+"buyer": "浙江科技大学",
+"date": "2026-06",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202606/t20260623_26792700.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "B2 / B2-W 消防搜救开发平台",
+"price": 800000,
+"qty": 1,
+"buyer": "哈尔滨职业技术大学",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260817_27147437.htm",
+"kit": true,
+"bundle": true
+}
+],
+"deal_mid": 397000,
+"deal_lo": 329000,
+"deal_hi": 530000,
+"units": 9,
+"models": null
+},
+{
+"id": "unitree-a2",
+"name": "A2 / A2-W",
+"maker": "宇树科技",
+"form": "dog",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": null,
+"avg_v": null,
+"avg_url": null,
+"ship": null,
+"ship_url": null,
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "A2 标准",
+"price": 129900,
+"qty": 2,
+"buyer": "长春市机械工业学校",
+"date": "2026-09",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202609/t20260930_27424188.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "A2-W 标准",
+"price": 176000,
+"qty": 1,
+"buyer": "阿拉善盟中等职业学校",
+"date": "2026-10",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202610/t20261015_27496180.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "A2-W Pro",
+"price": 205000,
+"qty": 1,
+"buyer": "鄂尔多斯生态环境职业学院",
+"date": "2026-08",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260810_27103608.htm",
+"kit": false,
+"bundle": false
+},
+{
+"ver": "A2W-DZ01（警用）",
+"price": 451000,
+"qty": 1,
+"buyer": "台州市公安局",
+"date": "2026-11",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261121_27730536.htm",
+"kit": false,
+"bundle": true
+}
+],
+"deal_mid": 176000,
+"deal_lo": 129900,
+"deal_hi": 205000,
+"units": 5,
+"models": null
+},
+{
+"id": "deep-x30",
+"name": "绝影 X 系列",
+"maker": "云深处",
+"form": "dog",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": "2025 年平均每台 28.75 万元，2024 年 26.28 万元",
+"avg_v": 287500,
+"avg_url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202605/002190_20260518_G44F.pdf",
+"ship": "2025 年销售 681 台，2024 年 266 台",
+"ship_url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202605/002190_20260518_G44F.pdf",
+"eol": false,
+"note": null,
+"deals": [],
+"deal_mid": null,
+"deal_lo": null,
+"deal_hi": null,
+"units": 0,
+"models": null
+},
+{
+"id": "deep-m20",
+"name": "山猫 M 系列（轮足）",
+"maker": "云深处",
+"form": "dog",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": "2025 年平均每台 19.76 万元",
+"avg_v": 197600,
+"avg_url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202605/002190_20260518_G44F.pdf",
+"ship": "2025 年销售 377 台",
+"ship_url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202605/002190_20260518_G44F.pdf",
+"eol": false,
+"note": null,
+"deals": [],
+"deal_mid": null,
+"deal_lo": null,
+"deal_hi": null,
+"units": 0,
+"models": null
+},
+{
+"id": "deep-lite3",
+"name": "绝影 Lite 系列",
+"maker": "云深处",
+"form": "dog",
+"emb": null,
+"list": null,
+"list_url": null,
+"avg": "2025 年平均每台 2.77 万元，2024 年 2.93 万元",
+"avg_v": 27700,
+"avg_url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202605/002190_20260518_G44F.pdf",
+"ship": "2025 年销售 1,850 台，2024 年 630 台",
+"ship_url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202605/002190_20260518_G44F.pdf",
+"eol": false,
+"note": null,
+"deals": [
+{
+"ver": "Lite3 激光版",
+"price": 88000,
+"qty": 2,
+"buyer": "宁波大学",
+"date": "2026-07",
+"url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202607/t20260703_26871794.htm",
+"kit": false,
+"bundle": false
+}
+],
+"deal_mid": null,
+"deal_lo": 88000,
+"deal_hi": 88000,
+"units": 2,
+"models": null
+}
+],
+"tasks": [
+{
+"id": "put_cup_on_coaster",
+"zh": "把杯子放到杯垫上",
+"kind": "摆放叠放",
+"bot": "arx-x5",
+"best": 100,
+"best_by": [
+"Atlas_generalist",
+"DM0_generalist",
+"Era0"
+],
+"mid": 80,
+"ge50": 18,
+"n": 22,
+"all": [
+0,
+0,
+20,
+40,
+50,
+50,
+60,
+70,
+70,
+80,
+80,
+80,
+90,
+90,
+90,
+100,
+100,
+100,
+100,
+100,
+100,
+100
+]
+},
+{
+"id": "stack_bowls",
+"zh": "把三只碗叠起来",
+"kind": "摆放叠放",
+"bot": "cobot-magic",
+"best": 100,
+"best_by": [
+"Atlas_generalist",
+"DM0",
+"GigaBrain-0.1"
+],
+"mid": 70,
+"ge50": 15,
+"n": 22,
+"all": [
+0,
+10,
+10,
+20,
+30,
+40,
+40,
+50,
+50,
+70,
+70,
+70,
+80,
+90,
+100,
+100,
+100,
+100,
+100,
+100,
+100,
+100
+]
+},
+{
+"id": "turn_on_faucet",
+"zh": "打开水龙头",
+"kind": "开关按压",
+"bot": "cobot-magic",
+"best": 100,
+"best_by": [
+"Lira_generalist",
+"Era0",
+"DM0"
+],
+"mid": 60,
+"ge50": 13,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+10,
+20,
+20,
+20,
+20,
+60,
+60,
+60,
+70,
+70,
+70,
+90,
+90,
+100,
+100,
+100,
+100,
+100
+]
+},
+{
+"id": "move_objects_into_box",
+"zh": "把桌上杂物收进盒子",
+"kind": "收纳装盒",
+"bot": "franka-panda",
+"best": 100,
+"best_by": [
+"DM0"
+],
+"mid": 50,
+"ge50": 12,
+"n": 22,
+"all": [
+0,
+0,
+10,
+20,
+20,
+20,
+20,
+20,
+30,
+40,
+50,
+50,
+50,
+50,
+50,
+60,
+60,
+70,
+70,
+80,
+90,
+100
+]
+},
+{
+"id": "place_shoes_on_rack",
+"zh": "把一双鞋放上鞋架",
+"kind": "摆放叠放",
+"bot": "arx-x5",
+"best": 100,
+"best_by": [
+"DM0",
+"DM0_generalist"
+],
+"mid": 50,
+"ge50": 14,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+30,
+40,
+50,
+50,
+50,
+60,
+60,
+70,
+70,
+70,
+80,
+80,
+90,
+90,
+100,
+100
+]
+},
+{
+"id": "hang_toothbrush_cup",
+"zh": "把牙刷杯挂上杯架",
+"kind": "精细活",
+"bot": "ur5",
+"best": 90,
+"best_by": [
+"DM0_generalist",
+"Era0"
+],
+"mid": 50,
+"ge50": 13,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+20,
+30,
+40,
+50,
+50,
+50,
+50,
+60,
+60,
+70,
+80,
+80,
+80,
+80,
+90,
+90
+]
+},
+{
+"id": "arrange_fruits_in_basket",
+"zh": "把四个水果放进篮子",
+"kind": "收纳装盒",
+"bot": "ur5",
+"best": 100,
+"best_by": [
+"DM0",
+"Era0"
+],
+"mid": 40,
+"ge50": 11,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+20,
+30,
+40,
+60,
+60,
+70,
+70,
+80,
+80,
+80,
+80,
+80,
+100,
+100
+]
+},
+{
+"id": "put_pen_into_pencil_case",
+"zh": "把笔放进笔袋",
+"kind": "收纳装盒",
+"bot": "cobot-magic",
+"best": 100,
+"best_by": [
+"GigaBrain-0.1"
+],
+"mid": 40,
+"ge50": 10,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+10,
+20,
+20,
+20,
+20,
+30,
+40,
+40,
+50,
+70,
+70,
+70,
+80,
+90,
+90,
+90,
+90,
+100
+]
+},
+{
+"id": "search_green_boxes",
+"zh": "从一堆积木里挑出绿色的",
+"kind": "分拣归类",
+"bot": "arx-x5",
+"best": 100,
+"best_by": [
+"Era0",
+"DM0",
+"DM0_generalist"
+],
+"mid": 40,
+"ge50": 11,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+10,
+10,
+20,
+30,
+30,
+30,
+40,
+50,
+70,
+70,
+80,
+80,
+80,
+90,
+90,
+100,
+100,
+100
+]
+},
+{
+"id": "stack_color_blocks",
+"zh": "把黄积木叠到橙积木上",
+"kind": "摆放叠放",
+"bot": "ur5",
+"best": 100,
+"best_by": [
+"DM0_generalist",
+"DM0",
+"GigaBrain-0.1"
+],
+"mid": 30,
+"ge50": 10,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+10,
+10,
+10,
+20,
+20,
+20,
+30,
+40,
+70,
+70,
+80,
+90,
+90,
+100,
+100,
+100,
+100,
+100
+]
+},
+{
+"id": "put_opener_in_drawer",
+"zh": "把开罐器收进抽屉",
+"kind": "收纳装盒",
+"bot": "cobot-magic",
+"best": 100,
+"best_by": [
+"Era0"
+],
+"mid": 20,
+"ge50": 7,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+20,
+20,
+20,
+30,
+40,
+50,
+60,
+70,
+70,
+80,
+80,
+100
+]
+},
+{
+"id": "turn_on_light_switch",
+"zh": "按开关开灯",
+"kind": "开关按压",
+"bot": "arx-x5",
+"best": 80,
+"best_by": [
+"VLO",
+"Spirit-v1.5",
+"DM0"
+],
+"mid": 20,
+"ge50": 8,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+10,
+10,
+10,
+10,
+20,
+20,
+20,
+30,
+40,
+40,
+50,
+50,
+60,
+70,
+70,
+80,
+80,
+80
+]
+},
+{
+"id": "open_the_drawer",
+"zh": "拉开抽屉",
+"kind": "开关按压",
+"bot": "arx-x5",
+"best": 100,
+"best_by": [
+"GigaBrain-0.1",
+"DM0"
+],
+"mid": 10,
+"ge50": 8,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+10,
+10,
+30,
+40,
+50,
+70,
+70,
+70,
+90,
+90,
+100,
+100
+]
+},
+{
+"id": "set_the_plates",
+"zh": "把三个盘子立上盘架",
+"kind": "摆放叠放",
+"bot": "ur5",
+"best": 100,
+"best_by": [
+"DM0",
+"Lira_generalist"
+],
+"mid": 10,
+"ge50": 9,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+40,
+40,
+50,
+50,
+60,
+60,
+80,
+80,
+90,
+100,
+100
+]
+},
+{
+"id": "pour_fries_into_plate",
+"zh": "开盒把薯条倒进盘子",
+"kind": "用工具",
+"bot": "cobot-magic",
+"best": 90,
+"best_by": [
+"Era0"
+],
+"mid": 10,
+"ge50": 3,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+10,
+10,
+10,
+30,
+30,
+30,
+40,
+40,
+50,
+50,
+90
+]
+},
+{
+"id": "sweep_the_rubbish",
+"zh": "用扫帚把碎屑扫进簸箕",
+"kind": "用工具",
+"bot": "cobot-magic",
+"best": 80,
+"best_by": [
+"Era0",
+"DM0"
+],
+"mid": 10,
+"ge50": 7,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+10,
+10,
+10,
+10,
+10,
+20,
+30,
+50,
+50,
+60,
+60,
+70,
+80,
+80
+]
+},
+{
+"id": "arrange_flowers",
+"zh": "把三枝花插进花瓶",
+"kind": "精细活",
+"bot": "arx-x5",
+"best": 70,
+"best_by": [
+"DM0"
+],
+"mid": 10,
+"ge50": 4,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+10,
+10,
+20,
+20,
+20,
+30,
+30,
+40,
+40,
+50,
+50,
+50,
+70
+]
+},
+{
+"id": "fold_dishcloth",
+"zh": "把抹布对折两次",
+"kind": "软的东西",
+"bot": "arx-x5",
+"best": 50,
+"best_by": [
+"ZR-0_generalist"
+],
+"mid": 10,
+"ge50": 1,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+10,
+10,
+10,
+20,
+20,
+20,
+30,
+30,
+30,
+30,
+40,
+50
+]
+},
+{
+"id": "scan_QR_code",
+"zh": "拿扫码枪扫药盒",
+"kind": "用工具",
+"bot": "cobot-magic",
+"best": 100,
+"best_by": [
+"Era0"
+],
+"mid": 0,
+"ge50": 2,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+10,
+20,
+20,
+30,
+30,
+50,
+100
+]
+},
+{
+"id": "clean_dining_table",
+"zh": "收拾餐桌，废物和餐具分开",
+"kind": "分拣归类",
+"bot": "cobot-magic",
+"best": 100,
+"best_by": [
+"Era0"
+],
+"mid": 0,
+"ge50": 1,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+10,
+20,
+30,
+30,
+30,
+40,
+100
+]
+},
+{
+"id": "press_three_buttons",
+"zh": "按顺序按三个按钮",
+"kind": "开关按压",
+"bot": "franka-panda",
+"best": 100,
+"best_by": [
+"wall-oss-v0.1"
+],
+"mid": 0,
+"ge50": 4,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+20,
+40,
+90,
+90,
+90,
+100
+]
+},
+{
+"id": "water_potted_plant",
+"zh": "拿水壶浇花",
+"kind": "用工具",
+"bot": "arx-x5",
+"best": 90,
+"best_by": [
+"Era0"
+],
+"mid": 0,
+"ge50": 3,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+60,
+80,
+90
+]
+},
+{
+"id": "plug_in_network_cable",
+"zh": "把网线插进主机",
+"kind": "精细活",
+"bot": "cobot-magic",
+"best": 80,
+"best_by": [
+"DM0"
+],
+"mid": 0,
+"ge50": 2,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+20,
+20,
+20,
+30,
+70,
+80
+]
+},
+{
+"id": "arrange_paper_cups",
+"zh": "把纸杯叠好放上架",
+"kind": "摆放叠放",
+"bot": "arx-x5",
+"best": 80,
+"best_by": [
+"Atlas_generalist",
+"GigaBrain-0.1"
+],
+"mid": 0,
+"ge50": 3,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+10,
+10,
+30,
+30,
+70,
+80,
+80
+]
+},
+{
+"id": "wipe_the_table",
+"zh": "抽纸巾把桌子擦干净",
+"kind": "软的东西",
+"bot": "arx-x5",
+"best": 60,
+"best_by": [
+"Era0"
+],
+"mid": 0,
+"ge50": 1,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+10,
+60
+]
+},
+{
+"id": "stick_tape_to_box",
+"zh": "撕胶带贴到盒子上",
+"kind": "精细活",
+"bot": "cobot-magic",
+"best": 60,
+"best_by": [
+"GigaBrain-0.1"
+],
+"mid": 0,
+"ge50": 1,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+10,
+10,
+20,
+20,
+30,
+40,
+60
+]
+},
+{
+"id": "sort_electronic_products",
+"zh": "四件电子产品分类放好",
+"kind": "分拣归类",
+"bot": "arx-x5",
+"best": 50,
+"best_by": [
+"pi0.5",
+"Lira_generalist"
+],
+"mid": 0,
+"ge50": 2,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+10,
+20,
+30,
+40,
+40,
+40,
+50,
+50
+]
+},
+{
+"id": "shred_scrap_paper",
+"zh": "把纸送进碎纸机",
+"kind": "软的东西",
+"bot": "ur5",
+"best": 40,
+"best_by": [
+"Era0"
+],
+"mid": 0,
+"ge50": 0,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+20,
+20,
+20,
+30,
+30,
+30,
+40
+]
+},
+{
+"id": "make_vegetarian_sandwich",
+"zh": "做一份素三明治",
+"kind": "精细活",
+"bot": "cobot-magic",
+"best": 20,
+"best_by": [
+"Era0"
+],
+"mid": 0,
+"ge50": 0,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+20
+]
+},
+{
+"id": "sort_books",
+"zh": "三本书归到对应书区",
+"kind": "分拣归类",
+"bot": "ur5",
+"best": 20,
+"best_by": [
+"DM0"
+],
+"mid": 0,
+"ge50": 0,
+"n": 22,
+"all": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10,
+10,
+20
+]
+}
+],
+"teams": [
+{
+"name": "Era0",
+"org": "Robotera",
+"sr": 64.3
+},
+{
+"name": "DM0",
+"org": "Dexmal",
+"sr": 62.0
+},
+{
+"name": "GigaBrain-0.1",
+"org": "lyf",
+"sr": 51.7
+},
+{
+"name": "Spirit-v1.5",
+"org": "Spirit AI",
+"sr": 51.0
+},
+{
+"name": "Lira_generalist",
+"org": "Atlas",
+"sr": 45.0
+},
+{
+"name": "pi0.5",
+"org": "rc_baseline",
+"sr": 42.7
+},
+{
+"name": "Atlas_generalist",
+"org": "Atlas",
+"sr": 39.7
+},
+{
+"name": "DM0_generalist",
+"org": "Dexmal",
+"sr": 37.3
+},
+{
+"name": "wall-oss-v0.1",
+"org": "Pushi Zhang",
+"sr": 35.3
+},
+{
+"name": "pi0",
+"org": "rc_baseline",
+"sr": 28.3
+},
+{
+"name": "VLO",
+"org": "Sicheng Xie",
+"sr": 25.7
+},
+{
+"name": "X-VLA",
+"org": "Chongyang Xu",
+"sr": 21.3
+},
+{
+"name": "pi05_generalist",
+"org": "wyf",
+"sr": 17.7
+},
+{
+"name": "RDT-1B",
+"org": "zsz",
+"sr": 15.0
+},
+{
+"name": "GR00T",
+"org": "Sicheng Xie",
+"sr": 14.3
+},
+{
+"name": "GR00T-MULTI",
+"org": "Sicheng Xie",
+"sr": 13.3
+},
+{
+"name": "ZR-0_generalist",
+"org": "Atlas",
+"sr": 12.7
+},
+{
+"name": "cogact",
+"org": "hsk",
+"sr": 11.7
+},
+{
+"name": "VLA_test_0204",
+"org": "Xiangyue Wu",
+"sr": 9.0
+},
+{
+"name": "pi0_generalist",
+"org": "wyf",
+"sr": 9.0
+},
+{
+"name": "VLA_test_0119",
+"org": "Xiangyue Wu",
+"sr": 5.0
+},
+{
+"name": "openvla-oft",
+"org": "gkf",
+"sr": 5.0
+}
+],
+"v2": [
+{
+"name": "VLA-DM0.5",
+"sr": 40.7,
+"n": 30,
+"d": "2026-09-16"
+},
+{
+"name": "ambase",
+"sr": 33.0,
+"n": 29,
+"d": "2026-11-12"
+},
+{
+"name": "Baseline Model",
+"sr": 14.3,
+"n": 30,
+"d": "2026-04-15"
+},
+{
+"name": "W0",
+"sr": 12.0,
+"n": 29,
+"d": "2026-05-15"
+},
+{
+"name": "EgoVLA",
+"sr": 3.3,
+"n": 29,
+"d": "2026-11-10"
+}
+],
+"zero": [
+{
+"name": "gpt-6.3-astra",
+"sr": 73.3,
+"one": 33.4,
+"done": 45.6,
+"min": 13.5,
+"tasks": {
+"按高矮推倒两个水瓶": 100,
+"把大积木放到盘子上": 100,
+"把穿蓝衣服的玩偶放进盒子": 100,
+"移动一根小棒让算式成立": 100,
+"一手扶纸一手写字": 40,
+"解开缠住的数据线": 0
+},
+"cid": "gpt-6.3-astra",
+"d": "2026-12-14"
+},
+{
+"name": "gpt-6.2-astra",
+"sr": 70.0,
+"one": 22.7,
+"done": 32.5,
+"min": 6.0,
+"tasks": {
+"按高矮推倒两个水瓶": 100,
+"把大积木放到盘子上": 100,
+"把穿蓝衣服的玩偶放进盒子": 100,
+"移动一根小棒让算式成立": 100,
+"一手扶纸一手写字": 20,
+"解开缠住的数据线": 0
+},
+"cid": "gpt-6.2-astra",
+"d": "2026-11-18"
+},
+{
+"name": "claude-fable-5-2",
+"sr": 66.7,
+"one": null,
+"done": null,
+"min": 15.2,
+"tasks": {
+"按高矮推倒两个水瓶": 80,
+"把大积木放到盘子上": 100,
+"把穿蓝衣服的玩偶放进盒子": 100,
+"移动一根小棒让算式成立": 100,
+"一手扶纸一手写字": 20,
+"解开缠住的数据线": 0
+},
+"cid": null,
+"d": "2026-11-19"
+},
+{
+"name": "gemini-4-neon",
+"sr": 63.3,
+"one": 26.7,
+"done": 42.1,
+"min": 24.9,
+"tasks": {
+"按高矮推倒两个水瓶": 100,
+"把大积木放到盘子上": 100,
+"把穿蓝衣服的玩偶放进盒子": 100,
+"移动一根小棒让算式成立": 40,
+"一手扶纸一手写字": 40,
+"解开缠住的数据线": 0
+},
+"cid": "gemini-4-neon",
+"d": "2026-11-19"
+},
+{
+"name": "gpt-6-astra",
+"sr": 63.3,
+"one": 44.8,
+"done": 70.8,
+"min": 10.3,
+"tasks": {
+"按高矮推倒两个水瓶": 100,
+"把大积木放到盘子上": 100,
+"把穿蓝衣服的玩偶放进盒子": 100,
+"移动一根小棒让算式成立": 80,
+"一手扶纸一手写字": 0,
+"解开缠住的数据线": 0
+},
+"cid": "gpt-6-astra",
+"d": "2026-11-12"
+},
+{
+"name": "gpt-6.1-sol",
+"sr": 60.0,
+"one": 11.2,
+"done": 18.7,
+"min": 12.2,
+"tasks": {
+"按高矮推倒两个水瓶": 80,
+"把大积木放到盘子上": 100,
+"把穿蓝衣服的玩偶放进盒子": 100,
+"移动一根小棒让算式成立": 80,
+"一手扶纸一手写字": 0,
+"解开缠住的数据线": 0
+},
+"cid": "gpt-6.1-sol",
+"d": "2026-11-13"
+},
+{
+"name": "gemini-4-argon",
+"sr": 56.7,
+"one": 16.8,
+"done": 29.7,
+"min": 11.2,
+"tasks": {
+"按高矮推倒两个水瓶": 80,
+"把大积木放到盘子上": 100,
+"把穿蓝衣服的玩偶放进盒子": 100,
+"移动一根小棒让算式成立": 60,
+"一手扶纸一手写字": 0,
+"解开缠住的数据线": 0
+},
+"cid": "gemini-4-argon",
+"d": "2026-11-13"
+},
+{
+"name": "claude-opus-5-5",
+"sr": 43.3,
+"one": 36.0,
+"done": 83.2,
+"min": 15.5,
+"tasks": {
+"按高矮推倒两个水瓶": 80,
+"把大积木放到盘子上": 100,
+"把穿蓝衣服的玩偶放进盒子": 40,
+"移动一根小棒让算式成立": 40,
+"一手扶纸一手写字": 0,
+"解开缠住的数据线": 0
+},
+"cid": "claude-opus-5.5",
+"d": "2026-11-13"
+},
+{
+"name": "qwen4-max",
+"sr": 30.0,
+"one": 9.5,
+"done": 31.7,
+"min": 38.1,
+"tasks": {
+"按高矮推倒两个水瓶": 60,
+"把大积木放到盘子上": 80,
+"把穿蓝衣服的玩偶放进盒子": 40,
+"移动一根小棒让算式成立": 0,
+"一手扶纸一手写字": 0,
+"解开缠住的数据线": 0
+},
+"cid": "qwen4-max",
+"d": "2026-11-19"
+},
+{
+"name": "kimi-k3.1-pro",
+"sr": 16.7,
+"one": null,
+"done": null,
+"min": 21.1,
+"tasks": {
+"按高矮推倒两个水瓶": 20,
+"把大积木放到盘子上": 80,
+"把穿蓝衣服的玩偶放进盒子": 0,
+"移动一根小棒让算式成立": 0,
+"一手扶纸一手写字": 0,
+"解开缠住的数据线": 0
+},
+"cid": null,
+"d": "2026-11-13"
+},
+{
+"name": "qwen3.8-max",
+"sr": 16.7,
+"one": 14.4,
+"done": 86.6,
+"min": 60.4,
+"tasks": {
+"按高矮推倒两个水瓶": 20,
+"把大积木放到盘子上": 80,
+"把穿蓝衣服的玩偶放进盒子": 0,
+"移动一根小棒让算式成立": 0,
+"一手扶纸一手写字": 0,
+"解开缠住的数据线": 0
+},
+"cid": "qwen3.8-max",
+"d": "2026-11-17"
+},
+{
+"name": "glm-5.4",
+"sr": 10.0,
+"one": 7.5,
+"done": 75.0,
+"min": 50.0,
+"tasks": {
+"按高矮推倒两个水瓶": 20,
+"把大积木放到盘子上": 40,
+"把穿蓝衣服的玩偶放进盒子": 0,
+"移动一根小棒让算式成立": 0,
+"一手扶纸一手写字": 0,
+"解开缠住的数据线": 0
+},
+"cid": "glm-5.4",
+"d": "2026-12-01"
+},
+{
+"name": "deepseek-v4.1-flash",
+"sr": 6.7,
+"one": 2.2,
+"done": 32.3,
+"min": 45.3,
+"tasks": {
+"按高矮推倒两个水瓶": 0,
+"把大积木放到盘子上": 40,
+"把穿蓝衣服的玩偶放进盒子": 0,
+"移动一根小棒让算式成立": 0,
+"一手扶纸一手写字": 0,
+"解开缠住的数据线": 0
+},
+"cid": "deepseek-v4.1-flash",
+"d": "2026-11-18"
+},
+{
+"name": "glm-5.3-flash",
+"sr": 0.0,
+"one": 0.3,
+"done": null,
+"min": 41.9,
+"tasks": {
+"按高矮推倒两个水瓶": 0,
+"把大积木放到盘子上": 0,
+"把穿蓝衣服的玩偶放进盒子": 0,
+"移动一根小棒让算式成立": 0,
+"一手扶纸一手写字": 0,
+"解开缠住的数据线": 0
+},
+"cid": "glm-5.3-flash",
+"d": "2026-11-16"
+}
+],
+"fx": 6.708389,
+"pairs": [
+{
+"title": "2026 年 1 月：四台机器人，同样 100 个任务",
+"by": "LingBot 团队（表中 LingBot 模型的开发方）自己测的，每台每个任务 15 次",
+"url": "https://arxiv.org/html/2601.18692",
+"models": [
+"WALL-OSS",
+"GR00T N1.6",
+"π0.5",
+"LingBot-VLA（带深度）"
+],
+"rows": [
+[
+"agibot-genie-g1",
+"智元 G1（轮式）",
+[
+2.99,
+5.23,
+7.77,
+11.98
+]
+],
+[
+"cobot-magic",
+"松灵 AgileX（轮式）",
+[
+2.26,
+3.26,
+17.2,
+18.93
+]
+],
+[
+"galaxea-r1pro",
+"星海图 R1 Pro（轮式）",
+[
+6.89,
+14.29,
+14.1,
+20.98
+]
+],
+[
+"leju-kuavo",
+"乐聚 KUAVO 4 Pro（双足）",
+[
+3.26,
+6.45,
+12.91,
+15.6
+]
+]
+]
+},
+{
+"title": "2026 年 7 月：两台机器人，换了新一代模型",
+"by": "LingBot 团队自己测的，没写每个任务测了几次",
+"url": "https://github.com/robbyant/lingbot-vla-v2",
+"models": [
+"GR00T N1.7",
+"π0.5",
+"LingBot-VLA 1.0",
+"LingBot-VLA 2.0"
+],
+"rows": [
+[
+"cobot-magic",
+"松灵 Cobot Magic",
+[
+17.8,
+32.2,
+30.0,
+34.4
+]
+],
+[
+"galaxea-r1pro",
+"星海图 R1 Pro",
+[
+5.6,
+8.9,
+15.6,
+15.6
+]
+]
+]
+}
+],
+"market": {
+"price": {
+"url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202603/002178_20260320_OE27.pdf",
+"name": "宇树科技上市申报文件",
+"years": [
+"2022",
+"2023",
+"2024",
+"2025 前三季度"
+],
+"dog": [
+3.86,
+3.83,
+3.23,
+2.72
+],
+"dog_n": [
+2403,
+3121,
+7136,
+17946
+],
+"bot": [
+null,
+59.34,
+26.07,
+16.76
+],
+"bot_n": [
+null,
+5,
+410,
+3551
+]
+},
+"ship": [
+{
+"who": "IDC",
+"v": "约 2.5 万台",
+"n": 25000,
+"url": "https://www.idc.com/?p=121156",
+"det": "只公布了总量"
+},
+{
+"who": "Counterpoint",
+"v": "超 2.2 万台",
+"n": 22000,
+"url": "https://news.qq.com/rain/a/20260820A06HTR00",
+"det": "智元约 9,700 台，宇树超 7,000 台"
+},
+{
+"who": "SAG",
+"v": "约 1.91 万台",
+"n": 19100,
+"url": "https://stock.10jqka.com.cn/20260812/c678891578.shtml",
+"det": "智元 8,400 台，宇树 5,900 台"
+}
+],
+"ship_dog": [
+{
+"who": "IDC",
+"v": "超 4.9 万台",
+"n": 49000,
+"url": "https://www.idc.com/?p=120909",
+"det": "只公布了总量"
+},
+{
+"who": "Counterpoint",
+"v": "约 3.5 万台",
+"n": 35000,
+"url": "https://finance.eastmoney.com/a/202610103891953071.html",
+"det": "宇树占 37%，智元酷拓占 16.3%"
+}
+],
+"buyers": {
+"url": "https://www.tmtpost.com/8099369.html",
+"by": "媒体统计：2025 年春节后至 2026 年 6 月，302 个采购了人形机器人的公开招采项目",
+"total": "18.38 亿元",
+"school_n": 205,
+"school_pct": 68,
+"soe_pct": 74
+}
+}
+}

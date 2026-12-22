@@ -1,0 +1,85 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/robots.css';
+import { DATA, TASKS, byId, wan, host } from '../../lib/robots';
+const KO = ['分拣归类', '收纳装盒', '摆放叠放', '开关按压', '用工具', '软的东西', '精细活'];
+const avg = (a: number[]) => Math.round(a.reduce((x, y) => x + y, 0) / a.length);
+const kinds = KO.map((k) => { const L = TASKS.filter((t) => t.kind === k); return { k, n: L.length, best: avg(L.map((t) => t.best)), mid: avg(L.map((t) => t.mid)) }; }).sort((a, b) => b.mid - a.mid);
+const bots = Object.fromEntries(['cobot-magic', 'arx-x5', 'ur5', 'franka-panda'].map((i) => [i, byId(i).name.replace(/（.*/, '')]));
+const seq = (v: number, max: number) => { const f = Math.min(1, v / max); const c = [[255, 244, 226], [201, 106, 0]]; return `rgb(${c[0].map((a, i) => Math.round(a + (c[1][i] - a) * f)).join(',')})`; };
+const zero = DATA.zero as any[]; const V2 = DATA.v2 as any[];
+const CL = JSON.stringify({ T: TASKS.map(({ all, ...t }) => t), bots });
+const cntOf = (id: string) => TASKS.filter((t) => t.bot === id).length;
+const parts = [['cobot-magic', '双臂'], ['arx-x5', '单臂，公开招标里没查到单独成交价'], ['ur5', '单臂，工业常用，成交那笔是医疗科研项目'], ['franka-panda', '单臂，已停产，接替它的是 FR3']];
+---
+<Base lang="zh-cn" title="桌面分拣整理 · 机器人评测 · Sinan Robo" desc="30 种桌面活，成绩最高的队伍和中间水平差多少，用哪台机器人、配哪个模型。" active="robots" path="/robots/desk" crumbs={[{ label: '机器人评测', href: '/robots' }, { label: '桌面分拣整理' }]}>
+<div class="rb">
+  <div class="rise" style="--i:0"><h1>您想让它在桌上干什么？</h1><p class="big">挑一种活，机械臂会照着真机成绩演 10 次。先看中间水平，再看成绩最高的那支。</p></div>
+  <div class="stage rise" style="--i:1">
+    <div class="l"><div class="kinds" role="group" aria-label="活的种类">{KO.map((k, i) => <button type="button" data-k={k} aria-pressed={i === 0 ? 'true' : 'false'}>{k}</button>)}</div><div class="jobs" id="jobs" role="group" aria-label="具体的活"></div></div>
+    <div class="r"><div class="who" role="group" aria-label="看哪支队伍"><button type="button" data-w="mid" aria-pressed="true">中间水平</button><button type="button" data-w="best" aria-pressed="false">成绩最高的队伍</button></div>
+      <svg class="sc" viewBox="0 0 460 268" aria-hidden="true"><rect x="0" y="222" width="460" height="46" rx="10" fill="#1B1F38"/><g id="goal"></g><g id="obj"></g><rect x="66" y="206" width="52" height="16" rx="6" fill="#6E56F5"/><path id="arm" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><circle id="el" r="6" fill="#6E56F5"/><path id="gr" fill="none" stroke="#F79009" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="ten" id="ten" aria-hidden="true">{Array.from({ length: 10 }, () => <i></i>)}<b id="cnt"></b></div><p class="say" id="say" aria-live="polite"></p></div>
+  </div>
+  <p class="srcl">动画是按成绩画的示意，不是实拍。成绩来自 <a href="https://robochallenge.ai/" target="_blank" rel="noopener">RoboChallenge</a> 第一版题库：同一套真机，每种活试 10 次；这里只算把 30 种全部跑完的 {TASKS[0].n} 支队伍，中间水平取排第 12 的那支。参赛队伍都用主办方给的示范数据专门练过，您换了桌子和物品，成绩会不一样。</p>
+
+  <div class="sec2"><h2>摆放和收纳有些底子，软东西和用工具还很难</h2><p class="big">每一行是一类活的平均成功率。两个点离得越远，越说明结果取决于是哪支队伍在调，光买机器人不够。</p>
+    <div class="key"><span><i class="dot mid"></i>中间水平</span><span><i class="dot"></i>每种活的最高成绩</span></div>
+    <div class="dumb">{kinds.map((k) => <><div class="nm">{k.k}</div><div class="t" data-tip={`<b>${k.k}</b><br>${k.n} 种活的平均<br>中间水平 ${k.mid}%，最高成绩 ${k.best}%`}><u style={`left:${k.mid * .92}%;width:${(k.best - k.mid) * .92}%`}></u><s class="m" style={`left:${k.mid * .92}%`}></s><s style={`left:${k.best * .92}%`}></s><em style={`left:${k.mid * .92}%`}>{k.mid}%</em><em style={`left:${k.best * .92}%`}>{k.best}%</em></div></>)}</div>
+    <details style="margin-top:16px"><summary style="cursor:pointer;font-size:14px;font-weight:600">30 种活逐项列出</summary><div class="tablewrap"><table class="live deal"><thead><tr><th>活</th><th>真机</th><th>中间水平</th><th>最高成绩</th><th>成功过半的队伍</th></tr></thead><tbody>{TASKS.map((t) => <tr><td>{t.zh}</td><td><a href={'/robots/' + t.bot}>{bots[t.bot]}</a></td><td class="num">{t.mid}%</td><td class="num">{t.best}%</td><td class="num">{t.ge50} / {t.n}</td></tr>)}</tbody></table></div></details>
+    <p class="srcl">题目换新、变难以后，成绩会掉下来。第二版 30 种新活里，跑完 29 种以上的队伍目前最高平均 {V2[0].sr}%（{V2[0].name}，{V2[0].d}）。</p></div>
+
+  <div class="sec2"><h2>机器人和模型要搭着选</h2><p class="big">同一批任务，换个模型，机器人的先后顺序就变了。数字是成功率，颜色越深越高。</p>
+    {DATA.pairs.map((p: any) => { const mx = Math.max(...p.rows.flatMap((r: any) => r[2])); return (<div style="margin-top:26px"><h3 style="font-size:15.5px">{p.title}</h3><div class="tablewrap"><table class="heat"><thead><tr><th></th>{p.models.map((m: string) => <th>{m}</th>)}</tr></thead><tbody>{p.rows.map((r: any) => <tr><td class="rw"><a href={'/robots/' + r[0]}>{r[1]}</a></td>{r[2].map((v: number, i: number) => <td><div class="c" style={`background:${seq(v, mx)};color:${v / mx > .82 ? '#fff' : '#1A1204'}`} data-tip={`<b>${v}%</b><br>${r[1]}<br>${p.models[i]}`}>{v.toFixed(1)}%</div></td>)}</tr>)}</tbody></table></div><p class="srcl">{p.by}。开发方测自家模型，请留意立场。<a href={p.url} target="_blank" rel="noopener">查看原文</a></p></div>); })}</div>
+
+  <div class="sec2"><h2>不训练，直接让大模型指挥行不行？</h2><p class="big">这组测试不给训练数据，让通用大模型看着画面直接指挥机械臂，一共 6 件小事。最右一列把失败的次数也摊了进去：平均干成一次，要花多少模型费。</p>
+    <div class="tablewrap"><table class="live deal"><thead><tr><th>模型</th><th style="min-width:200px">成功率</th><th>试一次用时</th><th>试一次模型费</th><th>干成一次模型费</th></tr></thead><tbody>{zero.map((z) => <tr><td><b style="font-weight:600">{z.name}</b></td><td><div style="display:flex;align-items:center;gap:10px"><div style={`height:12px;border-radius:0 4px 4px 0;background:#D97400;width:${z.sr * 1.7}px;min-width:2px`}></div><span class="num">{z.sr}%</span></div></td><td class="num">{z.min ? z.min + ' 分钟' : '—'}</td><td class="num">{z.one != null ? '¥' + z.one : '待核实'}</td><td class="num">{z.done != null ? <b>¥{z.done}</b> : z.sr === 0 ? '没有成功过' : '待核实'}</td></tr>)}</tbody></table></div>
+    <p class="srcl">成绩、用量和用时：<a href="https://robochallenge.ai/" target="_blank" rel="noopener">RoboChallenge Zero</a>（2026 年 11–12 月）。模型费由我们换算：每次平均用量 × <a href="https://compute.sinanlab.com" target="_blank" rel="noopener">Sinan Compute</a> 记录的 OpenRouter 标价，按 1 美元 = {DATA.fx.toFixed(2)} 元，没有计入缓存折扣。「解开缠住的数据线」目前没有一个模型做成。</p></div>
+
+  <div class="sec2"><h2>这些成绩是在哪几台机器人上测的</h2>
+    <div class="facts" style="max-width:860px">{parts.map(([id, s]) => { const r = byId(id); return <div style="grid-template-columns:190px 1fr"><dt><a href={'/robots/' + id} style="color:var(--ink);font-weight:600">{r.name.replace(/（.*/, '')}</a></dt><dd>30 种活里 {cntOf(id)} 种在它身上测。{s}{r.deals[0] && <span class="muted">。{r.deals[0].date.slice(0, 4)} 年成交 {wan(r.deals[0].price)}元一台（{r.deals[0].buyer}）</span>}</dd></div>; })}</div></div>
+
+  <div class="sec2 say3"><h2>签合同前，拿这三句话问厂家</h2>
+    <p><b>「把我的东西摆上，现场连做 10 次，成几次？」</b> 演示视频只会放成功的那次，上面 30 种活也说明高分和中间水平能差到 100 比 0。</p>
+    <p><b>「用的哪个模型，权重给不给我，上次更新是什么时候？」</b> 榜上排前面的队伍，页面都没有给出可以下载的模型。</p>
+    <p><b>「报价拆开：裸机多少，手多少，软件多少，培训多少？」</b> 同一系列能差几倍，差价往往不在机器人本身上，要看清单。</p></div>
+</div>
+</Base>
+<script type="application/json" id="dk" set:html={CL}></script>
+<script>
+  import { tip } from '../../lib/robots-ui';
+  import { PROPS } from '../../lib/desk-props';
+  tip();
+  const D = JSON.parse(document.getElementById('dk')!.textContent!), $ = (s: string) => document.getElementById(s)!;
+  const B = [92, 206], L1 = 122, L2 = 116, calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let kind = '分拣归类', job: any = null, who: 'mid' | 'best' = 'mid', run = 0;
+  const pose = (x: number, y: number, open = 1) => { const dx = x - B[0], dy = y - B[1], d = Math.min(Math.hypot(dx, dy), L1 + L2 - 1), t = Math.atan2(dy, dx), q = Math.acos((L1 * L1 + d * d - L2 * L2) / (2 * L1 * d)), ex = B[0] + L1 * Math.cos(t - q), ey = B[1] + L1 * Math.sin(t - q), w = 9 + open * 7;
+    $('arm').setAttribute('d', `M${B[0]} ${B[1]}L${ex} ${ey}L${x} ${y}`); $('el').setAttribute('cx', String(ex)); $('el').setAttribute('cy', String(ey)); $('gr').setAttribute('d', `M${x - w} ${y + 18}v-8q0-8 8-8h${2 * w - 16}q8 0 8 8v8`); };
+  const G = 372, S = 232, F = 222;
+  const put = (x: number, y: number, r = 0, o = 1) => { $('obj').setAttribute('transform', `translate(${x} ${y}) rotate(${r})`); $('obj').setAttribute('opacity', String(o)); };
+  const land = () => { const [x, y] = PROPS[job.id].at || [0, 0]; return [G + x, F + y]; };
+  const wait = (ms: number, f: (e: number) => void, id: number) => new Promise<void>((ok) => { const t0 = performance.now(); const st = (n: number) => { if (id !== run) return; const p = Math.max(0, Math.min(1, (n - t0) / ms)); f(p * p * (3 - 2 * p)); p < 1 ? requestAnimationFrame(st) : ok(); }; requestAnimationFrame(st); });
+  const lerp = (a: number[], b: number[], e: number) => [a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e];
+  const spread = (k: number) => { const a = Array(10).fill(false); for (let i = 0; i < k; i++) a[Math.floor((i + .5) * 10 / k)] = true; return a; };   // 成功次数均匀铺开，次数对、顺序是示意
+  const words = () => { const n = job.n, b = D.bots[job.bot]; return who === 'mid' ? `${n} 支队伍里排在中间的那支，10 次成 ${job.mid / 10} 次。成功过半的有 ${job.ge50} 支。真机是 <a href="/robots/${job.bot}">${b}</a>。` : `成绩最高的是 ${job.best_by.join('、')}，10 次成 ${job.best / 10} 次。真机是 <a href="/robots/${job.bot}">${b}</a>。`; };
+  async function play() {
+    const id = ++run, k = Math.round(job[who] / 10), plan = spread(k), cells = [...document.querySelectorAll('#ten i')] as HTMLElement[], pr = PROPS[job.id], press = !pr.o; let ok = 0;
+    $('say').innerHTML = words(); $('obj').innerHTML = pr.o || ''; $('goal').innerHTML = pr.g; const lit = (v: number) => document.getElementById('lit')?.setAttribute('opacity', String(v)); $('goal').setAttribute('transform', `translate(${G} ${F})`);
+    cells.forEach((c) => { c.className = ''; c.textContent = ''; }); $('cnt').textContent = '';
+    const mark = (i: number) => { cells[i].className = plan[i] ? 'ok' : 'no'; cells[i].textContent = plan[i] ? '✓' : '×'; if (plan[i]) ok++; $('cnt').textContent = `${ok} / ${i + 1}`; };
+    if (calm) { plan.forEach((_, i) => mark(i)); pose(S, 140); put(S, F); return; }
+    let cur = [S, 120]; const go = async (to: number[], ms: number, held = false, open = 1) => { const fr = cur; await wait(ms, (e) => { const [x, y] = lerp(fr, to, e); pose(x, y, open); if (held) put(x, y + 40); }, id); cur = to; };
+    for (let i = 0; i < 10; i++) {
+      if (id !== run) return; const [gx, gy] = land();
+      if (press) { put(0, 0, 0, 0); const miss = plan[i] ? 0 : (i % 2 ? 40 : -44); await go([G + miss, 120], 230); await go([G + miss, plan[i] ? 172 : 196], 170, false, 0); if (plan[i]) { $('btn')?.setAttribute('transform', pr.on!); lit(1); } mark(i); await go([G + miss, 120], 200, false, 0); await go([S + 40, 110], 260); $('btn')?.removeAttribute('transform'); lit(0); continue; }
+      put(S, F); lit(0); await go([S, F - 40], 190); await go([S, F - 40], 60, false, 0); await go([S, 112], 160, true, 0);
+      if (plan[i]) { await go([gx, 108], 260, true, 0); await go([gx, gy - 40], 170, true, 0); if (pr.rot) await wait(120, (e) => put(gx, gy, pr.rot! * e), id); lit(1); mark(i); await go([gx, 108], 150); await go([S, 112], 200); }
+      else { const mx = S + 60 + (i * 37 % 46); await go([mx, 108], 180, true, 0); const y0 = 148; mark(i); const fr = cur; await wait(300, (e) => { put(mx + e * 14, y0 + (F - y0) * e * e, e * 70, 1); pose(fr[0], fr[1] - e * 6, 1); }, id); await wait(150, (e) => put(mx + 14, F, 70, 1 - e), id); await go([S, 112], 170); }
+    }
+  }
+  function jobs() { const L = D.T.filter((t: any) => t.kind === kind); job = L[0]; $('jobs').innerHTML = L.map((t: any, i: number) => `<button type="button" data-j="${t.id}" aria-pressed="${i === 0}">${t.zh}<em>${t.mid}%</em></button>`).join(''); }
+  document.querySelector('.stage')!.addEventListener('click', (ev) => { const b = (ev.target as HTMLElement).closest('button') as HTMLButtonElement | null; if (!b) return; const { k, j, w } = b.dataset;
+    if (k) { kind = k; jobs(); } if (j) job = D.T.find((t: any) => t.id === j); if (w) who = w as any;
+    b.parentElement!.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); play(); });
+  jobs(); play();
+</script>
