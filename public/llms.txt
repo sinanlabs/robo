@@ -11,6 +11,8 @@
 - [机器人评测](https://robo.sinanlab.com/robots)：按场景看真机成绩、公开成交价和能配的模型（中文）
   - [桌面分拣整理](https://robo.sinanlab.com/robots/desk)
   - [科研教学](https://robo.sinanlab.com/robots/teach)
+  - [工厂巡检](https://robo.sinanlab.com/robots/patrol)
+  - [展厅接待](https://robo.sinanlab.com/robots/reception)
   - [市场行情](https://robo.sinanlab.com/robots/market)
 - [方法论](https://robo.sinanlab.com/methodology)
 

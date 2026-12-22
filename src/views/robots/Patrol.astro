@@ -1,0 +1,94 @@
+---
+import Base from '../../layouts/Base.astro';
+import BotArt from '../../components/BotArt.astro';
+import '../../styles/robots.css';
+import { DATA, byId, wan } from '../../lib/robots';
+const P = DATA.patrol; const G = P.gauge; const n0 = G.types.reduce((a: number, t: any) => a + t[2], 0);
+const price = (id: string) => { const r = byId(id); return r.deal_lo ? `成交 ${wan(r.deal_lo).replace(' 万', '')}–${wan(r.deal_hi)}` : `均价 ${wan(r.avg_v)}`; };
+const dogs = P.dogs.map((d: any) => ({ ...d, price: d.id === 'deep-lite3' ? `均价 ${wan(byId(d.id).avg_v)}` : price(d.id) }));
+const per = P.grid.yi / P.grid.n * 1e4; const police = byId('unitree-a2').deals.find((d: any) => d.buyer.includes('公安')); const std = byId('unitree-a2').deals.find((d: any) => d.ver === 'A2-W 标准'); const top = G.rows[0];
+// 270 度表盘：把量程百分比换成角度
+const pt = (v: number, r: number) => { const a = (-225 + v * 2.7) * Math.PI / 180; return [100 + r * Math.cos(a), 100 + r * Math.sin(a)].map((x) => x.toFixed(1)).join(' '); };
+const wedge = (c: number, e: number) => { const a = Math.max(0, c - e), b = Math.min(100, c + e); return `M100 100L${pt(a, 78)}A78 78 0 ${(b - a) * 2.7 > 180 ? 1 : 0} 1 ${pt(b, 78)}Z`; };
+const ticks = Array.from({ length: 11 }, (_, i) => i * 10); const T = P.tune;
+---
+<Base lang="zh-cn" title="工厂巡检 · 机器人评测 · Sinan Robo" desc="楼梯、淋雨、低温、防爆：哪台机器狗能进您的厂，模型读表能读对几成，一台多少钱。" active="robots" path="/robots/patrol" crumbs={[{ label: '机器人评测', href: '/robots' }, { label: '工厂巡检' }]}>
+<div class="rb">
+  <div class="rise" style="--i:0"><h1>您的厂里，哪台机器狗进得去？</h1><p class="big">点亮您现场有的情况。官网参数不够的会退下去，并写明差在哪里。</p></div>
+  <div class="plant rise" style="--i:1">
+    <div class="conds" role="group" aria-label="现场情况">{P.conds.map(([k, z]: any) => <button type="button" data-c={k} aria-pressed={k === 'stair' || k === 'rain' ? 'true' : 'false'}>{z}</button>)}</div>
+    <div class="scene">
+      <svg viewBox="0 0 1100 230" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <g fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M60 214V96q0-22 60-22t60 22v118M60 104q0 20 60 20t60-20M900 214V70q0-20 56-20t56 20v144M900 78q0 18 56 18t56-18"/><path d="M180 150h96v-86h300v60M576 100h150v-46h174" stroke-width="7" stroke-opacity=".16"/><path d="M800 214V120h70v94M812 136h46M812 150h46M812 164h30"/></g>
+        <g transform="translate(576 100)"><circle r="25" fill="#fff"/><path d="M-15 10a18 18 0 1 1 30 0" fill="none" stroke="#0F1222" stroke-width="3" stroke-linecap="round"/><path class="ndl" d="M0 3V-14" stroke="#F79009" stroke-width="4" stroke-linecap="round"/><circle r="3.5" fill="#0F1222"/></g>
+        <g class="fx" data-fx="stair"><path d="M330 214h34v-26h34v-26h34v-26h118" fill="none" stroke="#FFC26B" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M364 146l68-52h118" fill="none" stroke="#FFC26B" stroke-opacity=".5" stroke-width="3.5" stroke-linecap="round"/><path d="M550 136v78" stroke="#FFC26B" stroke-opacity=".5" stroke-width="5"/></g>
+        <g class="fx" data-fx="nav"><path class="dash" d="M20 220H1080" stroke="#8FE3C0" stroke-width="4" stroke-dasharray="3 15" stroke-linecap="round" fill="none"/></g>
+        <g class="fx" data-fx="charge"><rect x="672" y="156" width="52" height="58" rx="9" fill="#8FE3C0"/><path d="M702 164l-15 23h12l-4 19 16-25h-12z" fill="#0F1222"/></g>
+        <g class="fx rain" data-fx="rain" stroke="#A9C7FF" stroke-width="3" stroke-linecap="round" stroke-opacity=".75">{Array.from({ length: 44 }, (_, i) => <path d={`M${i * 25 + 12} ${-20 - (i * 53) % 90}l-7 22`} style={`animation-delay:${-(i * 37 % 100) / 90}s`}/>)}</g>
+        <g class="fx cold" data-fx="cold" fill="#fff">{Array.from({ length: 34 }, (_, i) => <circle cx={(i * 131) % 1100} cy={-10} r={2 + i % 3} style={`animation-delay:${-(i * 41 % 100) / 18}s`}/>)}</g>
+        <g class="fx gas" data-fx="ex"><path d="M880 190q30-34 62-12 20-32 54-12 40-8 40 26 22 26-14 28H884q-34-6-4-30z" fill="#F79009" fill-opacity=".38"/><g transform="translate(956 132)"><path d="M0-34L36 28H-36Z" fill="#F79009" stroke="#0F1222" stroke-width="4" stroke-linejoin="round"/><text y="20" text-anchor="middle" font-size="27" font-weight="700" fill="#0F1222">Ex</text></g></g>
+      </svg>
+      <div class="walker" style="--bb:#fff;--bl:#0F1222"><BotArt form="dog" size={92}/></div>
+    </div>
+    <div class="verd" aria-live="polite"><b id="vn"></b><span id="vt"></span></div>
+    <div class="pack">{dogs.map((d: any, i: number) => <a href={'/robots/' + d.id} data-i={i} style="--bb:#fff;--bl:#0F1222"><BotArt form={d.wheel ? 'dogw' : 'dog'} size={104}/><b>{d.name}</b><span class="pr">{d.price}</span><span class="st"></span></a>)}</div>
+  </div>
+  <p class="srcl">参数来自官网，是厂家在实验室测的：{[['宇树 B2', P.dogs[0].url], ['A2', P.dogs[1].url], ['Go2', P.dogs[5].url], ['云深处 X30', P.dogs[2].url], ['M20 系列', P.dogs[3].url], ['Lite3', P.dogs[6].url]].map(([t, h], i) => <>{i > 0 && '、'}<a href={h} target="_blank" rel="noopener">{t}</a></>)}。宇树的价格是公开招标里查到的单台成交区间，云深处是<a href={P.ys} target="_blank" rel="noopener">上市文件</a>里 2025 年整个系列的平均售价。</p>
+
+  <div class="sec2"><h2>走得到，不等于读得对</h2><p class="big">巡检的核心是看表。直接拿通用大模型读，指针表读得最准的那个，100 块也只读对 {Math.round(Math.max(...G.rows.map((r: any) => r[3])))} 块。换一种表，换一个模型，自己看。</p>
+    <div class="kinds2" id="gk" role="group" aria-label="表的种类">{G.types.map((t: any, i: number) => <button type="button" data-t={i} aria-pressed={i === 0 ? 'true' : 'false'}>{t[1]}</button>)}</div>
+    <div class="gwrap"><div class="gm" id="gm" role="group" aria-label="模型"></div>
+      <div class="gr"><div class="g10" id="g10" aria-hidden="true"></div><p id="gsay" class="gsay" aria-live="polite"></p></div></div>
+    <p class="srcl">成绩来自北京智源研究院的 <a href={G.url} target="_blank" rel="noopener">MeasureBench</a>（CVPR 2026），这里只取 {n0.toLocaleString('en-US')} 张真实照片的部分：指针表 {G.types[0][2]} 张、数字表 {G.types[1][2]} 张、刻度类 {G.types[2][2]} 张、组合表（复杂水表、带表卡尺等）{G.types[3][2]} 张。读数落在允许范围内才算对，小表盘是按成绩画的示意。榜上还没有 2026 年下半年的新模型。</p></div>
+
+  <div class="sec2"><h2>拿您厂里的表先练一遍，差别很大</h2><p class="big">西门子能源的工业现场照片，同一个能装在本地的小模型。橙色扇面是平均偏差，越窄读得越准。</p>
+    <div class="tune">{[[T.before, '直接用', '指针真实位置在中间，它平均会偏出这么多'], [T.after, `用 ${T.train} 张现场照片练过`, `在另外 ${T.test} 张没见过的照片上测`]].map(([e, h, s]: any) => <figure><svg viewBox="0 0 200 200" role="img" aria-label={`${h}，平均偏差是量程的 ${e}%`}><circle cx="100" cy="100" r="92" fill="#fff" stroke="#0F1222" stroke-width="4"/><path d={wedge(50, e)} fill="#F79009" fill-opacity=".78"/>{ticks.map((t) => <path d={`M${pt(t, 82)}L${pt(t, t % 50 ? 74 : 69)}`} stroke="#0F1222" stroke-width="3" stroke-linecap="round"/>)}<path d={`M100 100L${pt(50, 66)}`} stroke="#0F1222" stroke-width="5" stroke-linecap="round"/><circle cx="100" cy="100" r="7" fill="#0F1222"/></svg><figcaption><b>±{e.toFixed(1)}<small>% 量程</small></b><strong>{h}</strong><span>{s}</span></figcaption></figure>)}</div>
+    <p class="srcl">来源：<a href={T.url} target="_blank" rel="noopener">2026 年 8 月的论文</a>，模型是 {T.model}。测试照片只有 {T.test} 张，样本小，换个厂结果会不同。另一篇<a href={P.dyn.url} target="_blank" rel="noopener">论文</a>测的是指针正在动的表，GPT-5.4、Gemini 3 等几款全部没有达到它设的合格线。</p></div>
+
+  <div class="finds">
+    <div class="find"><div class="n">{top[2]}<small>%</small></div><div><h3>公开测试和厂家宣传，差得很远</h3><p>MeasureBench 上总成绩最高的模型是 {top[2]}%。有厂家<a href={P.ex.b.url} target="_blank" rel="noopener">宣传</a>自己的读表准确率超过 99%，谷歌自己测 Gemini Robotics-ER 1.6 是 <a href={P.er.url} target="_blank" rel="noopener">{P.er.v}%</a>。测的表不一样，没法直接比，所以验收要用您厂里的表。</p></div></div>
+    <div class="find"><div class="n">{per}<small>万</small></div><div><h3>国家电网给机器狗的预算，平均一台约 {per} 万元</h3><p>媒体报道的国网 2026 年规划：四足巡检机器狗 {P.grid.n.toLocaleString('en-US')} 台、{P.grid.yi} 亿元。这是<a href={P.grid.url} target="_blank" rel="noopener">预算</a>，不是成交价。国网<a href={P.grid.url2} target="_blank" rel="noopener">预计</a>一台设备一年省 50 万到 80 万元人工，2 到 3 年回本，这是它自己的估算，厂子小、点位少，算出来会长得多。</p></div></div>
+    <div class="find"><div class="n">{wan(police.price).replace(' 万', '')}<small>万</small></div><div><h3>警用版比学校买的贵一倍多</h3><p>{police.buyer}买宇树 A2-W 警用版，成交价 {wan(police.price)}元一台。{std.buyer}买的 A2-W 标准版是 {wan(std.price)}元。加装的设备和服务，公告没有拆开。<a href="/robots/unitree-a2" style="color:var(--robo-deep);font-weight:600">看每一笔 →</a></p></div></div>
+    <div class="find"><div class="n">3<small>米</small></div><div><h3>围栏外移三米，它就站住了</h3><p>某 220 千伏变电站，安全围栏往外挪了三米，挡住了预设路线，机器狗停在原地等人<a href={P.fence} target="_blank" rel="noopener">远程处理</a>。现场经常变的厂子，要先问清楚绕不过去时谁来管。</p></div></div>
+  </div>
+
+  <div class="sec2 say3"><h2>有易燃易爆气体，上面 7 台都不能直接进</h2>
+    <p>它们的官网都没有写防爆认证。防爆区要买专门的机型，今年公开宣布拿到认证的四足机器人有<a href={P.ex.a.url} target="_blank" rel="noopener">{P.ex.a.n}</a>（{P.ex.a.c}）和<a href={P.ex.b.url} target="_blank" rel="noopener">{P.ex.b.n}</a>（{P.ex.b.c}）。两条都是厂家发布的消息，签约前请核对证书原件，并确认等级和您的防爆区对得上。</p>
+    <p>价格上，一家防爆机器人企业的市场总监对<a href={P.exprice} target="_blank" rel="noopener">经济观察报</a>说，一年前普遍超过 150 万元，今年二季度起普遍低于 120 万元。</p></div>
+
+  <div class="sec2 say3"><h2>签合同前，拿这三句话问厂家</h2>
+    <p><b>「用我厂里的 50 块表现场读一遍，读对几块？」</b> 指针、数字、液位都要有，反光的、有灰的也放进去。</p>
+    <p><b>「路被挡住、网断了、没电了，它分别怎么办？」</b> 让它当场演示一次，看是自己绕开，还是停下来等人。</p>
+    <p><b>「读表的模型装在哪里，能不能用我的照片再练？」</b> 装在本地，照片不用出厂；能接着练，新换的表才跟得上。</p></div>
+</div>
+</Base>
+<script type="application/json" id="pj" set:html={JSON.stringify({ dogs: dogs.map((d: any) => ({ v: d.v, run: d.run })), conds: P.conds, G })}></script>
+<script>
+  const D = JSON.parse(document.getElementById('pj')!.textContent!), $ = (s: string) => document.getElementById(s)!, calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // —— 点亮现场情况，机器狗去留 ——
+  const btns = [...document.querySelectorAll<HTMLButtonElement>('.conds button')], cards = [...document.querySelectorAll<HTMLElement>('.pack a')];
+  function sift() {
+    const on = btns.filter((b) => b.ariaPressed === 'true').map((b) => b.dataset.c!); let ok = 0, unk = 0;
+    document.querySelectorAll<SVGElement>('.fx').forEach((g) => g.classList.toggle('on', on.includes(g.dataset.fx!)));
+    cards.forEach((c, i) => { const d = D.dogs[i], bad = on.filter((k) => d.v[k][0] === 'no'), q = on.filter((k) => d.v[k][0] === 'unk'); c.className = bad.length ? 'out' : q.length ? 'unk' : 'in'; if (!bad.length) q.length ? unk++ : ok++;
+      c.querySelector('.st')!.textContent = bad.length ? bad.map((k) => d.v[k][1]).join('；') : q.length ? '待核实：' + q.map((k) => d.v[k][1]).join('；') : on.length ? on.map((k) => d.v[k][1]).join('；') : d.run; });
+    $('vn').textContent = ok + ' 台'; $('vt').textContent = !on.length ? '还没点亮任何情况，下面写的是续航' : on.includes('ex') ? '能进。这 7 台的官网都没写防爆认证，要买专门的机型，下面有说明' : '官网参数够用' + (unk ? `，另有 ${unk} 台官网没写清楚，要问厂家` : '');
+  }
+  btns.forEach((b) => b.addEventListener('click', () => { b.ariaPressed = String(b.ariaPressed !== 'true'); sift(); })); sift();
+  // —— 读表 ——
+  let ty = 0, mo = 0, run = 0; const V = [62, 18, 81, 37, 94, 52, 9, 70, 28, 45];
+  const face = (v: number) => ty === 1 ? `<rect x="8" y="26" width="84" height="48" rx="10" class="f"/><text x="50" y="60" text-anchor="middle" class="dg">${(v * 1.7).toFixed(1)}</text>`
+    : ty === 2 ? `<rect x="36" y="8" width="28" height="84" rx="12" class="f"/><rect x="41" y="${86 - v * .72}" width="18" height="${v * .72}" rx="7" class="lq"/><path d="M68 18h12M68 34h8M68 50h12M68 66h8M68 82h12" class="tk"/>`
+    : `<circle cx="50" cy="50" r="42" class="f"/><path d="M24 74A36 36 0 1 1 76 74" class="tk"/>${ty === 3 ? `<rect x="30" y="60" width="40" height="17" rx="4" fill="#0F1222"/><text x="50" y="73" text-anchor="middle" class="sm">${String(1000 + v * 87).slice(-4)}</text>` : ''}<g class="nd" style="--a:${-135 + v * 2.7}deg"><path d="M50 50V20" class="np"/></g><circle cx="50" cy="50" r="5" class="hb1"/>`;
+  function bars() { const L = D.G.rows; $('gm').innerHTML = L.map((r: any, i: number) => `<button type="button" data-m="${i}" aria-pressed="${i === mo}"><span>${r[1]}</span><i><u style="width:${r[3 + ty]}%"></u></i><b>${r[3 + ty].toFixed(1)}%</b></button>`).join(''); }
+  async function read() {
+    const id = ++run, r = D.G.rows[mo], p = r[3 + ty], k = Math.round(p / 10), good = Array(10).fill(false); for (let i = 0; i < k; i++) good[Math.floor((i + .5) * 10 / k)] = true;
+    $('g10').innerHTML = V.map((v) => `<div><svg viewBox="0 0 100 100">${face(v)}</svg><em></em></div>`).join('');
+    $('gsay').innerHTML = `<b>${r[1]}</b> 读${D.G.types[ty][1]}，100 块里读对约 <b>${p < 1 ? (p ? '不到 1' : '0') : Math.round(p)}</b> 块`;
+    const c = [...$('g10').children] as HTMLElement[]; await new Promise((ok) => setTimeout(ok, 30)); c.forEach((x) => x.classList.add('go'));
+    for (let i = 0; i < 10; i++) { if (!calm) await new Promise((ok) => setTimeout(ok, i ? 110 : 620)); if (id !== run) return; c[i].classList.add(good[i] ? 'y' : 'n'); c[i].querySelector('em')!.textContent = good[i] ? '✓' : '×'; }
+  }
+  $('gk').addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest('button'); if (!b) return; ty = +b.dataset.t!; [...$('gk').children].forEach((x) => (x.ariaPressed = String(x === b))); bars(); read(); });
+  $('gm').addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest('button'); if (!b) return; mo = +b.dataset.m!; [...$('gm').children].forEach((x) => (x.ariaPressed = String(x === b))); read(); });
+  bars(); new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { o.disconnect(); read(); } }, { threshold: .2 }).observe($('g10').parentElement!);
+</script>

@@ -5,6 +5,7 @@ import '../../styles/robots.css';
 import { DATA, ROBOTS, TASKS, FORMS, byId, wan, live, clean } from '../../lib/robots';
 const scan = TASKS.find((t) => t.id === 'scan_QR_code'); const zeros = TASKS.filter((t) => t.mid === 0).length;
 const kv = byId('leju-kuavo'); const kd = clean(kv); const pd = byId('franka-panda'); const pp = byId('agilex-piper');
+const gm = DATA.patrol.gauge.rows; const hr = DATA.reception.halu.rows.filter((r: any) => r.cost != null) as any[]; const lo = [...hr].sort((a, b) => a.rate - b.rate)[0], dear = [...hr].sort((a, b) => b.cost - a.cost)[0];
 const nd = ROBOTS.reduce((a, r) => a + r.deals.length, 0);
 ---
 <Base lang="zh-cn" title="机器人评测 · Sinan Robo" desc="按要干的活选机器人：别人做到几成、配哪个模型、公开成交价多少。" active="robots" path="/robots" crumbs={[{ label: '机器人评测' }]}>
@@ -18,12 +19,21 @@ const nd = ROBOTS.reduce((a, r) => a + r.deals.length, 0);
     <a class="door teach rise" style="--i:2" href="/robots/teach"><h2>买来教学、<br>做科研</h2><p>拉一下预算，看这个价以内别的学校买到过什么。</p>
       <div class="crowd" style="--bb:#FFF3DF;--bl:#1A1204"><BotArt form="dog" size={104}/><BotArt form="arm" size={122}/><BotArt form="wheeled" size={140}/><BotArt form="biped" size={168}/></div>
       <span class="go">按预算看 <span>→</span></span></a>
+    <a class="door recep rise" style="--i:3" href="/robots/reception"><h2>站在展厅里<br>接待、讲解</h2><p>租还是买，配哪个模型讲错得少。</p>
+      <div class="greet"><div class="bub"><i></i><i></i><i></i></div><div style="--bb:#fff;--bl:#0F1222"><BotArt form="biped" size={196}/></div></div>
+      <span class="go">拖一下天数 <span>→</span></span></a>
+    <a class="door patrol rise" style="--i:4" href="/robots/patrol"><h2>在厂里巡检、<br>看仪表</h2><p>楼梯、淋雨、低温，点亮您现场的情况，看谁进得去。</p>
+      <svg class="pipes" viewBox="0 0 420 200" aria-hidden="true"><g fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="8" stroke-linecap="round"><path d="M0 60h150M200 60h90v-60M290 60h130"/></g><circle cx="175" cy="60" r="30" fill="#fff"/><path d="M157 72a21 21 0 1 1 36 0" fill="none" stroke="#0F1222" stroke-width="3.5" stroke-linecap="round"/><g transform="translate(175 60)"><path class="ndl" d="M0 3V-16" stroke="#F79009" stroke-width="4.5" stroke-linecap="round"/><circle r="4" fill="#0F1222"/></g></svg>
+      <div class="dogs" style="--bb:#fff;--bl:#0F1222"><BotArt form="dog" size={176}/></div>
+      <span class="go">看哪台进得去 <span>→</span></span></a>
   </div>
-  <div class="soon"><span>下一批场景：工厂巡检、展厅接待</span><a href="/robots/market" style="color:var(--robo-deep);font-weight:600">先看市场行情：价格、出货量、谁在买 →</a></div>
+  <div class="soon"><a href="/robots/market" style="color:var(--robo-deep);font-weight:600">再看市场行情：价格、出货量、谁在买 →</a></div>
 
   <div class="finds">
     <div class="find"><div class="n">{scan.best}<small>%</small><i>→</i>{scan.mid}</div><div><h3>别人做到了，不等于您买回来能做到</h3><p>「{scan.zh}」这件事，{scan.n} 支队伍里成绩最高的 10 次全成，排在中间的那支一次没成。30 种桌面活里有 {zeros} 种是这样：中间那支队伍成功率为 0。<a href="/robots/desk" style="color:var(--robo-deep);font-weight:600">逐项看 →</a></p></div></div>
     <div class="find"><div class="n">{(kd.at(-1).price / kd[0].price).toFixed(1)}<small>倍</small></div><div><h3>{kd[0].ver === kd.at(-1).ver ? '同一个型号' : '同一系列机器人'}，成交价能差出一倍多</h3><p>乐聚夸父 {kd[0].ver === kd.at(-1).ver ? kd[0].ver : 'KUAVO'}，{kd[0].buyer}成交价 {wan(kd[0].price)}元，{kd.at(-1).buyer} {wan(kd.at(-1).price)}元。乐聚上市文件写的 2025 年平均售价是 {wan(kv.avg_v)}元。差价里包了多少软件、灵巧手和培训，公告没有拆开。<a href="/robots/leju-kuavo" style="color:var(--robo-deep);font-weight:600">看每一笔 →</a></p></div></div>
+    <div class="find"><div class="n">{gm[0][2]}<small>%</small></div><div><h3>机器狗走得到表前，模型不一定读得对</h3><p>公开测试里读表成绩最高的通用模型是{gm[0][1]}，真实照片的正确率 {gm[0][2]}%。拿现场照片练过的小模型，偏差能小很多。<a href="/robots/patrol" style="color:var(--robo-deep);font-weight:600">换种表看看 →</a></p></div></div>
+    <div class="find"><div class="n">{Math.round(dear.cost / lo.cost)}<small>倍</small></div><div><h3>模型费差这么多，编得少的是便宜的那个</h3><p>照着资料讲解，{lo.name} 有 {lo.rate}% 掺了编的内容，{dear.name} 是 {dear.rate}%，后者的模型费是前者的 {Math.round(dear.cost / lo.cost)} 倍。<a href="/robots/reception" style="color:var(--robo-deep);font-weight:600">比一比 {hr.length} 个模型 →</a></p></div></div>
     <div class="find"><div class="n">{pd.models.length}<small>个</small><i>→</i>停产</div><div><h3>模型支持最多的那台，已经买不到新的了</h3><p>我们跟踪的 {DATA.n_models} 个开源模型里，{pd.models.length} 个写明支持 Franka Panda，它已由 FR3 接替。松灵 PiPER 还在卖，写明支持它的 {pp.models.length} 个模型{live(pp) ? `里只有 ${live(pp)} 个` : '都'}超过半年没有更新。<a href="/robots/teach#models" style="color:var(--robo-deep);font-weight:600">看每台机器人能跑什么 →</a></p></div></div>
   </div>
 

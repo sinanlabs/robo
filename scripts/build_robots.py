@@ -88,8 +88,29 @@ for x in J(S/'rc/zero-leaderboard_zero.json'):
     if f.get('in') is not None and f.get('out') is not None and x.get('input_tokens'):
         one=(x['input_tokens']*f['in']+x['output_tokens']*f['out'])/1e6*fx; done=round(one/x['success_ratio'],1) if x['success_ratio'] else None; one=round(one,1)
     zero.append(dict(name=x['display_name'],sr=round(x['success_ratio']*100,1),one=one,done=done,min=round(x['duration']/60,1) if x.get('duration') else None,tasks={ZT[r['task_id']]:round(r['success_ratio']*100) for r in x['task_results']},cid=(p or {}).get('id'),d=x['last_submit_time'][:10]))
+# —— 巡检、接待两个场景：手工核对的资料 + 回原文再对一遍 ——
+PT=J(ROOT/'data/robots/patrol.json'); RC=J(ROOT/'data/robots/reception.json')
+def sc(f): return re.sub(r'\s+',' ',html.unescape(re.sub('<[^>]+>',' ',re.sub(r'(?s)<(script|style).*?</\1>',' ',open(S/'scene'/f,encoding='utf-8',errors='ignore').read()))))
+need=[]; t=sc('mbp.html')
+for row in PT['gauge']['rows']:
+    m=re.search(re.escape(row[0])+r' ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+)',t); g_=[float(m[i]) for i in(1,4,5,6,7)] if m else None
+    if g_!=row[2:]: need.append((row[0],g_,row[2:]))
+v=open(S/'scene/vectara.md',encoding='utf-8').read(); H=RC['halu']; rows=[]
+for k,pid,rate in H['rows']:
+    if not re.search(r'\|'+re.escape(k)+r'\|'+re.escape(f'{rate} %')+r'\|',v): need.append((k,rate))
+    f=(next((m for m in J(Path.home()/'SinanLab/compass/site/data_v2.json')['models'] if m['id']==pid),None) or {}); q=f.get('floor') or {}
+    rows.append(dict(id=pid,name=f.get('name') or pid,rate=rate,cost=round((H['tin']*q['in']+H['tout']*q['out'])/1e3*fx,2) if q.get('in') is not None and q.get('out') is not None else None))   # 每 1,000 个问题的模型费（元）
+H['rows']=rows
+for f,ws in {'g1.html':['39.12','4.43','132 original training images and 43 test images'],'zdx.html':['5000台','15亿元'],'sgcc_36kr.html':['50至80万元'],'auto_gap.html':['外扩了三米'],'ex1.html':['Ex db eb IIB T4 Gb'],'ex2.html':['Ex IIC T6 Gb','>99%'],'ex3.html':['普遍超过150万元','普遍低于120万元'],
+ 'rent_hz.html':['2000元左右','300元/天','操作员也需加300元/天','跌幅已超七成'],'rent_bj.html':['2199元','包含工程师人工费和差旅费'],'rent_nbd.html':['20%—30%','2至3小时','配备一名技术人员'],'wj_deal.html':['630000.00'],'wj_req.html':['双足展厅导览机器人'],'x2.html':['约 2 小时','≤1.5 小时'],
+ 'dp1.html':['IP66','IP67','-30°C','30cm','35 kg'],'dp6.html':['20cm','IP67'],'dp7.html':['15cm','0°C ~ 40°C'],'ua2.html':['IP56','30cm','>3 hours'],'ub2.html':['20~25cm','autonomous charging','> 4h'],'ugo2.html':['About 16cm']}.items():
+    x=sc(f).replace(' ',''); need+=[(f,w) for w in ws if w.replace(' ','') not in x]
+for q in RC['rent']:
+    c=[d['price'] for d in deals[q['id']] if d['ver']==q['buy'] and not d['bundle']]; assert c,q; q['price']=min(c); q['src']=next(d for d in deals[q['id']] if d['price']==q['price'])
+    r0=next(r for r in R if r['id']==q['id']); q['mid']=r0['deal_mid']
+if need: print('场景资料对不上原文：',*need,sep='\n  '); sys.exit(1)
 asof=re.search(r'^# 截至 (\d{4}-\d\d-\d\d)',open(ROOT/'data/robots/deals.txt',encoding='utf-8').read(),re.M).group(1)   # 成交价最后一次整理的日期，手工改，不随每天重算变
-out=dict(generated=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).date().isoformat(),deals_at=asof,n_models=len(M),robots=R,tasks=tasks,teams=teams,v2=v2,zero=zero,fx=fx,pairs=J(ROOT/'data/robots/pairs.json'),market=J(ROOT/'data/robots/market.json'))
+out=dict(generated=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).date().isoformat(),deals_at=asof,n_models=len(M),robots=R,tasks=tasks,teams=teams,v2=v2,zero=zero,fx=fx,pairs=J(ROOT/'data/robots/pairs.json'),market=J(ROOT/'data/robots/market.json'),patrol=PT,reception=RC)
 (ROOT/'src/data').mkdir(exist_ok=True); json.dump(out,open(ROOT/'src/data/robots.json','w',encoding='utf-8'),ensure_ascii=False,indent=0)
 print('机器人',len(R),'| 成交记录',sum(map(len,deals.values())),'| 其中含配套或偏高',sum(d['bundle'] for v in deals.values() for d in v),'| 任务',len(tasks),'| 大模型',len(zero),'有价',sum(z['one'] is not None for z in zero),'| 汇率',fx)
 for r in R: print(' ',r['name'],'|',len(r['deals']),'条','中位',r['deal_mid'],r['deal_lo'],r['deal_hi'],'| 模型',None if r['models'] is None else (len(r['models']),sum((m['days'] or 999)<=180 for m in r['models'])))

@@ -73,3 +73,37 @@ W('market.json',{
 'ship':[{'who':'IDC','v':'约 2.5 万台','n':25000,'url':'https://www.idc.com/?p=121156','det':'只公布了总量'},{'who':'Counterpoint','v':'超 2.2 万台','n':22000,'url':'https://news.qq.com/rain/a/20260820A06HTR00','det':'智元约 9,700 台，宇树超 7,000 台'},{'who':'SAG','v':'约 1.91 万台','n':19100,'url':'https://stock.10jqka.com.cn/20260812/c678891578.shtml','det':'智元 8,400 台，宇树 5,900 台'}],
 'ship_dog':[{'who':'IDC','v':'超 4.9 万台','n':49000,'url':'https://www.idc.com/?p=120909','det':'只公布了总量'},{'who':'Counterpoint','v':'约 3.5 万台','n':35000,'url':'https://finance.eastmoney.com/a/202610103891953071.html','det':'宇树占 37%，智元酷拓占 16.3%'}],
 'buyers':{'url':'https://www.tmtpost.com/8099369.html','by':'媒体统计：2025 年春节后至 2026 年 6 月，302 个采购了人形机器人的公开招采项目','total':'18.38 亿元','school_n':205,'school_pct':68,'soe_pct':74}})
+# ———— 工厂巡检 ————
+OK,NO,UNK='ok','no','unk'; dp='https://www.deeprobotics.cn/index.php/products/detail/'
+def dog(id,name,wheel,run,url,**v): return dict(id=id,name=name,wheel=wheel,run=run,url=url,v=v)
+EXN=[NO,'官网没写有防爆认证']
+W('patrol.json',{
+'conds':[['stair','有 20 厘米高的台阶'],['rain','会淋雨、要冲洗'],['cold','冬天低于零下 20 度'],['nav','没人遥控，自己走路线'],['charge','没人换电池，自己回去充'],['ex','有易燃易爆气体']],
+'dogs':[
+dog('unitree-b2','宇树 B2',False,'带 20 公斤能走 4 小时以上',u+'b2',stair=[OK,'连续爬 20–25 厘米台阶'],rain=[OK,'IP67'],cold=[NO,'最低到零下 20 度'],nav=[UNK,'官网没单列'],charge=[OK,'自动充电是选配'],ex=EXN),
+dog('unitree-a2','宇树 A2',False,'带 25 公斤能走 3 小时以上',u+'A2',stair=[OK,'单级最高 30 厘米'],rain=[OK,'标准版 IP56'],cold=[NO,'最低到零下 20 度'],nav=[UNK,'官网没单列'],charge=[UNK,'参数表没写'],ex=EXN),
+dog('deep-x30','云深处 X30 Pro',False,'带 20 公斤约 2.5 小时',dp+'6.html',stair=[OK,'最高 20 厘米，刚好够'],rain=[OK,'IP67'],cold=[NO,'最低到零下 20 度'],nav=[OK,'带自主导航'],charge=[OK,'带自主充电'],ex=EXN),
+dog('deep-m20','云深处 M20 Pro',True,'带 15 公斤约 2.5 小时',dp+'1.html',stair=[OK,'最高 25 厘米'],rain=[OK,'IP66'],cold=[NO,'最低到零下 20 度'],nav=[OK,'带自主导航'],charge=[OK,'带自主充电'],ex=EXN),
+dog('deep-m20','云深处 M20S',True,'带 35 公斤 2.5–3.5 小时',dp+'1.html',stair=[OK,'最高 30 厘米'],rain=[OK,'IP67'],cold=[OK,'最低到零下 30 度'],nav=[OK,'带自主导航'],charge=[OK,'带自主充电'],ex=EXN),
+dog('unitree-go2','宇树 Go2',False,'约 1–2 小时，长续航版 2–4 小时',u+'go2',stair=[NO,'最高约 16 厘米'],rain=[UNK,'官网没写防护等级'],cold=[UNK,'官网没写工作温度'],nav=[OK,'建图后能指定路线'],charge=[UNK,'参数表没写'],ex=EXN),
+dog('deep-lite3','云深处 Lite3',False,'空载约 1.5–2 小时',dp+'7.html',stair=[NO,'最高 15 厘米'],rain=[UNK,'防护等级一栏空着'],cold=[NO,'最低到 0 度'],nav=[NO,'不带自主导航'],charge=[NO,'不带自主充电'],ex=EXN)],
+'ex':{'a':{'n':'具微科技 MOVENEW-P1-ExR','c':'Ex db eb IIB T4 Gb','url':'https://mtz.china.com/touzi/2026/0421/228856.html'},'b':{'n':'量子智能 Q-Quadruped Pro','c':'Ex IIC T6 Gb','url':'https://m.tech.china.com/hea/articles/20260521/202605211874267.html'}},
+# MeasureBench 真实照片子集：总分、指针、数字、刻度、组合（%）
+'gauge':{'url':'https://flageval-baai.github.io/MeasureBenchPage/','types':[['dial','指针表',711],['dig','数字表',96],['lin','刻度、液位',361],['com','组合表',104]],
+ 'rows':[['Doubao-Seed-2.0-Pro','豆包 Seed 2.0 Pro',41.7,48.0,76.0,31.6,1.9],['Gemini-3.1-Pro','Gemini 3.1 Pro',36.1,41.8,74.0,24.9,1.0],['GPT-5.4','GPT-5.4',32.9,39.5,60.4,19.4,9.6],['Qwen3-VL-235B','Qwen3-VL 235B',22.6,23.5,64.6,15.2,2.9],['Claude-Sonnet-4.6','Claude Sonnet 4.6',20.1,17.6,61.5,18.3,5.8],['Claude-Opus-4.6','Claude Opus 4.6',18.7,17.3,63.5,13.3,5.8],['Qwen3-VL-8B','Qwen3-VL 8B',15.3,14.5,53.1,11.3,0.0]]},
+'tune':{'url':'https://arxiv.org/abs/2608.17723','model':'Qwen2.5-VL-7B','before':39.12,'after':4.43,'train':132,'test':43},
+'dyn':{'url':'https://arxiv.org/abs/2604.22829'},'er':{'url':'https://deepmind.google/blog/gemini-robotics-er-1-6','v':93},
+'grid':{'url':'https://zhidx.com/p/552717.html','n':5000,'yi':15,'url2':'https://eu.36kr.com/zh/p/3780742359243776'},
+'fence':'https://cj.sina.com.cn/articles/view/6187452898/170cd09e200101dnba','exprice':'https://finance.ifeng.com/c/8x4uFf8hkcG','ys':YS})
+# ———— 展厅接待 ————
+HZ='https://hznews.hangzhou.com.cn/jingji/content/2026-10/14/content_9337309.htm'
+W('reception.json',{
+'rent':[
+ {'id':'agibot-x2','name':'灵犀 X2 青春版','day':2199,'buy':'青春版','by':'擎天租平台价，含工程师人工和差旅，有平台补贴','d':'2026 年 2 月','url':'https://www.bjnews.com.cn/detail/1770110986129876.html','staff':True},
+ {'id':'unitree-g1','name':'宇树 G1','day':2000,'buy':'基础版','by':'租赁平台上的常见报价，没写含不含人','d':'2026 年 10 月','url':HZ,'staff':False},
+ {'id':'unitree-go2','name':'宇树 Go2 机器狗','day':300,'buy':'AIR','by':'杭州一位租赁商的报价，操作员一天另加 300 元','d':'2026 年 10 月','url':HZ,'staff':False}],
+'hz':HZ,'nbd':'https://www.nbd.com.cn/articles/2026-03-13/4292096.html','ut':UT,'lj':LJ,
+'wj':{'url':'https://www.wujiang.gov.cn/zgwj/xezbxx/202408/77291774471340c6a15dc5d88da086ec.shtml','req':'https://www.wujiang.gov.cn/zgwj/xezbxx/202408/6bfbe1cfb9124c56844d74b9f0ca6729.shtml','price':630000},
+'nx':'https://www.stdaily.com/web/gdxw/2026-11/18/content_615152.html','x2':'https://www.zhiyuan-robot.com/products/X2',
+'halu':{'url':'https://github.com/vectara/hallucination-leaderboard','d':'2026-11-30','tin':3000,'tout':200,
+ 'rows':[['deepseek-ai/DeepSeek-V4.1-Flash','deepseek-v4.1-flash',4.2],['deepseek-ai/DeepSeek-V4-Flash','deepseek-v4-flash',6.4],['openai/gpt-6-sol','gpt-6-sol',6.5],['zai-org/GLM-5.3-Flash','glm-5.3-flash',8.5],['deepseek-ai/DeepSeek-V4-Pro','deepseek-v4-pro',8.6],['openai/gpt-6-astra','gpt-6-astra',8.7],['anthropic/claude-opus-5-5','claude-opus-5.5',9.9],['anthropic/claude-sonnet-4-6','claude-sonnet-4.6',10.6],['MiniMaxAI/minimax-m3.1-flash','minimax-m3.1-flash',11.0],['anthropic/claude-opus-4-7','claude-opus-4.7',12.0],['google/gemini-4-argon','gemini-4-argon',12.1],['anthropic/claude-opus-4-6','claude-opus-4.6',12.2],['openai/gpt-5.6-sol','gpt-5.6-sol',12.4],['qwen/qwen3.8-flash','qwen3.8-flash',13.3]]}})
