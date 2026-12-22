@@ -1,0 +1,40 @@
+/* 产品切换器：算力（星球）| 机器人。Compute 与 Robo 两站同一份，改一处记得同步另一处 */
+.duo{--sp:cubic-bezier(.34,1.4,.64,1);position:relative;display:flex;gap:4px;height:138px;flex:none;padding:4px;margin:0 0 8px;border-radius:24px;isolation:isolate;background:radial-gradient(120px 90px at 16% 100%,rgba(88,156,214,.38),transparent 70%),radial-gradient(120px 90px at 86% 100%,rgba(247,144,9,.34),transparent 70%),#0b1526;box-shadow:0 18px 34px -18px rgba(11,21,38,.75),inset 0 0 0 1px rgba(255,255,255,.07)}
+.duo a{position:relative;flex:1 1 0;min-width:0;overflow:hidden;border-radius:20px;color:#fff;transition:flex-grow .5s var(--sp),background .3s;outline-offset:2px}
+.duo .dtx{position:absolute;left:11px;top:10px;z-index:2;white-space:nowrap}.duo b{display:block;font-size:15.5px;font-weight:700;line-height:1.3;letter-spacing:.01em}.duo small{display:block;font-size:10.5px;line-height:1.45;opacity:.78}
+.duo svg{position:absolute;z-index:1;display:block;overflow:visible;transition:transform .5s var(--sp),opacity .3s}
+.duo .dpl{width:104px;height:104px;left:calc(50% - 52px);bottom:-30px}.duo .rb0{width:88px;height:88px;left:calc(50% - 44px);bottom:-8px}
+.duo .dc.on{background:linear-gradient(160deg,#79b2dc 0%,#457ea9 48%,#24527a 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 20px -10px rgba(69,126,169,.9)}
+.duo .dr.on{background:linear-gradient(160deg,#FFC262 0%,#F79009 50%,#D36A05 100%);color:#1A1204;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 8px 20px -10px rgba(224,116,10,.95)}
+/* 没选中的那边：一圈光沿着边跑，提醒这里能过去 */
+@property --da{syntax:"<angle>";inherits:false;initial-value:0deg}
+.duo a:not(.on)::before{content:"";position:absolute;inset:0;border-radius:20px;padding:1.6px;background:conic-gradient(from var(--da),transparent 0 62%,var(--gl) 86%,#fff 92%,transparent 96%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:duoring 4.6s linear infinite;z-index:3;pointer-events:none}
+.duo .dr{--gl:#F79009}.duo .dc{--gl:#6fb4e8}@keyframes duoring{to{--da:360deg}}
+.duo a:not(.on)::after{content:"";position:absolute;inset:auto 0 0;height:70%;background:radial-gradient(60% 90% at 50% 110%,var(--gl),transparent 75%);opacity:.42;transition:opacity .3s}
+.duo a:not(.on):hover,.duo a:not(.on):focus-visible{flex-grow:1.42}.duo a:not(.on):hover::after{opacity:.85}
+.duo a:hover .rb0{transform:translateY(-7px) scale(1.05)}.duo a:hover .dpl{transform:translateY(-8px) rotate(-6deg)}.duo a:active{transform:scale(.97)}
+/* 星球 */
+.duo .dld,.duo-w .dld{animation:duospin 14s linear infinite}@keyframes duospin{to{transform:translateX(-80px)}}
+/* 机器人：呼吸、眨眼、招手；眼睛跟着鼠标走由脚本给 --ex --ey */
+.rb0 .dbd{animation:duobob 3.2s ease-in-out infinite}@keyframes duobob{50%{transform:translateY(-2px)}}
+.rb0 .dey{transform:translate(var(--ex,0px),var(--ey,0px));transition:transform .12s linear}.rb0 .dey rect{transform-box:fill-box;transform-origin:center;animation:duoblink 4.4s infinite}@keyframes duoblink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+.rb0 .dan{animation:duolamp 1.8s ease-in-out infinite}@keyframes duolamp{50%{opacity:.35}}
+.rb0 .dwv{transform-origin:74px 68px;transition:transform .45s var(--sp)}.duo a:hover .dwv,.duo-w .dwv{transform:rotate(-118deg)}.duo a:hover .dfa,.duo-w .dfa{transform-origin:88px 82px;animation:duohi .5s ease-in-out .3s infinite alternate}@keyframes duohi{from{transform:rotate(-84deg)}to{transform:rotate(-34deg)}}
+/* 选中时底色是橙的，天线换成白的 */
+.duo .dr.on .dan,.duo-w.dr .dan{fill:#fff}
+/* 过场：从点的地方铺满整屏，到了那边再收回切换器里 */
+.duo-w{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;pointer-events:none;animation:duogo .46s cubic-bezier(.6,0,.2,1) both}
+.duo-w.dr{background:radial-gradient(circle at 50% 58%,#FFC262,#F79009 45%,#C96105)}.duo-w.dc{background:radial-gradient(circle at 50% 58%,#8cc0e6,#457ea9 45%,#173a59)}
+.duo-w svg{width:min(46vw,300px);height:min(46vw,300px);overflow:visible;animation:duopop .5s var(--sp,cubic-bezier(.34,1.4,.64,1)) .06s both}
+.duo-w.in{animation:duoin .62s cubic-bezier(.6,0,.2,1) .12s both}.duo-w.in svg{animation:none}
+@keyframes duogo{from{clip-path:circle(0 at var(--x) var(--y))}to{clip-path:circle(150vmax at var(--x) var(--y))}}@keyframes duoin{from{clip-path:circle(150vmax at var(--x) var(--y))}to{clip-path:circle(0 at var(--x) var(--y))}}@keyframes duopop{from{transform:scale(.3)}}
+html[lang=en] .duo b{font-size:14.5px;letter-spacing:-.01em}
+.navs{display:contents}.rail>*,.navs>*{flex:none}
+@media (prefers-reduced-motion:reduce){.duo-w{display:none}.duo *,.duo a::before{animation:none!important}}
+@media (max-width:860px){.app{grid-template-columns:minmax(0,1fr)!important}.rail{min-width:0;flex-wrap:wrap!important;overflow:visible!important;gap:10px 12px!important}.rail .brand{padding:0!important;width:auto!important;flex:none!important}.rail .brand b{font-size:15px}.rail .brand small{display:none}
+.duo{flex:1 1 186px;max-width:340px;height:58px;margin:0 0 0 auto;border-radius:18px;padding:3px}.duo a,.duo a:not(.on)::before{border-radius:15px}.duo .dtx{left:11px;top:50%;transform:translateY(-50%)}.duo b{font-size:14px}.duo small{display:none}.duo .dpl{width:58px;height:58px;left:auto;right:-13px;bottom:-15px}.duo .rb0{width:54px;height:54px;left:auto;right:-3px;bottom:-9px}
+.navs{display:flex!important;flex-wrap:nowrap;gap:4px;overflow-x:auto;flex:1 1 100%!important;min-width:0;scrollbar-width:none;margin:0 -12px;padding:0 12px}.navs::-webkit-scrollbar{display:none}.navs .sect{display:none}}
+@media (min-width:560px) and (max-width:860px){.duo small{display:block}.duo .dtx{left:14px}}
+@media (max-width:559px){.rail .brand{gap:8px!important}.rail .brand .mark{width:32px;height:32px;background-size:25px 25px}.rail .brand b{font-size:13.5px}.duo{flex-basis:196px;height:54px}.duo .dtx{left:10px}.duo b,html[lang=en] .duo b{font-size:13px;letter-spacing:-.01em}.duo .dpl{width:46px;height:46px;right:-14px;bottom:-14px}.duo .rb0{width:42px;height:42px;right:-3px;bottom:-7px}}
+@media (max-width:385px){.rail .brand b{display:none}}
+@media (min-width:861px){html[lang=en] .nav{white-space:normal;line-height:1.25}}

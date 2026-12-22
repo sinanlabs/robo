@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import Duo from '../components/Duo.astro';
 import { t, href, switchPath, type Lang } from '../lib/i18n';
 import { getCollection } from 'astro:content';
 
@@ -60,6 +61,8 @@ const nav2 = [
 <div class="app">
 <aside class="rail">
   <a class="brand" href={href(lang, '/')}><span class="mark"></span><div><b>Sinan Robo</b><small>{lang === 'en' ? 'EMBODIED MODEL INDEX · SINAN LAB' : '司南·机脑 · SINAN LAB'}</small></div></a>
+  <Duo lang={lang} home={path === '/'} />
+  <div class="navs">
   <div class="sect">{lang === 'en' ? 'Index' : '索引'}</div>
   {nav.map(([k, p, ico, badge]) => (
     <a class={'nav' + (active === k ? ' on' : '')} href={href(lang, p)}><svg viewBox="0 0 24 24" set:html={ico}></svg>{t(lang, 'nav.' + k)}{badge && <span class="badge">{badge}</span>}</a>
@@ -68,7 +71,7 @@ const nav2 = [
   {nav2.map(([k, p, ico]) => (
     <a class={'nav' + (active === k ? ' on' : '')} href={href(lang, p)}><svg viewBox="0 0 24 24" set:html={ico}></svg>{t(lang, 'nav.' + k)}</a>
   ))}
-  <a class="xlink" href="https://compute.sinanlab.com"><span class="gl"></span><b>Sinan Compute</b><p>{lang === 'en' ? 'GPU & model API price and quality measurement' : 'GPU 与模型 API 的中立比价与质量测量'}</p></a>
+  </div>
 </aside>
 <div class="main">
   <div class="top">
