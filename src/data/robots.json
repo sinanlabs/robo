@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-26",
+"generated": "2026-12-27",
 "deals_at": "2026-12-22",
 "n_models": 40,
 "robots": [
@@ -411,7 +411,7 @@
 "id": "gr00t-n1.5-3b",
 "name": "GR00T N1.5 3B",
 "org": "NVIDIA",
-"days": 17,
+"days": 18,
 "comm": false,
 "ran": "https://research.nvidia.com/labs/gear/gr00t-n1_5/"
 }
@@ -754,7 +754,7 @@
 "id": "wall-oss",
 "name": "WALL-OSS",
 "org": "自变量机器人（X Square Robot）",
-"days": 16,
+"days": 17,
 "comm": null,
 "ran": "https://arxiv.org/html/2601.18692"
 },
@@ -762,7 +762,7 @@
 "id": "pi0.5",
 "name": "π0.5",
 "org": "Physical Intelligence",
-"days": 123,
+"days": 124,
 "comm": null,
 "ran": "https://arxiv.org/html/2601.18692"
 },
@@ -770,7 +770,7 @@
 "id": "lingbot-vla-4b",
 "name": "LingBot-VLA 4B",
 "org": "蚂蚁灵波（Robbyant）",
-"days": 197,
+"days": 198,
 "comm": null,
 "ran": "https://arxiv.org/html/2601.18692"
 },
@@ -1152,14 +1152,14 @@
 "id": "gr00t-n1.7",
 "name": "Isaac GR00T N1.7",
 "org": "NVIDIA",
-"days": 17,
+"days": 18,
 "comm": true
 },
 {
 "id": "gr00t-n1.5-3b",
 "name": "GR00T N1.5 3B",
 "org": "NVIDIA",
-"days": 17,
+"days": 18,
 "comm": false
 }
 ]
@@ -1235,7 +1235,7 @@
 "id": "wall-oss",
 "name": "WALL-OSS",
 "org": "自变量机器人（X Square Robot）",
-"days": 16,
+"days": 17,
 "comm": null,
 "ran": "https://arxiv.org/html/2601.18692"
 },
@@ -1243,21 +1243,21 @@
 "id": "x-vla",
 "name": "X-VLA",
 "org": "清华大学 AIR（2toINF）",
-"days": 17,
+"days": 18,
 "comm": true
 },
 {
 "id": "genie-envisioner",
 "name": "Genie Envisioner（GE-Act）",
 "org": "智元机器人（AgiBot）",
-"days": 106,
+"days": 107,
 "comm": null
 },
 {
 "id": "pi0",
 "name": "π0 (pi-zero)",
 "org": "Physical Intelligence",
-"days": 123,
+"days": 124,
 "comm": null,
 "ran": "https://arxiv.org/pdf/2503.06669"
 },
@@ -1265,7 +1265,7 @@
 "id": "pi0.5",
 "name": "π0.5",
 "org": "Physical Intelligence",
-"days": 123,
+"days": 124,
 "comm": null,
 "ran": "https://arxiv.org/html/2601.18692"
 },
@@ -1273,21 +1273,21 @@
 "id": "lingbot-vla-4b",
 "name": "LingBot-VLA 4B",
 "org": "蚂蚁灵波（Robbyant）",
-"days": 197,
+"days": 198,
 "comm": null
 },
 {
 "id": "go-1",
 "name": "GO-1 (Genie Operator-1)",
 "org": "智元机器人 (AgiBot)",
-"days": 210,
+"days": 211,
 "comm": false
 },
 {
 "id": "rdt-1b",
 "name": "RDT-1B",
 "org": "清华大学 TSAIL（thu-ml）",
-"days": 338,
+"days": 339,
 "comm": true,
 "ran": "https://arxiv.org/pdf/2503.06669"
 },
@@ -1295,7 +1295,7 @@
 "id": "eo-1",
 "name": "EO-1",
 "org": "IPEC-COMMUNITY（上海人工智能实验室 系）",
-"days": 457,
+"days": 458,
 "comm": true
 },
 {
@@ -1461,7 +1461,7 @@
 "id": "wall-oss",
 "name": "WALL-OSS",
 "org": "自变量机器人（X Square Robot）",
-"days": 16,
+"days": 17,
 "comm": null,
 "ran": "https://arxiv.org/html/2601.18692"
 },
@@ -1469,14 +1469,14 @@
 "id": "lingbot-vla-2.0",
 "name": "LingBot-VLA 2.0",
 "org": "蚂蚁灵波科技 (Ant Group)",
-"days": 44,
+"days": 45,
 "comm": true
 },
 {
 "id": "pi0.5",
 "name": "π0.5",
 "org": "Physical Intelligence",
-"days": 123,
+"days": 124,
 "comm": null,
 "ran": "https://arxiv.org/html/2601.18692"
 },
@@ -1484,14 +1484,14 @@
 "id": "galaxea-g0.5",
 "name": "Galaxea G0.5",
 "org": "星海图（Galaxea）",
-"days": 134,
+"days": 135,
 "comm": false
 },
 {
 "id": "lingbot-vla-4b",
 "name": "LingBot-VLA 4B",
 "org": "蚂蚁灵波（Robbyant）",
-"days": 197,
+"days": 198,
 "comm": null
 },
 {
@@ -1575,14 +1575,14 @@
 "id": "internvla-a1.5",
 "name": "InternVLA-A1.5",
 "org": "上海人工智能实验室 InternRobotics",
-"days": 10,
+"days": 11,
 "comm": false
 },
 {
 "id": "wall-oss",
 "name": "WALL-OSS",
 "org": "自变量机器人（X Square Robot）",
-"days": 16,
+"days": 17,
 "comm": null,
 "ran": "https://arxiv.org/html/2601.18692"
 },
@@ -1590,35 +1590,35 @@
 "id": "lingbot-vla-2.0",
 "name": "LingBot-VLA 2.0",
 "org": "蚂蚁灵波科技 (Ant Group)",
-"days": 44,
+"days": 45,
 "comm": true
 },
 {
 "id": "genie-envisioner",
 "name": "Genie Envisioner（GE-Act）",
 "org": "智元机器人（AgiBot）",
-"days": 106,
+"days": 107,
 "comm": null
 },
 {
 "id": "pi0",
 "name": "π0 (pi-zero)",
 "org": "Physical Intelligence",
-"days": 123,
+"days": 124,
 "comm": null
 },
 {
 "id": "pi0.5",
 "name": "π0.5",
 "org": "Physical Intelligence",
-"days": 123,
+"days": 124,
 "comm": null
 },
 {
 "id": "lingbot-vla-4b",
 "name": "LingBot-VLA 4B",
 "org": "蚂蚁灵波（Robbyant）",
-"days": 197,
+"days": 198,
 "comm": null,
 "ran": "https://arxiv.org/html/2601.18692"
 },
@@ -1626,49 +1626,49 @@
 "id": "go-1",
 "name": "GO-1 (Genie Operator-1)",
 "org": "智元机器人 (AgiBot)",
-"days": 210,
+"days": 211,
 "comm": false
 },
 {
 "id": "vla-adapter",
 "name": "VLA-Adapter",
 "org": "OpenHelix 团队",
-"days": 281,
+"days": 282,
 "comm": null
 },
 {
 "id": "llava-vla",
 "name": "LLaVA-VLA",
 "org": "OpenHelix 团队",
-"days": 288,
+"days": 289,
 "comm": true
 },
 {
 "id": "rdt-1b",
 "name": "RDT-1B",
 "org": "清华大学 TSAIL（thu-ml）",
-"days": 338,
+"days": 339,
 "comm": true
 },
 {
 "id": "dexvla",
 "name": "DexVLA",
 "org": "美的 AI 研究院 等（DexVLA 团队）",
-"days": 619,
+"days": 620,
 "comm": false
 },
 {
 "id": "hpt",
 "name": "HPT（Heterogeneous Pre-trained Transformers）",
 "org": "MIT（Lirui Wang, Kaiming He 等）",
-"days": 749,
+"days": 750,
 "comm": null
 },
 {
 "id": "octo",
 "name": "Octo",
 "org": "UC Berkeley RAIL 等",
-"days": 877,
+"days": 878,
 "comm": true
 },
 {
@@ -1761,21 +1761,21 @@
 "id": "llava-vla",
 "name": "LLaVA-VLA",
 "org": "OpenHelix 团队",
-"days": 288,
+"days": 289,
 "comm": true
 },
 {
 "id": "univla",
 "name": "UniVLA",
 "org": "OpenDriveLab（香港大学 等）",
-"days": 401,
+"days": 402,
 "comm": true
 },
 {
 "id": "dexvla",
 "name": "DexVLA",
 "org": "美的 AI 研究院 等（DexVLA 团队）",
-"days": 619,
+"days": 620,
 "comm": false
 }
 ]
@@ -1814,35 +1814,35 @@
 "id": "gr00t-n1.7",
 "name": "Isaac GR00T N1.7",
 "org": "NVIDIA",
-"days": 17,
+"days": 18,
 "comm": true
 },
 {
 "id": "galaxea-g0.5",
 "name": "Galaxea G0.5",
 "org": "星海图（Galaxea）",
-"days": 134,
+"days": 135,
 "comm": false
 },
 {
 "id": "vla-0",
 "name": "VLA-0",
 "org": "NVIDIA Research",
-"days": 307,
+"days": 308,
 "comm": false
 },
 {
 "id": "rynnvla-001",
 "name": "RynnVLA-001",
 "org": "阿里巴巴达摩院",
-"days": 336,
+"days": 337,
 "comm": null
 },
 {
 "id": "eo-1",
 "name": "EO-1",
 "org": "IPEC-COMMUNITY（上海人工智能实验室 系）",
-"days": 457,
+"days": 458,
 "comm": true
 }
 ]
@@ -1940,28 +1940,28 @@
 "id": "internvla-m1",
 "name": "InternVLA-M1",
 "org": "上海人工智能实验室 InternRobotics",
-"days": 77,
+"days": 78,
 "comm": false
 },
 {
 "id": "galaxea-g0.5",
 "name": "Galaxea G0.5",
 "org": "星海图（Galaxea）",
-"days": 134,
+"days": 135,
 "comm": false
 },
 {
 "id": "being-h0",
 "name": "Being-H0",
 "org": "BeingBeyond（北京）",
-"days": 235,
+"days": 236,
 "comm": true
 },
 {
 "id": "rdt2-vq",
 "name": "RDT2-VQ",
 "org": "清华大学 TSAIL（thu-ml）",
-"days": 321,
+"days": 322,
 "comm": true
 }
 ]
@@ -1993,147 +1993,147 @@
 "id": "gr00t-n1.7",
 "name": "Isaac GR00T N1.7",
 "org": "NVIDIA",
-"days": 17,
+"days": 18,
 "comm": true
 },
 {
 "id": "x-vla",
 "name": "X-VLA",
 "org": "清华大学 AIR（2toINF）",
-"days": 17,
+"days": 18,
 "comm": true
 },
 {
 "id": "vjepa2-ac",
 "name": "V-JEPA 2-AC",
 "org": "Meta FAIR",
-"days": 57,
+"days": 58,
 "comm": null
 },
 {
 "id": "internvla-m1",
 "name": "InternVLA-M1",
 "org": "上海人工智能实验室 InternRobotics",
-"days": 77,
+"days": 78,
 "comm": false
 },
 {
 "id": "genie-envisioner",
 "name": "Genie Envisioner（GE-Act）",
 "org": "智元机器人（AgiBot）",
-"days": 106,
+"days": 107,
 "comm": null
 },
 {
 "id": "pi0",
 "name": "π0 (pi-zero)",
 "org": "Physical Intelligence",
-"days": 123,
+"days": 124,
 "comm": null
 },
 {
 "id": "pi0.5",
 "name": "π0.5",
 "org": "Physical Intelligence",
-"days": 123,
+"days": 124,
 "comm": null
 },
 {
 "id": "galaxea-g0.5",
 "name": "Galaxea G0.5",
 "org": "星海图（Galaxea）",
-"days": 134,
+"days": 135,
 "comm": false
 },
 {
 "id": "lingbot-vla-4b",
 "name": "LingBot-VLA 4B",
 "org": "蚂蚁灵波（Robbyant）",
-"days": 197,
+"days": 198,
 "comm": null
 },
 {
 "id": "go-1",
 "name": "GO-1 (Genie Operator-1)",
 "org": "智元机器人 (AgiBot)",
-"days": 210,
+"days": 211,
 "comm": false
 },
 {
 "id": "molmoact",
 "name": "MolmoAct",
 "org": "Allen Institute for AI（Ai2）",
-"days": 228,
+"days": 229,
 "comm": true
 },
 {
 "id": "llava-vla",
 "name": "LLaVA-VLA",
 "org": "OpenHelix 团队",
-"days": 288,
+"days": 289,
 "comm": true
 },
 {
 "id": "cogact",
 "name": "CogACT",
 "org": "Microsoft Research",
-"days": 421,
+"days": 422,
 "comm": true
 },
 {
 "id": "eo-1",
 "name": "EO-1",
 "org": "IPEC-COMMUNITY（上海人工智能实验室 系）",
-"days": 457,
+"days": 458,
 "comm": true
 },
 {
 "id": "spatialvla",
 "name": "SpatialVLA",
 "org": "上海人工智能实验室 等",
-"days": 550,
+"days": 551,
 "comm": true
 },
 {
 "id": "dexvla",
 "name": "DexVLA",
 "org": "美的 AI 研究院 等（DexVLA 团队）",
-"days": 619,
+"days": 620,
 "comm": false
 },
 {
 "id": "openvla",
 "name": "OpenVLA",
 "org": "Stanford / UC Berkeley / TRI 等（OpenVLA 团队）",
-"days": 642,
+"days": 643,
 "comm": null
 },
 {
 "id": "lapa",
 "name": "LAPA",
 "org": "KAIST / 华盛顿大学 等（Latent Action Pretraining）",
-"days": 702,
+"days": 703,
 "comm": true
 },
 {
 "id": "hpt",
 "name": "HPT（Heterogeneous Pre-trained Transformers）",
 "org": "MIT（Lirui Wang, Kaiming He 等）",
-"days": 749,
+"days": 750,
 "comm": null
 },
 {
 "id": "octo",
 "name": "Octo",
 "org": "UC Berkeley RAIL 等",
-"days": 877,
+"days": 878,
 "comm": true
 },
 {
 "id": "gr-1",
 "name": "GR-1",
 "org": "字节跳动 Research",
-"days": 977,
+"days": 978,
 "comm": null
 }
 ]
@@ -2165,98 +2165,98 @@
 "id": "internvla-a1.5",
 "name": "InternVLA-A1.5",
 "org": "上海人工智能实验室 InternRobotics",
-"days": 10,
+"days": 11,
 "comm": false
 },
 {
 "id": "gr00t-n1.7",
 "name": "Isaac GR00T N1.7",
 "org": "NVIDIA",
-"days": 17,
+"days": 18,
 "comm": true
 },
 {
 "id": "x-vla",
 "name": "X-VLA",
 "org": "清华大学 AIR（2toINF）",
-"days": 17,
+"days": 18,
 "comm": true
 },
 {
 "id": "internvla-m1",
 "name": "InternVLA-M1",
 "org": "上海人工智能实验室 InternRobotics",
-"days": 77,
+"days": 78,
 "comm": false
 },
 {
 "id": "robovlms",
 "name": "RoboVLMs（KosMos P.H.）",
 "org": "清华大学 / 字节跳动 Research / 中科院自动化所 等",
-"days": 255,
+"days": 256,
 "comm": true
 },
 {
 "id": "magma",
 "name": "Magma-8B",
 "org": "Microsoft Research",
-"days": 297,
+"days": 298,
 "comm": true
 },
 {
 "id": "nora",
 "name": "NORA",
 "org": "Declare Lab（新加坡科技设计大学）",
-"days": 350,
+"days": 351,
 "comm": null
 },
 {
 "id": "univla",
 "name": "UniVLA",
 "org": "OpenDriveLab（香港大学 等）",
-"days": 401,
+"days": 402,
 "comm": true
 },
 {
 "id": "cogact",
 "name": "CogACT",
 "org": "Microsoft Research",
-"days": 421,
+"days": 422,
 "comm": true
 },
 {
 "id": "eo-1",
 "name": "EO-1",
 "org": "IPEC-COMMUNITY（上海人工智能实验室 系）",
-"days": 457,
+"days": 458,
 "comm": true
 },
 {
 "id": "spatialvla",
 "name": "SpatialVLA",
 "org": "上海人工智能实验室 等",
-"days": 550,
+"days": 551,
 "comm": true
 },
 {
 "id": "openvla",
 "name": "OpenVLA",
 "org": "Stanford / UC Berkeley / TRI 等（OpenVLA 团队）",
-"days": 642,
+"days": 643,
 "comm": null
 },
 {
 "id": "lapa",
 "name": "LAPA",
 "org": "KAIST / 华盛顿大学 等（Latent Action Pretraining）",
-"days": 702,
+"days": 703,
 "comm": true
 },
 {
 "id": "octo",
 "name": "Octo",
 "org": "UC Berkeley RAIL 等",
-"days": 877,
+"days": 878,
 "comm": true
 }
 ]
@@ -4393,7 +4393,7 @@
 "d": "2026-11-16"
 }
 ],
-"fx": 6.6887,
+"fx": 6.688591,
 "pairs": [
 {
 "title": "2026 年 1 月：四台机器人，同样 100 个任务",
@@ -5072,7 +5072,7 @@ null,
 "id": "gpt-6-astra",
 "name": "GPT-6 Astra",
 "rate": 8.7,
-"cost": 267.55
+"cost": 267.54
 },
 {
 "id": "claude-opus-5.5",
